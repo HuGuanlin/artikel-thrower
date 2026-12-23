@@ -1,0 +1,22 @@
+{
+  "vhs-a1": {
+    "name": "Deutscher Volkshochschul-Verband · vhs-Lernportal · Wortschatz A1-Deutschkurs",
+    "url": "https://www.vhs-lernportal.de/wws/bin/4007498-4014834-1-dvv_wortschatzlisten_a1.pdf"
+  },
+  "goethe-a1": {
+    "name": "Goethe-Institut · Goethe-Zertifikat A1 · Start Deutsch 1 · Wortliste",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  },
+  "goethe-a2": {
+    "name": "Goethe-Institut · Goethe-Zertifikat A2 · Wortliste",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf"
+  },
+  "goethe-b1": {
+    "name": "Goethe-Institut · Goethe-Zertifikat B1 · Wortliste",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf"
+  },
+  "gn": {
+    "name": "gambolputty · German Nouns · 德语 Wiktionary 名词数据",
+    "url": "https://github.com/gambolputty/german-nouns/blob/main/german_nouns/nouns.csv"
+  }
+}

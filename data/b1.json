@@ -1,0 +1,1266 @@
+{
+  "party": [
+    {
+      "title": "筹备庆祝活动",
+      "words": [
+        {
+          "id": "b1-party-001",
+          "word": "Verabredung",
+          "zh": "约会",
+          "example": "Die Verabredung mit Lea habe ich auf Freitag verschoben.",
+          "meaning": "我把和莱娅的约会改到了周五。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 91
+        },
+        {
+          "id": "b1-party-002",
+          "word": "Vorbereitung",
+          "zh": "准备",
+          "example": "Die Vorbereitung nimmt mehr Zeit in Anspruch als gedacht.",
+          "meaning": "准备工作比预想的耗时。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 95
+        },
+        {
+          "id": "b1-party-003",
+          "word": "Beginn",
+          "zh": "开始时间",
+          "example": "Der Beginn der Feier hängt vom Wetter ab.",
+          "meaning": "庆祝活动的开始时间取决于天气。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 24
+        },
+        {
+          "id": "b1-party-004",
+          "word": "Anzahl",
+          "zh": "数目",
+          "example": "Die Anzahl der Gäste hat sich verdoppelt.",
+          "meaning": "客人的数量翻了一倍。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 99
+        },
+        {
+          "id": "b1-party-005",
+          "word": "Gelegenheit",
+          "zh": "机会",
+          "example": "Die Gelegenheit ist günstig, um alle wiederzusehen.",
+          "meaning": "这是和大家重聚的好机会。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 44
+        },
+        {
+          "id": "b1-party-006",
+          "word": "Saal",
+          "zh": "大厅",
+          "example": "Der Saal lässt sich für private Feiern mieten.",
+          "meaning": "大厅可以租来办私人庆祝活动。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-party-007",
+          "word": "Garderobe",
+          "zh": "衣帽间",
+          "example": "Die Garderobe befindet sich gleich neben dem Eingang.",
+          "meaning": "衣帽间就在入口旁。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-party-008",
+          "word": "Reihenfolge",
+          "zh": "顺序",
+          "example": "Die Reihenfolge der Lieder steht noch nicht fest.",
+          "meaning": "歌曲的顺序还没定下来。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 74
+        },
+        {
+          "id": "b1-party-009",
+          "word": "Organisation",
+          "zh": "组织工作",
+          "example": "Die Organisation übernimmt diesmal meine Schwester.",
+          "meaning": "这次由我姐姐负责组织。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 69
+        },
+        {
+          "id": "b1-party-010",
+          "word": "Überraschung",
+          "zh": "惊喜",
+          "example": "Die Überraschung soll bis zum Abend geheim bleiben.",
+          "meaning": "这个惊喜要保密到晚上。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 89
+        }
+      ]
+    },
+    {
+      "title": "走亲访友",
+      "words": [
+        {
+          "id": "b1-party-011",
+          "word": "Ehepaar",
+          "zh": "夫妻",
+          "example": "Das Ehepaar von nebenan hat uns eingeladen.",
+          "meaning": "隔壁那对夫妻邀请了我们。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 33
+        },
+        {
+          "id": "b1-party-012",
+          "word": "Nichte",
+          "zh": "侄女或外甥女",
+          "example": "Meine Nichte feiert heute ihren Abschluss.",
+          "meaning": "我侄女今天庆祝毕业。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 66
+        },
+        {
+          "id": "b1-party-013",
+          "word": "Generation",
+          "zh": "一代人",
+          "example": "Jede Generation bringt ein anderes Rezept mit.",
+          "meaning": "每一代人带来的食谱都不一样。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 45
+        },
+        {
+          "id": "b1-party-014",
+          "word": "Kindheit",
+          "zh": "童年",
+          "example": "Seine Kindheit verbrachte er am Rhein.",
+          "meaning": "他在莱茵河畔度过童年。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 54
+        },
+        {
+          "id": "b1-party-015",
+          "word": "Jugend",
+          "zh": "青少年时期",
+          "example": "In meiner Jugend war ich oft bei meiner Tante.",
+          "meaning": "我年少时常去姨妈家。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 53
+        },
+        {
+          "id": "b1-party-016",
+          "word": "Geburt",
+          "zh": "出生",
+          "example": "Seit der Geburt ihres Sohnes feiern sie zu Hause.",
+          "meaning": "儿子出生后他们就在家庆祝了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-party-017",
+          "word": "Beziehung",
+          "zh": "关系",
+          "example": "Die Beziehung zu meinen Eltern hat sich verbessert.",
+          "meaning": "我和父母的关系变好了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 27
+        },
+        {
+          "id": "b1-party-018",
+          "word": "Ehe",
+          "zh": "婚姻",
+          "example": "Die Ehe meiner Großeltern dauerte fünfzig Jahre.",
+          "meaning": "祖父母的婚姻持续了五十年。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 33
+        },
+        {
+          "id": "b1-party-019",
+          "word": "Trennung",
+          "zh": "分离",
+          "example": "Nach der Trennung feiern beide wieder zusammen.",
+          "meaning": "分开后两人又一起过节了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 87
+        },
+        {
+          "id": "b1-party-020",
+          "word": "Vergangenheit",
+          "zh": "过去",
+          "example": "Über seine Vergangenheit spricht er selten.",
+          "meaning": "他很少谈自己的过去。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 92
+        }
+      ]
+    },
+    {
+      "title": "与朋友聊天",
+      "words": [
+        {
+          "id": "b1-party-021",
+          "word": "Freundschaft",
+          "zh": "友谊",
+          "example": "Die Freundschaft hält trotz der Entfernung.",
+          "meaning": "虽然相隔很远，友谊依然长久。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 42
+        },
+        {
+          "id": "b1-party-022",
+          "word": "Erinnerung",
+          "zh": "回忆",
+          "example": "Die Erinnerung an unsere erste Reise bringt mich zum Lachen.",
+          "meaning": "想起第一次一起旅行我就想笑。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 37
+        },
+        {
+          "id": "b1-party-023",
+          "word": "Erlebnis",
+          "zh": "经历",
+          "example": "Jeder erzählt von einem besonderen Erlebnis.",
+          "meaning": "每个人都讲了一段特别的经历。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 37
+        },
+        {
+          "id": "b1-party-024",
+          "word": "Neuigkeit",
+          "zh": "新消息",
+          "example": "Die Neuigkeit hat sich schnell verbreitet.",
+          "meaning": "这个消息很快就传开了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 66
+        },
+        {
+          "id": "b1-party-025",
+          "word": "Unterhaltung",
+          "zh": "交谈",
+          "example": "Die Unterhaltung geht nach dem Essen weiter.",
+          "meaning": "饭后大家继续聊天。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 90
+        },
+        {
+          "id": "b1-party-026",
+          "word": "Zufall",
+          "zh": "巧合",
+          "example": "Es war reiner Zufall, dass wir uns hier trafen.",
+          "meaning": "我们在这里见面纯属巧合。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 101
+        },
+        {
+          "id": "b1-party-027",
+          "word": "Einfall",
+          "zh": "主意",
+          "example": "Der Einfall kam mir auf dem Heimweg.",
+          "meaning": "我在回家路上想到了这个主意。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 33
+        },
+        {
+          "id": "b1-party-028",
+          "word": "Geheimnis",
+          "zh": "秘密",
+          "example": "Das Geheimnis bleibt unter uns.",
+          "meaning": "这个秘密只有咱们知道。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 44
+        },
+        {
+          "id": "b1-party-029",
+          "word": "Humor",
+          "zh": "幽默感",
+          "example": "Sein Humor kommt bei allen gut an.",
+          "meaning": "他的幽默感很受大家喜欢。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 51
+        },
+        {
+          "id": "b1-party-030",
+          "word": "Dialekt",
+          "zh": "方言",
+          "example": "Der Dialekt erinnert mich an mein Dorf.",
+          "meaning": "这种方言让我想起自己的村子。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "title": "派对音乐会",
+      "words": [
+        {
+          "id": "b1-party-031",
+          "word": "Auftritt",
+          "zh": "演出",
+          "example": "Der Auftritt der Band wurde auf später verschoben.",
+          "meaning": "乐队的演出推迟了。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 21
+        },
+        {
+          "id": "b1-party-032",
+          "word": "Musiker",
+          "zh": "乐手",
+          "example": "Der Musiker hat sich die Hand verletzt.",
+          "meaning": "乐手伤了手。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 65
+        },
+        {
+          "id": "b1-party-033",
+          "word": "Sängerin",
+          "zh": "女歌手",
+          "example": "Die Sängerin schreibt ihre Texte selbst.",
+          "meaning": "女歌手自己写歌词。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 76
+        },
+        {
+          "id": "b1-party-034",
+          "word": "Flöte",
+          "zh": "长笛",
+          "example": "Die Flöte ist im letzten Lied gut zu hören.",
+          "meaning": "最后一首歌里能清楚听到长笛。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 41
+        },
+        {
+          "id": "b1-party-035",
+          "word": "Orchester",
+          "zh": "乐团",
+          "example": "Das Orchester begleitet den Chor bei diesem Lied.",
+          "meaning": "乐团为合唱团的这首歌伴奏。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 68
+        },
+        {
+          "id": "b1-party-036",
+          "word": "Publikum",
+          "zh": "观众",
+          "example": "Das Publikum klatscht im Takt.",
+          "meaning": "观众跟着节拍鼓掌。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 72
+        },
+        {
+          "id": "b1-party-037",
+          "word": "Stimme",
+          "zh": "嗓音",
+          "example": "Die Stimme des Sängers klingt heute ganz anders.",
+          "meaning": "歌手今天的嗓音听起来完全不同。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-party-038",
+          "word": "Talent",
+          "zh": "才能",
+          "example": "Das Talent der jungen Musikerin fiel allen auf.",
+          "meaning": "所有人都注意到了这位年轻女乐手的才华。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 85
+        },
+        {
+          "id": "b1-party-039",
+          "word": "Aufnahme",
+          "zh": "录音",
+          "example": "Die Aufnahme stammt von einem Konzert in Köln.",
+          "meaning": "这段录音来自科隆的一场音乐会。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 20
+        },
+        {
+          "id": "b1-party-040",
+          "word": "Künstler",
+          "zh": "艺术家",
+          "example": "Der Künstler tritt zum ersten Mal im Ausland auf.",
+          "meaning": "这位艺术家首次在国外演出。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "title": "节庆与习俗",
+      "words": [
+        {
+          "id": "b1-party-041",
+          "word": "Tradition",
+          "zh": "传统",
+          "example": "Die Tradition gibt es in unserer Familie schon lange.",
+          "meaning": "我们家很早就有这个传统。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 87
+        },
+        {
+          "id": "b1-party-042",
+          "word": "Fasching",
+          "zh": "狂欢节",
+          "example": "Im Fasching verkleiden sich sogar die Lehrer.",
+          "meaning": "狂欢节期间连老师也会变装。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 39
+        },
+        {
+          "id": "b1-party-043",
+          "word": "Feuer",
+          "zh": "火堆",
+          "example": "Das Feuer im Garten darf nicht zu groß werden.",
+          "meaning": "花园里的火不能烧得太旺。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 40
+        },
+        {
+          "id": "b1-party-044",
+          "word": "Feuerzeug",
+          "zh": "打火机",
+          "example": "Wer hat ein Feuerzeug für die Kerzen?",
+          "meaning": "谁有点蜡烛的打火机？",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 40
+        },
+        {
+          "id": "b1-party-045",
+          "word": "Streichholz",
+          "zh": "火柴",
+          "example": "Mit einem Streichholz zündet sie alle Kerzen an.",
+          "meaning": "她用一根火柴点亮了所有蜡烛。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-party-046",
+          "word": "Gebäck",
+          "zh": "糕点",
+          "example": "Das Gebäck wird erst nach dem Essen verteilt.",
+          "meaning": "糕点在饭后才分给大家。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-party-047",
+          "word": "Buffet",
+          "zh": "自助餐台",
+          "example": "Das Buffet ist ab acht Uhr geöffnet.",
+          "meaning": "自助餐台从八点起开放。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 29
+        },
+        {
+          "id": "b1-party-048",
+          "word": "Gratulation",
+          "zh": "祝贺",
+          "example": "Zur Gratulation bringen wir Blumen mit.",
+          "meaning": "我们带花去祝贺。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 47
+        },
+        {
+          "id": "b1-party-049",
+          "word": "Abschied",
+          "zh": "告别",
+          "example": "Zum Abschied haben alle ein Lied gesungen.",
+          "meaning": "告别时大家一起唱了首歌。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 91
+        },
+        {
+          "id": "b1-party-050",
+          "word": "Vergnügen",
+          "zh": "乐趣",
+          "example": "Es war mir ein Vergnügen, euch zu besuchen.",
+          "meaning": "能来拜访你们让我很愉快。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 92
+        }
+      ]
+    },
+    {
+      "title": "说出心情",
+      "words": [
+        {
+          "id": "b1-party-051",
+          "word": "Stimmung",
+          "zh": "气氛",
+          "example": "Die Stimmung wurde besser, als die Musik anfing.",
+          "meaning": "音乐一响，气氛就好起来了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-party-052",
+          "word": "Laune",
+          "zh": "心情",
+          "example": "Trotz des Regens hat sie gute Laune.",
+          "meaning": "虽然下雨，她心情很好。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-party-053",
+          "word": "Gefühl",
+          "zh": "感受",
+          "example": "Ich hatte das Gefühl, alle schon zu kennen.",
+          "meaning": "我感觉自己好像认识所有人。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 44
+        },
+        {
+          "id": "b1-party-054",
+          "word": "Freude",
+          "zh": "喜悦",
+          "example": "Die Freude über den Besuch war groß.",
+          "meaning": "客人的来访让人十分高兴。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 42
+        },
+        {
+          "id": "b1-party-055",
+          "word": "Enttäuschung",
+          "zh": "失望",
+          "example": "Die Enttäuschung war ihm deutlich anzusehen.",
+          "meaning": "他脸上的失望显而易见。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 36
+        },
+        {
+          "id": "b1-party-056",
+          "word": "Mut",
+          "zh": "勇气",
+          "example": "Mir fehlte der Mut, sie zum Tanz einzuladen.",
+          "meaning": "我缺乏邀她跳舞的勇气。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 65
+        },
+        {
+          "id": "b1-party-057",
+          "word": "Geduld",
+          "zh": "耐心",
+          "example": "Die Geduld mit den Kindern hat sich gelohnt.",
+          "meaning": "对孩子们的耐心有了回报。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-party-058",
+          "word": "Vertrauen",
+          "zh": "信任",
+          "example": "Nach dem Streit wächst das Vertrauen langsam wieder.",
+          "meaning": "争吵后信任慢慢恢复。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 94
+        },
+        {
+          "id": "b1-party-059",
+          "word": "Sorge",
+          "zh": "担忧",
+          "example": "Die größte Sorge war das Wetter.",
+          "meaning": "最让人担心的是天气。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 81
+        },
+        {
+          "id": "b1-party-060",
+          "word": "Träne",
+          "zh": "眼泪",
+          "example": "Eine Träne lief ihr über die Wange.",
+          "meaning": "一滴泪顺着她的脸颊流下来。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 87
+        }
+      ]
+    }
+  ],
+  "park": [
+    {
+      "title": "准备野餐",
+      "words": [
+        {
+          "id": "b1-park-001",
+          "word": "Picknick",
+          "zh": "野餐",
+          "example": "Für das Picknick suchen wir uns einen Platz im Schatten.",
+          "meaning": "我们找个阴凉的地方野餐。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 70
+        },
+        {
+          "id": "b1-park-002",
+          "word": "Korb",
+          "zh": "篮子",
+          "example": "Der Korb ist zu schwer, um ihn allein zu tragen.",
+          "meaning": "篮子太重，一个人提不动。",
+          "article": "der",
+          "source": "gn",
+          "page": 47721
+        },
+        {
+          "id": "b1-park-003",
+          "word": "Thermosflasche",
+          "zh": "保温瓶",
+          "example": "In der Thermosflasche bleibt der Tee bis zum Abend heiß.",
+          "meaning": "保温瓶里的茶到晚上都还是热的。",
+          "article": "die",
+          "source": "gn",
+          "page": 87728
+        },
+        {
+          "id": "b1-park-004",
+          "word": "Büchse",
+          "zh": "罐头",
+          "example": "Wer kann die Büchse ohne Öffner aufmachen?",
+          "meaning": "谁不用开罐器也能打开罐头？",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 29
+        },
+        {
+          "id": "b1-park-005",
+          "word": "Nahrungsmittel",
+          "zh": "食物",
+          "example": "Dieses Nahrungsmittel muss kühl bleiben.",
+          "meaning": "这种食物必须冷藏。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 66
+        },
+        {
+          "id": "b1-park-006",
+          "word": "Aprikose",
+          "zh": "杏",
+          "example": "Die Aprikose ist so reif, dass sie fast zerfällt.",
+          "meaning": "这颗杏熟得快烂了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 19
+        },
+        {
+          "id": "b1-park-007",
+          "word": "Pflaume",
+          "zh": "李子",
+          "example": "Die Pflaume hat einen ziemlich großen Kern.",
+          "meaning": "这颗李子的核挺大。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 70
+        },
+        {
+          "id": "b1-park-008",
+          "word": "Konfitüre",
+          "zh": "果酱",
+          "example": "Die Konfitüre hat unsere Nachbarin selbst gemacht.",
+          "meaning": "果酱是邻居亲手做的。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 56
+        },
+        {
+          "id": "b1-park-009",
+          "word": "Margarine",
+          "zh": "人造黄油",
+          "example": "Die Margarine schmilzt in der Sonne.",
+          "meaning": "人造黄油在阳光下融化。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 62
+        },
+        {
+          "id": "b1-park-010",
+          "word": "Nachspeise",
+          "zh": "甜品",
+          "example": "Als Nachspeise gibt es frisches Obst.",
+          "meaning": "甜点是新鲜水果。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "title": "湖畔散步",
+      "words": [
+        {
+          "id": "b1-park-011",
+          "word": "Ufer",
+          "zh": "岸边",
+          "example": "Am anderen Ufer liegt ein kleines Dorf.",
+          "meaning": "对岸有个小村庄。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 89
+        },
+        {
+          "id": "b1-park-012",
+          "word": "Hügel",
+          "zh": "小山丘",
+          "example": "Vom Hügel aus sieht man den ganzen Park.",
+          "meaning": "从山丘上可以看到整座公园。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 51
+        },
+        {
+          "id": "b1-park-013",
+          "word": "Schatten",
+          "zh": "阴凉处",
+          "example": "Im Schatten ist es angenehm kühl.",
+          "meaning": "阴凉处凉快舒适。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 76
+        },
+        {
+          "id": "b1-park-014",
+          "word": "Gras",
+          "zh": "青草",
+          "example": "Das Gras ist vom Regen noch feucht.",
+          "meaning": "草被雨淋过，还湿着。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 47
+        },
+        {
+          "id": "b1-park-015",
+          "word": "Erde",
+          "zh": "泥土",
+          "example": "Die feuchte Erde klebt an meinen Schuhen.",
+          "meaning": "湿泥粘在我的鞋上。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 36
+        },
+        {
+          "id": "b1-park-016",
+          "word": "Feld",
+          "zh": "田地",
+          "example": "Hinter dem Feld beginnt ein Waldweg.",
+          "meaning": "田地后面有一条林间小路。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 39
+        },
+        {
+          "id": "b1-park-017",
+          "word": "Rand",
+          "zh": "边缘",
+          "example": "Am Rand des Weges wachsen wilde Blumen.",
+          "meaning": "路边长着野花。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 72
+        },
+        {
+          "id": "b1-park-018",
+          "word": "Grünfläche",
+          "zh": "绿地",
+          "example": "Die Grünfläche am See soll auch im Winter offen bleiben.",
+          "meaning": "湖边的绿地冬季也要保持开放。",
+          "article": "die",
+          "source": "gn",
+          "page": 34708
+        },
+        {
+          "id": "b1-park-019",
+          "word": "Steigung",
+          "zh": "坡度",
+          "example": "Wegen der starken Steigung schieben wir die Räder.",
+          "meaning": "因为坡太陡，我们推着自行车走。",
+          "article": "die",
+          "source": "gn",
+          "page": 83447
+        },
+        {
+          "id": "b1-park-020",
+          "word": "Blick",
+          "zh": "景色",
+          "example": "Der Blick über den See lohnt den Aufstieg.",
+          "meaning": "湖景让这趟登高很值得。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "title": "天气变化",
+      "words": [
+        {
+          "id": "b1-park-021",
+          "word": "Wetterbericht",
+          "zh": "天气预报",
+          "example": "Laut Wetterbericht soll es nachmittags regnen.",
+          "meaning": "天气预报说下午要下雨。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 98
+        },
+        {
+          "id": "b1-park-022",
+          "word": "Blitz",
+          "zh": "闪电",
+          "example": "Ein Blitz hat den alten Baum getroffen.",
+          "meaning": "一道闪电击中了那棵老树。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 27
+        },
+        {
+          "id": "b1-park-023",
+          "word": "Donner",
+          "zh": "雷声",
+          "example": "Nach dem Donner rannten alle ins Haus.",
+          "meaning": "雷声过后大家都跑进了屋。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 31
+        },
+        {
+          "id": "b1-park-024",
+          "word": "Hitze",
+          "zh": "酷热",
+          "example": "Wegen der Hitze bleiben wir im Schatten.",
+          "meaning": "天太热，我们待在阴凉处。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 50
+        },
+        {
+          "id": "b1-park-025",
+          "word": "Kälte",
+          "zh": "寒冷",
+          "example": "Trotz der Kälte sitzen einige Leute draußen.",
+          "meaning": "尽管天冷，还有些人坐在户外。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 53
+        },
+        {
+          "id": "b1-park-026",
+          "word": "Sonnenuntergang",
+          "zh": "日落",
+          "example": "Bis zum Sonnenuntergang haben wir das Ufer erreicht.",
+          "meaning": "日落之前我们已经走到了岸边。",
+          "article": "der",
+          "source": "gn",
+          "page": 80857
+        },
+        {
+          "id": "b1-park-027",
+          "word": "Nebel",
+          "zh": "雾",
+          "example": "Im dichten Nebel verschwinden die Bäume.",
+          "meaning": "树木消失在浓雾中。",
+          "article": "der",
+          "source": "gn",
+          "page": 60462
+        },
+        {
+          "id": "b1-park-028",
+          "word": "Mond",
+          "zh": "月亮",
+          "example": "Der Mond spiegelt sich im See.",
+          "meaning": "月亮倒映在湖面上。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 64
+        },
+        {
+          "id": "b1-park-029",
+          "word": "Stern",
+          "zh": "星星",
+          "example": "Der erste Stern ist gerade zu sehen.",
+          "meaning": "第一颗星星刚刚出现。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 83
+        },
+        {
+          "id": "b1-park-030",
+          "word": "Regenbogen",
+          "zh": "彩虹",
+          "example": "Über dem Spielplatz erscheint ein Regenbogen.",
+          "meaning": "游乐场上方出现了一道彩虹。",
+          "article": "der",
+          "source": "gn",
+          "page": 71000
+        }
+      ]
+    },
+    {
+      "title": "公园里的运动",
+      "words": [
+        {
+          "id": "b1-park-031",
+          "word": "Radfahrer",
+          "zh": "骑车人",
+          "example": "Der Radfahrer hat uns zum Glück rechtzeitig gesehen.",
+          "meaning": "幸好骑车人及时看见了我们。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 72
+        },
+        {
+          "id": "b1-park-032",
+          "word": "Fußgänger",
+          "zh": "行人",
+          "example": "Für Fußgänger gibt es einen eigenen Weg.",
+          "meaning": "行人有专用通道。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-park-033",
+          "word": "Geschwindigkeit",
+          "zh": "速度",
+          "example": "Vor der Kurve verringert sie die Geschwindigkeit.",
+          "meaning": "她在转弯前减速。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 45
+        },
+        {
+          "id": "b1-park-034",
+          "word": "Bremse",
+          "zh": "刹车",
+          "example": "Die Bremse am Hinterrad funktioniert nicht richtig.",
+          "meaning": "后轮刹车不太灵。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-park-035",
+          "word": "Tempo",
+          "zh": "速度",
+          "example": "Bei diesem Tempo kann ich nicht mithalten.",
+          "meaning": "这个速度我跟不上。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 86
+        },
+        {
+          "id": "b1-park-036",
+          "word": "Gymnastik",
+          "zh": "体操",
+          "example": "Die Gruppe trifft sich zur Gymnastik im Park.",
+          "meaning": "这组人相约在公园做体操。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 47
+        },
+        {
+          "id": "b1-park-037",
+          "word": "Sportlerin",
+          "zh": "女运动员",
+          "example": "Die Sportlerin bereitet sich auf den Lauf vor.",
+          "meaning": "女运动员正在备赛。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 82
+        },
+        {
+          "id": "b1-park-038",
+          "word": "Rekord",
+          "zh": "纪录",
+          "example": "Er hat seinen eigenen Rekord verbessert.",
+          "meaning": "他刷新了自己的纪录。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 74
+        },
+        {
+          "id": "b1-park-039",
+          "word": "Distanz",
+          "zh": "路程",
+          "example": "Diese Distanz schaffe ich in einer halben Stunde.",
+          "meaning": "这段距离我半小时就能跑完。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 31
+        },
+        {
+          "id": "b1-park-040",
+          "word": "Atem",
+          "zh": "呼吸",
+          "example": "Nach dem Anstieg bin ich außer Atem.",
+          "meaning": "爬完坡我气喘吁吁。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "title": "亲近动物",
+      "words": [
+        {
+          "id": "b1-park-041",
+          "word": "Tierpark",
+          "zh": "动物公园",
+          "example": "Der Tierpark bietet Führungen für Kinder an.",
+          "meaning": "动物公园为儿童提供导览。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 87
+        },
+        {
+          "id": "b1-park-042",
+          "word": "Wildtier",
+          "zh": "野生动物",
+          "example": "Wenn ein Wildtier den Weg kreuzt, bleiben wir stehen.",
+          "meaning": "要是遇到野生动物穿过小路，我们就停下。",
+          "article": "das",
+          "source": "gn",
+          "page": 97192
+        },
+        {
+          "id": "b1-park-043",
+          "word": "Käfig",
+          "zh": "笼子",
+          "example": "Der Käfig muss regelmäßig gereinigt werden.",
+          "meaning": "笼子要定期清理。",
+          "article": "der",
+          "source": "gn",
+          "page": 49713
+        },
+        {
+          "id": "b1-park-044",
+          "word": "Futter",
+          "zh": "饲料",
+          "example": "Das Futter für die Tiere bekommt man am Eingang.",
+          "meaning": "入口处可领取动物饲料。",
+          "article": "das",
+          "source": "gn",
+          "page": 29272
+        },
+        {
+          "id": "b1-park-045",
+          "word": "Ente",
+          "zh": "鸭子",
+          "example": "Die Ente führt ihre Jungen zum Wasser.",
+          "meaning": "母鸭领着小鸭子去水边。",
+          "article": "die",
+          "source": "gn",
+          "page": 22764
+        },
+        {
+          "id": "b1-park-046",
+          "word": "Eichhörnchen",
+          "zh": "松鼠",
+          "example": "Das Eichhörnchen versteckt Nüsse unter dem Laub.",
+          "meaning": "松鼠把坚果藏在落叶下。",
+          "article": "das",
+          "source": "gn",
+          "page": 21056
+        },
+        {
+          "id": "b1-park-047",
+          "word": "Insekt",
+          "zh": "昆虫",
+          "example": "Das Insekt hat mich am Arm gestochen.",
+          "meaning": "昆虫蜇了我的胳膊。",
+          "article": "das",
+          "source": "gn",
+          "page": 41123
+        },
+        {
+          "id": "b1-park-048",
+          "word": "Spur",
+          "zh": "足迹",
+          "example": "Im Schnee ist eine deutliche Spur zu sehen.",
+          "meaning": "雪里有一串清晰的足迹。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 82
+        },
+        {
+          "id": "b1-park-049",
+          "word": "Gefahr",
+          "zh": "危险",
+          "example": "Für kleine Tiere ist der Verkehr eine große Gefahr.",
+          "meaning": "车辆对小动物非常危险。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 44
+        },
+        {
+          "id": "b1-park-050",
+          "word": "Verbot",
+          "zh": "禁令",
+          "example": "Das Verbot gilt auch für kleine Hunde.",
+          "meaning": "小狗也受这条禁令限制。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "title": "绿色周末",
+      "words": [
+        {
+          "id": "b1-park-051",
+          "word": "Umwelt",
+          "zh": "环境",
+          "example": "Wer zu Fuß kommt, schont die Umwelt.",
+          "meaning": "步行前来有利于保护环境。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 90
+        },
+        {
+          "id": "b1-park-052",
+          "word": "Umweltschutz",
+          "zh": "环境保护",
+          "example": "Beim Umweltschutz kann jeder mitmachen.",
+          "meaning": "人人都能参与环保。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 90
+        },
+        {
+          "id": "b1-park-053",
+          "word": "Umweltverschmutzung",
+          "zh": "环境污染",
+          "example": "Die Umweltverschmutzung am Fluss nimmt langsam ab.",
+          "meaning": "河边的污染逐渐减少。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 90
+        },
+        {
+          "id": "b1-park-054",
+          "word": "Kunststoff",
+          "zh": "塑料",
+          "example": "Der Kunststoff lässt sich leicht reinigen.",
+          "meaning": "这种塑料很容易清洗。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 58
+        },
+        {
+          "id": "b1-park-055",
+          "word": "Metall",
+          "zh": "金属",
+          "example": "Die neuen Bänke bestehen aus Metall.",
+          "meaning": "新长椅是金属做的。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 63
+        },
+        {
+          "id": "b1-park-056",
+          "word": "Pfandflasche",
+          "zh": "押金瓶",
+          "example": "Die leere Pfandflasche nehme ich zum Supermarkt mit.",
+          "meaning": "我把空押金瓶带回超市。",
+          "article": "die",
+          "source": "gn",
+          "page": 65729
+        },
+        {
+          "id": "b1-park-057",
+          "word": "Sack",
+          "zh": "大袋子",
+          "example": "Ein Sack reicht für all die leeren Flaschen.",
+          "meaning": "一个大袋子够装下所有空瓶。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-park-058",
+          "word": "Aktion",
+          "zh": "行动",
+          "example": "Die nächste Aktion findet im Mai statt.",
+          "meaning": "下次活动将在五月举行。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 17
+        },
+        {
+          "id": "b1-park-059",
+          "word": "Teilnahme",
+          "zh": "参与",
+          "example": "Die Teilnahme an der Aktion ist freiwillig.",
+          "meaning": "参加这次行动全凭自愿。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 86
+        },
+        {
+          "id": "b1-park-060",
+          "word": "Erholung",
+          "zh": "休息放松",
+          "example": "Nach einer langen Woche brauche ich Erholung.",
+          "meaning": "忙了一周，我需要休息。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 37
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4004 @@
+{
+  "market": [
+    {
+      "title": "逛购物中心",
+      "words": [
+        {
+          "id": "a2-market-001",
+          "word": "Einkaufszentrum",
+          "zh": "购物中心",
+          "example": "Das Einkaufszentrum ist auch am Samstag offen.",
+          "meaning": "购物中心周六也营业。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 13
+        },
+        {
+          "id": "a2-market-002",
+          "word": "Markt",
+          "zh": "集市",
+          "example": "Der Markt findet jeden Freitag statt.",
+          "meaning": "集市每周五举行。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-market-003",
+          "word": "Kaufhaus",
+          "zh": "百货商场",
+          "example": "Das Kaufhaus hat fünf Stockwerke.",
+          "meaning": "这家百货商场有五层。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 18
+        },
+        {
+          "id": "a2-market-004",
+          "word": "Laden",
+          "zh": "店铺",
+          "example": "Der Laden macht gleich zu.",
+          "meaning": "这家店马上打烊。",
+          "source": "goethe-a2",
+          "article": "der",
+          "page": 19
+        },
+        {
+          "id": "a2-market-005",
+          "word": "Bäckerei",
+          "zh": "面包店",
+          "example": "Die Bäckerei liegt gleich um die Ecke.",
+          "meaning": "面包店就在拐角处。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 10
+        },
+        {
+          "id": "a2-market-006",
+          "word": "Metzgerei",
+          "zh": "肉铺",
+          "example": "Die Metzgerei hat heute frische Wurst.",
+          "meaning": "肉铺今天有新鲜香肠。",
+          "article": "die",
+          "source": "gn",
+          "page": 56562
+        },
+        {
+          "id": "a2-market-007",
+          "word": "Kiosk",
+          "zh": "报刊亭",
+          "example": "Der Kiosk verkauft auch Fahrkarten.",
+          "meaning": "报刊亭也卖车票。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-market-008",
+          "word": "Flohmarkt",
+          "zh": "跳蚤市场",
+          "example": "Der Flohmarkt zieht auf den Schulhof um.",
+          "meaning": "跳蚤市场搬到学校操场去了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-market-009",
+          "word": "Kundin",
+          "zh": "女顾客",
+          "example": "Die Kundin möchte etwas umtauschen.",
+          "meaning": "女顾客想换货。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-market-010",
+          "word": "Verkäufer",
+          "zh": "店员",
+          "example": "Der Verkäufer zeigt mir den Weg zur Kasse.",
+          "meaning": "店员告诉我怎么去收银台。",
+          "article": "der",
+          "source": "gn",
+          "page": 92522
+        }
+      ]
+    },
+    {
+      "title": "试穿衣服",
+      "words": [
+        {
+          "id": "a2-market-011",
+          "word": "Kleidung",
+          "zh": "衣物",
+          "example": "Die Kleidung für Kinder ist oben.",
+          "meaning": "童装在楼上。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-market-012",
+          "word": "Anzug",
+          "zh": "西装",
+          "example": "Der Anzug passt dir gut.",
+          "meaning": "这套西装很合你身。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-market-013",
+          "word": "Rock",
+          "zh": "半身裙",
+          "example": "Der Rock ist mir zu lang.",
+          "meaning": "这条裙子对我来说太长了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-market-014",
+          "word": "Größe",
+          "zh": "尺码",
+          "example": "Die Größe steht auf dem Zettel.",
+          "meaning": "尺码写在标签上。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 16
+        },
+        {
+          "id": "a2-market-015",
+          "word": "Farbe",
+          "zh": "颜色",
+          "example": "Die Farbe gefällt meiner Tochter.",
+          "meaning": "我女儿喜欢这个颜色。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-market-016",
+          "word": "Mode",
+          "zh": "时尚",
+          "example": "Die Mode ändert sich schnell.",
+          "meaning": "时尚变化很快。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-market-017",
+          "word": "Stiefel",
+          "zh": "靴子",
+          "example": "Der Stiefel drückt am Fuß.",
+          "meaning": "这只靴子挤脚。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-market-018",
+          "word": "Baumwolle",
+          "zh": "棉花",
+          "example": "Die Baumwolle für dieses Hemd kommt aus Indien.",
+          "meaning": "这件衬衫的棉花来自印度。",
+          "article": "die",
+          "source": "gn",
+          "page": 9513
+        },
+        {
+          "id": "a2-market-019",
+          "word": "Gürtel",
+          "zh": "腰带",
+          "example": "Der Gürtel ist aus Leder.",
+          "meaning": "这条腰带是皮制的。",
+          "article": "der",
+          "source": "gn",
+          "page": 35190
+        },
+        {
+          "id": "a2-market-020",
+          "word": "Umkleidekabine",
+          "zh": "试衣间",
+          "example": "Die Umkleidekabine ist noch besetzt.",
+          "meaning": "试衣间还有人在用。",
+          "article": "die",
+          "source": "gn",
+          "page": 90504
+        }
+      ]
+    },
+    {
+      "title": "日用与配饰",
+      "words": [
+        {
+          "id": "a2-market-021",
+          "word": "Ring",
+          "zh": "戒指",
+          "example": "Der Ring ist ein Geschenk für meine Mutter.",
+          "meaning": "戒指是送给妈妈的礼物。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-market-022",
+          "word": "Kette",
+          "zh": "项链",
+          "example": "Die Kette kostet nur zwölf Euro.",
+          "meaning": "这条项链只卖十二欧元。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 18
+        },
+        {
+          "id": "a2-market-023",
+          "word": "Schirm",
+          "zh": "雨伞",
+          "example": "Der Schirm passt in die Tasche.",
+          "meaning": "这把伞放得进包里。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-market-024",
+          "word": "Brille",
+          "zh": "眼镜",
+          "example": "Die Brille liegt noch beim Optiker.",
+          "meaning": "眼镜还在眼镜店。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-market-025",
+          "word": "Kosmetik",
+          "zh": "化妆品",
+          "example": "Die Kosmetik steht neben dem Shampoo.",
+          "meaning": "化妆品摆在洗发水旁边。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-market-026",
+          "word": "Lippenstift",
+          "zh": "口红",
+          "example": "Der Lippenstift ist mir zu dunkel.",
+          "meaning": "这支口红对我来说颜色太深。",
+          "article": "der",
+          "source": "gn",
+          "page": 52750
+        },
+        {
+          "id": "a2-market-027",
+          "word": "Haarbürste",
+          "zh": "发梳",
+          "example": "Die Haarbürste hat einen langen Griff.",
+          "meaning": "这把发梳有长柄。",
+          "article": "die",
+          "source": "gn",
+          "page": 35250
+        },
+        {
+          "id": "a2-market-028",
+          "word": "Taschentuch",
+          "zh": "纸巾",
+          "example": "Das Taschentuch fällt aus meiner Jacke.",
+          "meaning": "纸巾从我夹克里掉了出来。",
+          "article": "das",
+          "source": "gn",
+          "page": 86585
+        },
+        {
+          "id": "a2-market-029",
+          "word": "Portemonnaie",
+          "zh": "钱包",
+          "example": "Das Portemonnaie ist fast leer.",
+          "meaning": "钱包几乎空了。",
+          "article": "das",
+          "source": "gn",
+          "page": 67537
+        },
+        {
+          "id": "a2-market-030",
+          "word": "Stoff",
+          "zh": "布料",
+          "example": "Der Stoff fühlt sich weich an.",
+          "meaning": "这种布料摸起来很柔软。",
+          "article": "der",
+          "source": "gn",
+          "page": 84077
+        }
+      ]
+    },
+    {
+      "title": "挑选生鲜",
+      "words": [
+        {
+          "id": "a2-market-031",
+          "word": "Bohne",
+          "zh": "菜豆",
+          "example": "Die Bohne ist noch zu hart.",
+          "meaning": "这颗菜豆还太硬。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-market-032",
+          "word": "Fisch",
+          "zh": "鱼",
+          "example": "Der Fisch kommt frisch vom Hafen.",
+          "meaning": "鱼刚从港口运来。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-market-033",
+          "word": "Rind",
+          "zh": "牛",
+          "example": "Das Rind steht auf der Weide.",
+          "meaning": "牛站在牧场上。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-market-034",
+          "word": "Schwein",
+          "zh": "猪",
+          "example": "Das Schwein frisst einen Apfel.",
+          "meaning": "猪在吃苹果。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 25
+        },
+        {
+          "id": "a2-market-035",
+          "word": "Nudel",
+          "zh": "面条",
+          "example": "Die Nudel ist fast einen Meter lang.",
+          "meaning": "这根面条差不多有一米长。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 22
+        },
+        {
+          "id": "a2-market-036",
+          "word": "Lauch",
+          "zh": "韭葱",
+          "example": "Der Lauch kommt heute aus der Region.",
+          "meaning": "今天的韭葱是本地产的。",
+          "source": "gn",
+          "article": "der",
+          "page": 51006
+        },
+        {
+          "id": "a2-market-037",
+          "word": "Pilz",
+          "zh": "蘑菇",
+          "example": "Der Pilz wächst unter einem Baum.",
+          "meaning": "这朵蘑菇长在树下。",
+          "article": "der",
+          "source": "gn",
+          "page": 66505
+        },
+        {
+          "id": "a2-market-038",
+          "word": "Traube",
+          "zh": "葡萄",
+          "example": "Die Traube schmeckt ziemlich sauer.",
+          "meaning": "这颗葡萄吃起来挺酸。",
+          "article": "die",
+          "source": "gn",
+          "page": 89003
+        },
+        {
+          "id": "a2-market-039",
+          "word": "Kohl",
+          "zh": "卷心菜",
+          "example": "Der Kohl reicht für zwei Mahlzeiten.",
+          "meaning": "这颗卷心菜够吃两顿。",
+          "article": "der",
+          "source": "gn",
+          "page": 46558
+        },
+        {
+          "id": "a2-market-040",
+          "word": "Butter",
+          "zh": "黄油",
+          "example": "Die Butter ist heute billiger als sonst.",
+          "meaning": "黄油今天比平时便宜。",
+          "source": "goethe-a2",
+          "article": "die",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "title": "家居与电器",
+      "words": [
+        {
+          "id": "a2-market-041",
+          "word": "Haushalt",
+          "zh": "家庭生活",
+          "example": "Der Haushalt kostet uns jeden Monat viel Geld.",
+          "meaning": "家里的日常开销每月都不小。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-market-042",
+          "word": "Gerät",
+          "zh": "设备",
+          "example": "Das Gerät braucht wenig Strom.",
+          "meaning": "这台设备很省电。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 16
+        },
+        {
+          "id": "a2-market-043",
+          "word": "Maschine",
+          "zh": "机器",
+          "example": "Die Maschine macht zu viel Lärm.",
+          "meaning": "这台机器太吵了。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-market-044",
+          "word": "Fernseher",
+          "zh": "电视机",
+          "example": "Der Fernseher steht direkt am Eingang.",
+          "meaning": "电视机就摆在入口。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-market-045",
+          "word": "Spülmaschine",
+          "zh": "洗碗机",
+          "example": "Die Spülmaschine spart viel Wasser.",
+          "meaning": "这台洗碗机很省水。",
+          "article": "die",
+          "source": "gn",
+          "page": 82605
+        },
+        {
+          "id": "a2-market-046",
+          "word": "Batterie",
+          "zh": "电池",
+          "example": "Die Batterie ist schon leer.",
+          "meaning": "电池已经没电了。",
+          "article": "die",
+          "source": "gn",
+          "page": 9280
+        },
+        {
+          "id": "a2-market-047",
+          "word": "Kaffeemaschine",
+          "zh": "咖啡机",
+          "example": "Die Kaffeemaschine ist heute im Angebot.",
+          "meaning": "咖啡机今天特价。",
+          "article": "die",
+          "source": "gn",
+          "page": 43151
+        },
+        {
+          "id": "a2-market-048",
+          "word": "Wasserkocher",
+          "zh": "电热水壶",
+          "example": "Der Wasserkocher schaltet sich selbst aus.",
+          "meaning": "电热水壶会自动断电。",
+          "article": "der",
+          "source": "gn",
+          "page": 95399
+        },
+        {
+          "id": "a2-market-049",
+          "word": "Glühbirne",
+          "zh": "灯泡",
+          "example": "Die Glühbirne passt nicht in die Lampe.",
+          "meaning": "这个灯泡装不上这盏灯。",
+          "article": "die",
+          "source": "gn",
+          "page": 33350
+        },
+        {
+          "id": "a2-market-050",
+          "word": "Anleitung",
+          "zh": "使用说明",
+          "example": "Die Anleitung ist nur auf Deutsch.",
+          "meaning": "说明书只有德文版。",
+          "article": "die",
+          "source": "gn",
+          "page": 4485
+        }
+      ]
+    },
+    {
+      "title": "核对购物清单",
+      "words": [
+        {
+          "id": "a2-market-051",
+          "word": "Zettel",
+          "zh": "便条",
+          "example": "Der Zettel hängt am Kühlschrank.",
+          "meaning": "便条贴在冰箱上。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 31
+        },
+        {
+          "id": "a2-market-052",
+          "word": "Menge",
+          "zh": "用量",
+          "example": "Auf der Liste fehlt die genaue Menge an Mehl.",
+          "meaning": "清单上没有写面粉的确切用量。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-market-053",
+          "word": "Qualität",
+          "zh": "质量",
+          "example": "Die Qualität ist besser als letztes Jahr.",
+          "meaning": "质量比去年好。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-market-054",
+          "word": "Unterschied",
+          "zh": "区别",
+          "example": "Der Unterschied liegt im Preis.",
+          "meaning": "区别在于价格。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 28
+        },
+        {
+          "id": "a2-market-055",
+          "word": "Rest",
+          "zh": "剩余部分",
+          "example": "Der Rest kommt in den Kühlschrank.",
+          "meaning": "剩下的放进冰箱。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-market-056",
+          "word": "Taschengeld",
+          "zh": "零花钱",
+          "example": "Das Taschengeld reicht für ein Eis.",
+          "meaning": "零花钱够买个冰激凌。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-market-057",
+          "word": "Cent",
+          "zh": "欧分",
+          "example": "Der Cent fehlt noch an der Kasse.",
+          "meaning": "结账时还差这一欧分。",
+          "article": "der",
+          "source": "gn",
+          "page": 15742
+        },
+        {
+          "id": "a2-market-058",
+          "word": "Kassenbon",
+          "zh": "购物小票",
+          "example": "Der Kassenbon ist wichtig für den Umtausch.",
+          "meaning": "换货需要购物小票。",
+          "article": "der",
+          "source": "gn",
+          "page": 44299
+        },
+        {
+          "id": "a2-market-059",
+          "word": "Unterschrift",
+          "zh": "签名",
+          "example": "Die Unterschrift kommt unten auf das Formular.",
+          "meaning": "要在表格下方签名。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 28
+        },
+        {
+          "id": "a2-market-060",
+          "word": "Tausch",
+          "zh": "交换",
+          "example": "Der Tausch ist für beide Seiten gut.",
+          "meaning": "这次交换对双方都有好处。",
+          "article": "der",
+          "source": "gn",
+          "page": 86755
+        }
+      ]
+    }
+  ],
+  "metro": [
+    {
+      "title": "车站服务",
+      "words": [
+        {
+          "id": "a2-metro-001",
+          "word": "Bahnhof",
+          "zh": "火车站",
+          "example": "Der Bahnhof liegt mitten in der Stadt.",
+          "meaning": "火车站就在市中心。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 10
+        },
+        {
+          "id": "a2-metro-002",
+          "word": "Bahn",
+          "zh": "火车",
+          "example": "Die Bahn ist oft schneller als das Auto.",
+          "meaning": "坐火车常常比开车快。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 10
+        },
+        {
+          "id": "a2-metro-003",
+          "word": "Abfahrt",
+          "zh": "发车",
+          "example": "Die Abfahrt ist um Viertel nach neun.",
+          "meaning": "九点一刻发车。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-metro-004",
+          "word": "Verspätung",
+          "zh": "晚点",
+          "example": "Die Verspätung beträgt zehn Minuten.",
+          "meaning": "晚点十分钟。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-metro-005",
+          "word": "Schalter",
+          "zh": "服务窗口",
+          "example": "Der Schalter öffnet erst um acht.",
+          "meaning": "窗口八点才开。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-metro-006",
+          "word": "Auskunft",
+          "zh": "问询处",
+          "example": "Die Auskunft ist neben der großen Uhr.",
+          "meaning": "问询处就在大钟旁。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 9
+        },
+        {
+          "id": "a2-metro-007",
+          "word": "Ermäßigung",
+          "zh": "优惠",
+          "example": "Die Ermäßigung gilt nur für Studenten.",
+          "meaning": "这项优惠只适用于大学生。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-metro-008",
+          "word": "Information",
+          "zh": "信息",
+          "example": "Die Information steht auch in der App.",
+          "meaning": "这条信息在应用里也能看到。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 18
+        },
+        {
+          "id": "a2-metro-009",
+          "word": "Wartezeit",
+          "zh": "等候时间",
+          "example": "Die Wartezeit ist heute kurz.",
+          "meaning": "今天等候时间很短。",
+          "article": "die",
+          "source": "gn",
+          "page": 95261
+        },
+        {
+          "id": "a2-metro-010",
+          "word": "Haltepunkt",
+          "zh": "停靠站",
+          "example": "Der Haltepunkt liegt vor dem Tunnel.",
+          "meaning": "停靠站在隧道前。",
+          "article": "der",
+          "source": "gn",
+          "page": 35746
+        }
+      ]
+    },
+    {
+      "title": "开车去换乘",
+      "words": [
+        {
+          "id": "a2-metro-011",
+          "word": "Auto",
+          "zh": "汽车",
+          "example": "Das Auto steht schon vor der Tür.",
+          "meaning": "汽车已经停在门前。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 9
+        },
+        {
+          "id": "a2-metro-012",
+          "word": "Führerschein",
+          "zh": "驾驶证",
+          "example": "Der Führerschein liegt noch zu Hause.",
+          "meaning": "驾照还在家里。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-metro-013",
+          "word": "Autobahn",
+          "zh": "高速公路",
+          "example": "Die Autobahn führt nach Köln.",
+          "meaning": "这条高速公路通往科隆。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 9
+        },
+        {
+          "id": "a2-metro-014",
+          "word": "Motor",
+          "zh": "发动机",
+          "example": "Der Motor läuft wieder gut.",
+          "meaning": "发动机又能正常运转了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-metro-015",
+          "word": "Reifen",
+          "zh": "轮胎",
+          "example": "Der Reifen verliert Luft.",
+          "meaning": "轮胎在漏气。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-metro-016",
+          "word": "Werkstatt",
+          "zh": "修理厂",
+          "example": "Die Werkstatt repariert auch Fahrräder.",
+          "meaning": "修理厂也修自行车。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 30
+        },
+        {
+          "id": "a2-metro-017",
+          "word": "Garage",
+          "zh": "车库",
+          "example": "Die Garage ist zu klein für zwei Autos.",
+          "meaning": "车库停不下两辆汽车。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-metro-018",
+          "word": "Tankstelle",
+          "zh": "加油站",
+          "example": "Die Tankstelle ist rund um die Uhr offen.",
+          "meaning": "加油站全天营业。",
+          "article": "die",
+          "source": "gn",
+          "page": 86411
+        },
+        {
+          "id": "a2-metro-019",
+          "word": "Benzin",
+          "zh": "汽油",
+          "example": "Das Benzin ist an dieser Tankstelle günstiger.",
+          "meaning": "这家加油站的汽油更便宜。",
+          "article": "das",
+          "source": "gn",
+          "page": 10323
+        },
+        {
+          "id": "a2-metro-020",
+          "word": "Motorroller",
+          "zh": "小型摩托车",
+          "example": "Der Motorroller steht hinter dem Bus.",
+          "meaning": "小型摩托车停在公交车后面。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "title": "路上有情况",
+      "words": [
+        {
+          "id": "a2-metro-021",
+          "word": "Verkehr",
+          "zh": "交通",
+          "example": "Der Verkehr ist morgens besonders stark.",
+          "meaning": "早晨车流特别大。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-metro-022",
+          "word": "Baustelle",
+          "zh": "施工现场",
+          "example": "Die Baustelle blockiert den Radweg.",
+          "meaning": "施工现场挡住了自行车道。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 10
+        },
+        {
+          "id": "a2-metro-023",
+          "word": "Unfall",
+          "zh": "事故",
+          "example": "Der Unfall ist an der Kreuzung passiert.",
+          "meaning": "事故发生在十字路口。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 28
+        },
+        {
+          "id": "a2-metro-024",
+          "word": "Polizei",
+          "zh": "警察",
+          "example": "Die Polizei sperrt die Straße.",
+          "meaning": "警方封锁了这条路。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-metro-025",
+          "word": "Reparatur",
+          "zh": "修理",
+          "example": "Die Reparatur dauert bis morgen.",
+          "meaning": "要修到明天。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-metro-026",
+          "word": "Licht",
+          "zh": "灯光",
+          "example": "Das Licht im Tunnel ist aus.",
+          "meaning": "隧道里的灯灭了。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-metro-027",
+          "word": "Brücke",
+          "zh": "桥",
+          "example": "Die Brücke ist nur für Fußgänger offen.",
+          "meaning": "这座桥仅供行人通行。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-metro-028",
+          "word": "Stau",
+          "zh": "堵车",
+          "example": "Der Stau beginnt kurz vor der Ausfahrt.",
+          "meaning": "快到出口时就开始堵车了。",
+          "article": "der",
+          "source": "gn",
+          "page": 83293
+        },
+        {
+          "id": "a2-metro-029",
+          "word": "Umstieg",
+          "zh": "换乘",
+          "example": "Der Umstieg dauert fünf Minuten.",
+          "meaning": "换乘需要五分钟。",
+          "article": "der",
+          "source": "gn",
+          "page": 90573
+        },
+        {
+          "id": "a2-metro-030",
+          "word": "Tunnel",
+          "zh": "隧道",
+          "example": "Der Tunnel führt unter dem Fluss hindurch.",
+          "meaning": "隧道从河底穿过。",
+          "article": "der",
+          "source": "gn",
+          "page": 89887
+        }
+      ]
+    },
+    {
+      "title": "在城里碰面",
+      "words": [
+        {
+          "id": "a2-metro-031",
+          "word": "Nähe",
+          "zh": "附近",
+          "example": "Die Nähe zum Bahnhof ist praktisch.",
+          "meaning": "靠近火车站很方便。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-metro-032",
+          "word": "Mitte",
+          "zh": "中央",
+          "example": "Die Mitte des Platzes bleibt frei.",
+          "meaning": "广场中央要留空。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-metro-033",
+          "word": "Treffpunkt",
+          "zh": "集合地点",
+          "example": "Der Treffpunkt ist am Brunnen.",
+          "meaning": "集合地点在喷泉旁。",
+          "article": "der",
+          "source": "gn",
+          "page": 89131
+        },
+        {
+          "id": "a2-metro-034",
+          "word": "Hauptstadt",
+          "zh": "首都",
+          "example": "Die Hauptstadt hat ein großes U-Bahn-Netz.",
+          "meaning": "首都有很大的地铁网。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-metro-035",
+          "word": "Dorf",
+          "zh": "村庄",
+          "example": "Das Dorf hat nur eine Haltestelle.",
+          "meaning": "村里只有一处车站。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 12
+        },
+        {
+          "id": "a2-metro-036",
+          "word": "Büro",
+          "zh": "办公室",
+          "example": "Das Büro ist vom Bahnhof aus gut zu Fuß erreichbar.",
+          "meaning": "从车站步行到办公室很方便。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-metro-037",
+          "word": "Erdgeschoss",
+          "zh": "底层",
+          "example": "Das Erdgeschoss hat zwei Eingänge.",
+          "meaning": "底层有两个入口。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-metro-038",
+          "word": "Stockwerk",
+          "zh": "楼层",
+          "example": "Das Stockwerk steht neben dem Namen.",
+          "meaning": "楼层写在名字旁边。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-metro-039",
+          "word": "Post",
+          "zh": "邮局",
+          "example": "Die Post schließt schon um vier.",
+          "meaning": "邮局四点就关门了。",
+          "source": "goethe-a2",
+          "article": "die",
+          "page": 23
+        },
+        {
+          "id": "a2-metro-040",
+          "word": "Kindergarten",
+          "zh": "幼儿园",
+          "example": "Der Kindergarten liegt gegenüber der Schule.",
+          "meaning": "幼儿园在学校对面。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "title": "城市观光",
+      "words": [
+        {
+          "id": "a2-metro-041",
+          "word": "Museum",
+          "zh": "博物馆",
+          "example": "Das Museum ist montags geschlossen.",
+          "meaning": "博物馆周一闭馆。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-metro-042",
+          "word": "Ausstellung",
+          "zh": "展览",
+          "example": "Die Ausstellung endet diesen Sonntag.",
+          "meaning": "展览这周日结束。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 9
+        },
+        {
+          "id": "a2-metro-043",
+          "word": "Eintritt",
+          "zh": "入场费",
+          "example": "Der Eintritt ist für Kinder frei.",
+          "meaning": "儿童免入场费。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 13
+        },
+        {
+          "id": "a2-metro-044",
+          "word": "Sehenswürdigkeit",
+          "zh": "景点",
+          "example": "Die Sehenswürdigkeit ist leicht mit der Bahn zu erreichen.",
+          "meaning": "乘火车很方便就能到这个景点。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 25
+        },
+        {
+          "id": "a2-metro-045",
+          "word": "Rundgang",
+          "zh": "参观路线",
+          "example": "Der Rundgang beginnt im Hof.",
+          "meaning": "参观从院子里开始。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-metro-046",
+          "word": "Führung",
+          "zh": "导览",
+          "example": "Die Führung dauert eine Stunde.",
+          "meaning": "导览持续一小时。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-metro-047",
+          "word": "Zoo",
+          "zh": "动物园",
+          "example": "Der Zoo ist nur drei Stationen entfernt.",
+          "meaning": "动物园只隔三站。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 31
+        },
+        {
+          "id": "a2-metro-048",
+          "word": "Bibliothek",
+          "zh": "图书馆",
+          "example": "Die Bibliothek verleiht auch Filme.",
+          "meaning": "图书馆也外借电影。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-metro-049",
+          "word": "Schloss",
+          "zh": "宫殿",
+          "example": "Das Schloss steht oben auf dem Berg.",
+          "meaning": "宫殿坐落在山顶。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 25
+        },
+        {
+          "id": "a2-metro-050",
+          "word": "Tour",
+          "zh": "游览",
+          "example": "Die Tour endet am alten Hafen.",
+          "meaning": "游览在老港口结束。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "title": "坐车去郊外",
+      "words": [
+        {
+          "id": "a2-metro-051",
+          "word": "Fluss",
+          "zh": "河流",
+          "example": "Der Fluss ist hier sehr breit.",
+          "meaning": "这条河在这里很宽。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-metro-052",
+          "word": "Wald",
+          "zh": "森林",
+          "example": "Der Wald beginnt gleich hinter dem Bahnhof.",
+          "meaning": "火车站后面就是森林。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-metro-053",
+          "word": "Landschaft",
+          "zh": "风景",
+          "example": "Die Landschaft sieht im Herbst schön aus.",
+          "meaning": "这里的风景在秋天很美。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-metro-054",
+          "word": "Natur",
+          "zh": "大自然",
+          "example": "Die Natur ist hier noch sehr sauber.",
+          "meaning": "这里的自然环境还很洁净。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-metro-055",
+          "word": "Garten",
+          "zh": "花园",
+          "example": "Der Garten ist für Besucher offen.",
+          "meaning": "花园向游客开放。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-metro-056",
+          "word": "Park",
+          "zh": "公园",
+          "example": "Der Park ist groß genug zum Joggen.",
+          "meaning": "公园很大，适合慢跑。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 22
+        },
+        {
+          "id": "a2-metro-057",
+          "word": "Spaziergang",
+          "zh": "散步",
+          "example": "Der Spaziergang führt am Wasser entlang.",
+          "meaning": "散步路线沿着水边。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-metro-058",
+          "word": "Pferd",
+          "zh": "马",
+          "example": "Das Pferd läuft über das Feld.",
+          "meaning": "马跑过田野。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-metro-059",
+          "word": "Vogel",
+          "zh": "鸟",
+          "example": "Der Vogel sitzt auf dem Schild.",
+          "meaning": "小鸟停在指示牌上。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-metro-060",
+          "word": "Pflanze",
+          "zh": "植物",
+          "example": "Die Pflanze braucht viel Sonne.",
+          "meaning": "这种植物需要充足的阳光。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        }
+      ]
+    }
+  ],
+  "airport": [
+    {
+      "title": "去旅行社",
+      "words": [
+        {
+          "id": "a2-airport-001",
+          "word": "Reisebüro",
+          "zh": "旅行社",
+          "example": "Das Reisebüro bucht den Flug für uns.",
+          "meaning": "旅行社帮我们订机票。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-airport-002",
+          "word": "Plan",
+          "zh": "计划",
+          "example": "Der Plan für den Urlaub steht fest.",
+          "meaning": "假期计划定下来了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-airport-003",
+          "word": "Wunsch",
+          "zh": "愿望",
+          "example": "Der Wunsch meiner Eltern ist eine Reise nach Wien.",
+          "meaning": "我父母想去维也纳旅行。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 31
+        },
+        {
+          "id": "a2-airport-004",
+          "word": "Vorschlag",
+          "zh": "建议",
+          "example": "Der Vorschlag für den Sommer gefällt mir.",
+          "meaning": "我喜欢这个暑假提议。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-airport-005",
+          "word": "Unterkunft",
+          "zh": "住处",
+          "example": "Die Unterkunft liegt in der Altstadt.",
+          "meaning": "住处在老城区。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 28
+        },
+        {
+          "id": "a2-airport-006",
+          "word": "Touristin",
+          "zh": "女游客",
+          "example": "Die Touristin sucht ein günstiges Zimmer.",
+          "meaning": "女游客在找便宜的房间。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-airport-007",
+          "word": "Dauer",
+          "zh": "时长",
+          "example": "Die Dauer der Reise ist noch offen.",
+          "meaning": "旅行天数还没定。",
+          "article": "die",
+          "source": "gn",
+          "page": 17527
+        },
+        {
+          "id": "a2-airport-008",
+          "word": "Kalender",
+          "zh": "日历",
+          "example": "Der Kalender zeigt die Feiertage in Bayern.",
+          "meaning": "日历上标出了巴伐利亚的节日。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 18
+        },
+        {
+          "id": "a2-airport-009",
+          "word": "Reiseziel",
+          "zh": "旅行目的地",
+          "example": "Das Reiseziel liegt am Meer.",
+          "meaning": "旅行目的地在海边。",
+          "article": "das",
+          "source": "gn",
+          "page": 71473
+        },
+        {
+          "id": "a2-airport-010",
+          "word": "Buchung",
+          "zh": "预订",
+          "example": "Die Buchung ist jetzt bestätigt.",
+          "meaning": "预订已确认。",
+          "article": "die",
+          "source": "gn",
+          "page": 14431
+        }
+      ]
+    },
+    {
+      "title": "登机前准备",
+      "words": [
+        {
+          "id": "a2-airport-011",
+          "word": "Ladegerät",
+          "zh": "充电器",
+          "example": "Das Ladegerät steckt noch in der Steckdose.",
+          "meaning": "充电器还插在插座上。",
+          "article": "das",
+          "source": "gn",
+          "page": 50278
+        },
+        {
+          "id": "a2-airport-012",
+          "word": "Fotoapparat",
+          "zh": "照相机",
+          "example": "Der Fotoapparat kommt ins Handgepäck.",
+          "meaning": "照相机要放进随身行李。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-airport-013",
+          "word": "Mobiltelefon",
+          "zh": "手机",
+          "example": "Das Mobiltelefon bleibt beim Start aus.",
+          "meaning": "起飞时手机保持关机。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-airport-014",
+          "word": "Zeitschrift",
+          "zh": "杂志",
+          "example": "Die Zeitschrift ist für den Flug.",
+          "meaning": "杂志是留着坐飞机时看的。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 31
+        },
+        {
+          "id": "a2-airport-015",
+          "word": "Krimi",
+          "zh": "侦探小说",
+          "example": "Der Krimi passt in die kleine Tasche.",
+          "meaning": "这本侦探小说放得进小包。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-airport-016",
+          "word": "Hemdkragen",
+          "zh": "衬衫领",
+          "example": "Der Hemdkragen ist noch nass.",
+          "meaning": "衬衫领口还湿着。",
+          "article": "der",
+          "source": "gn",
+          "page": 37291
+        },
+        {
+          "id": "a2-airport-017",
+          "word": "Regenjacke",
+          "zh": "雨衣",
+          "example": "Die Regenjacke bleibt in meiner Tasche.",
+          "meaning": "雨衣留在我的包里。",
+          "article": "die",
+          "source": "gn",
+          "page": 71016
+        },
+        {
+          "id": "a2-airport-018",
+          "word": "Kulturbeutel",
+          "zh": "洗漱包",
+          "example": "Der Kulturbeutel ist noch im Bad.",
+          "meaning": "洗漱包还在浴室。",
+          "article": "der",
+          "source": "gn",
+          "page": 49063
+        },
+        {
+          "id": "a2-airport-019",
+          "word": "Reisetasche",
+          "zh": "旅行包",
+          "example": "Die Reisetasche ist zu schwer.",
+          "meaning": "旅行包太重了。",
+          "article": "die",
+          "source": "gn",
+          "page": 71459
+        },
+        {
+          "id": "a2-airport-020",
+          "word": "Kopfhörer",
+          "zh": "耳机",
+          "example": "Der Kopfhörer liegt unter dem Sitz.",
+          "meaning": "耳机在座位下面。",
+          "article": "der",
+          "source": "gn",
+          "page": 47638
+        }
+      ]
+    },
+    {
+      "title": "候机大厅",
+      "words": [
+        {
+          "id": "a2-airport-021",
+          "word": "Halle",
+          "zh": "大厅",
+          "example": "Die Halle ist voll mit Familien.",
+          "meaning": "大厅里到处都是一家家出行的人。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-airport-022",
+          "word": "Cafeteria",
+          "zh": "自助餐厅",
+          "example": "Die Cafeteria öffnet in zehn Minuten.",
+          "meaning": "自助餐厅十分钟后开门。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 12
+        },
+        {
+          "id": "a2-airport-023",
+          "word": "Reihe",
+          "zh": "排",
+          "example": "Die Reihe vor uns ist noch leer.",
+          "meaning": "我们前面这排还没人。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-airport-024",
+          "word": "Anzeige",
+          "zh": "显示屏",
+          "example": "Auf der Anzeige steht jetzt Rom.",
+          "meaning": "显示屏上现在写着罗马。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-airport-025",
+          "word": "Gepäckwagen",
+          "zh": "行李推车",
+          "example": "Der Gepäckwagen für die Koffer steht draußen.",
+          "meaning": "放行李箱的推车在外面。",
+          "article": "der",
+          "source": "gn",
+          "page": 31710
+        },
+        {
+          "id": "a2-airport-026",
+          "word": "Besuch",
+          "zh": "来访",
+          "example": "Der Besuch aus Spanien kommt heute an.",
+          "meaning": "西班牙来的客人今天到。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-airport-027",
+          "word": "Dame",
+          "zh": "女士",
+          "example": "Die Dame am Fenster winkt uns zu.",
+          "meaning": "窗边的女士向我们挥手。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 12
+        },
+        {
+          "id": "a2-airport-028",
+          "word": "Herr",
+          "zh": "先生",
+          "example": "Der Herr neben mir fragt nach der Uhrzeit.",
+          "meaning": "旁边的先生问我时间。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-airport-029",
+          "word": "Gruppe",
+          "zh": "团体",
+          "example": "Die Gruppe trifft sich vor dem Café.",
+          "meaning": "旅行团在咖啡馆门前集合。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 16
+        },
+        {
+          "id": "a2-airport-030",
+          "word": "Abflugzeit",
+          "zh": "起飞时间",
+          "example": "Die Abflugzeit steht auf der Bordkarte.",
+          "meaning": "登机牌上写着起飞时间。",
+          "article": "die",
+          "source": "gn",
+          "page": 795
+        }
+      ]
+    },
+    {
+      "title": "在飞机上",
+      "words": [
+        {
+          "id": "a2-airport-031",
+          "word": "Flugzeit",
+          "zh": "飞行时间",
+          "example": "Die Flugzeit beträgt zwei Stunden.",
+          "meaning": "飞行时间是两小时。",
+          "article": "die",
+          "source": "gn",
+          "page": 27418
+        },
+        {
+          "id": "a2-airport-032",
+          "word": "Fensterplatz",
+          "zh": "靠窗座位",
+          "example": "Der Fensterplatz ist noch frei.",
+          "meaning": "靠窗的座位还空着。",
+          "article": "der",
+          "source": "gn",
+          "page": 25920
+        },
+        {
+          "id": "a2-airport-033",
+          "word": "Gang",
+          "zh": "过道",
+          "example": "Der Gang muss frei bleiben.",
+          "meaning": "过道要保持畅通。",
+          "source": "gn",
+          "article": "der",
+          "page": 30008
+        },
+        {
+          "id": "a2-airport-034",
+          "word": "Sitz",
+          "zh": "座椅",
+          "example": "Der Sitz lässt sich nach hinten stellen.",
+          "meaning": "座椅可以往后调。",
+          "article": "der",
+          "source": "gn",
+          "page": 80034
+        },
+        {
+          "id": "a2-airport-035",
+          "word": "Sicherheitsgurt",
+          "zh": "安全带",
+          "example": "Der Sicherheitsgurt ist zu kurz.",
+          "meaning": "安全带太短了。",
+          "article": "der",
+          "source": "gn",
+          "page": 79469
+        },
+        {
+          "id": "a2-airport-036",
+          "word": "Flugbegleiter",
+          "zh": "乘务员",
+          "example": "Der Flugbegleiter bringt uns Wasser.",
+          "meaning": "乘务员给我们送水。",
+          "article": "der",
+          "source": "gn",
+          "page": 27337
+        },
+        {
+          "id": "a2-airport-037",
+          "word": "Angst",
+          "zh": "害怕",
+          "example": "Die Angst vor dem Fliegen ist fast weg.",
+          "meaning": "我几乎不再害怕坐飞机了。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-airport-038",
+          "word": "Luft",
+          "zh": "空气",
+          "example": "Die Luft hier oben ist trocken.",
+          "meaning": "这里高空的空气很干燥。",
+          "source": "gn",
+          "article": "die",
+          "page": 53247
+        },
+        {
+          "id": "a2-airport-039",
+          "word": "Höhe",
+          "zh": "高度",
+          "example": "Die Höhe steht auf dem Bildschirm.",
+          "meaning": "屏幕上显示着飞行高度。",
+          "article": "die",
+          "source": "gn",
+          "page": 39934
+        },
+        {
+          "id": "a2-airport-040",
+          "word": "Notausgang",
+          "zh": "紧急出口",
+          "example": "Der Notausgang ist direkt hinter uns.",
+          "meaning": "紧急出口就在我们后面。",
+          "article": "der",
+          "source": "gn",
+          "page": 61826
+        }
+      ]
+    },
+    {
+      "title": "落地报平安",
+      "words": [
+        {
+          "id": "a2-airport-041",
+          "word": "Internet",
+          "zh": "互联网",
+          "example": "Das Internet funktioniert wieder.",
+          "meaning": "又能上网了。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 18
+        },
+        {
+          "id": "a2-airport-042",
+          "word": "Anruf",
+          "zh": "来电",
+          "example": "Der Anruf kommt aus Hamburg.",
+          "meaning": "电话是从汉堡打来的。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-airport-043",
+          "word": "Anrufbeantworter",
+          "zh": "电话答录机",
+          "example": "Der Anrufbeantworter ist eingeschaltet.",
+          "meaning": "电话答录机开着。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-airport-044",
+          "word": "Mailbox",
+          "zh": "语音信箱",
+          "example": "Die Mailbox ist schon voll.",
+          "meaning": "语音信箱已经满了。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-airport-045",
+          "word": "Kontakt",
+          "zh": "联系",
+          "example": "Der Kontakt mit der Familie ist mir wichtig.",
+          "meaning": "与家人保持联系对我很重要。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-airport-046",
+          "word": "Passwort",
+          "zh": "密码",
+          "example": "Das Passwort steht auf der Karte.",
+          "meaning": "密码写在卡片上。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-airport-047",
+          "word": "Webseite",
+          "zh": "网页",
+          "example": "Die Webseite zeigt die Ankunftszeiten.",
+          "meaning": "网页显示到达时间。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 30
+        },
+        {
+          "id": "a2-airport-048",
+          "word": "Link",
+          "zh": "链接",
+          "example": "Der Link führt zur Karte.",
+          "meaning": "链接会打开地图。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-airport-049",
+          "word": "Briefmarke",
+          "zh": "邮票",
+          "example": "Die Briefmarke kostet fast zwei Euro.",
+          "meaning": "邮票将近两欧元。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-airport-050",
+          "word": "Empfänger",
+          "zh": "收件人",
+          "example": "Der Empfänger wohnt jetzt in Bonn.",
+          "meaning": "收件人现在住在波恩。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "title": "到达目的地",
+      "words": [
+        {
+          "id": "a2-airport-051",
+          "word": "Norden",
+          "zh": "北方",
+          "example": "Der Norden des Landes ist kühler.",
+          "meaning": "这个国家北部更凉爽。",
+          "article": "der",
+          "source": "gn",
+          "page": 61643
+        },
+        {
+          "id": "a2-airport-052",
+          "word": "Süden",
+          "zh": "南方",
+          "example": "Im Süden gibt es viele Strände.",
+          "meaning": "南部有很多海滩。",
+          "article": "der",
+          "source": "gn",
+          "page": 85823
+        },
+        {
+          "id": "a2-airport-053",
+          "word": "Osten",
+          "zh": "东方",
+          "example": "Im Osten geht die Sonne auf.",
+          "meaning": "太阳从东方升起。",
+          "article": "der",
+          "source": "gn",
+          "page": 63614
+        },
+        {
+          "id": "a2-airport-054",
+          "word": "Westen",
+          "zh": "西方",
+          "example": "Der Westen der Stadt liegt am Fluss.",
+          "meaning": "城市西部在河边。",
+          "article": "der",
+          "source": "gn",
+          "page": 96730
+        },
+        {
+          "id": "a2-airport-055",
+          "word": "Hafen",
+          "zh": "港口",
+          "example": "Der Hafen ist vom Hotel aus zu sehen.",
+          "meaning": "从酒店可以看到港口。",
+          "article": "der",
+          "source": "gn",
+          "page": 35392
+        },
+        {
+          "id": "a2-airport-056",
+          "word": "Kultur",
+          "zh": "文化",
+          "example": "Die Kultur der Stadt interessiert uns.",
+          "meaning": "我们对这座城市的文化感兴趣。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-airport-057",
+          "word": "Welt",
+          "zh": "世界",
+          "example": "Die Welt ist größer als unser Dorf.",
+          "meaning": "世界比我们村子大得多。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 30
+        },
+        {
+          "id": "a2-airport-058",
+          "word": "Übersetzung",
+          "zh": "翻译",
+          "example": "Die Übersetzung hilft uns am Schalter.",
+          "meaning": "在窗口办事时译文帮了我们。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 28
+        },
+        {
+          "id": "a2-airport-059",
+          "word": "Erfahrung",
+          "zh": "经历",
+          "example": "Die Erfahrung war neu für mich.",
+          "meaning": "这次经历对我来说很新鲜。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-airport-060",
+          "word": "Rückfahrt",
+          "zh": "返程",
+          "example": "Die Rückfahrt zum Flughafen dauert eine Stunde.",
+          "meaning": "返回机场需要一小时。",
+          "article": "die",
+          "source": "gn",
+          "page": 73654
+        }
+      ]
+    }
+  ],
+  "restaurant": [
+    {
+      "title": "选择餐馆",
+      "words": [
+        {
+          "id": "a2-restaurant-001",
+          "word": "Restaurant",
+          "zh": "餐馆",
+          "example": "Das Restaurant ist am Montag zu.",
+          "meaning": "餐馆周一不营业。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-restaurant-002",
+          "word": "Lokal",
+          "zh": "小餐馆",
+          "example": "Das Lokal hat eine Terrasse.",
+          "meaning": "这家小餐馆有露台。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-restaurant-003",
+          "word": "Café",
+          "zh": "咖啡馆",
+          "example": "Das Café liegt am See.",
+          "meaning": "咖啡馆在湖边。",
+          "article": "das",
+          "source": "gn",
+          "page": 15506
+        },
+        {
+          "id": "a2-restaurant-004",
+          "word": "Imbiss",
+          "zh": "小吃店",
+          "example": "Der Imbiss verkauft warme Würstchen.",
+          "meaning": "这家小吃店卖热香肠。",
+          "article": "der",
+          "source": "gn",
+          "page": 40377
+        },
+        {
+          "id": "a2-restaurant-005",
+          "word": "Pizzeria",
+          "zh": "披萨店",
+          "example": "Die Pizzeria liefert bis zehn Uhr.",
+          "meaning": "披萨店送餐到十点。",
+          "article": "die",
+          "source": "gn",
+          "page": 66680
+        },
+        {
+          "id": "a2-restaurant-006",
+          "word": "Biergarten",
+          "zh": "露天啤酒花园",
+          "example": "Der Biergarten ist nur im Sommer offen.",
+          "meaning": "啤酒花园只在夏天营业。",
+          "article": "der",
+          "source": "gn",
+          "page": 11541
+        },
+        {
+          "id": "a2-restaurant-007",
+          "word": "Terrasse",
+          "zh": "露台",
+          "example": "Die Terrasse liegt im Schatten.",
+          "meaning": "露台在阴凉处。",
+          "article": "die",
+          "source": "gn",
+          "page": 87321
+        },
+        {
+          "id": "a2-restaurant-008",
+          "word": "Öffnungszeit",
+          "zh": "营业时间",
+          "example": "Die Öffnungszeit steht an der Tür.",
+          "meaning": "营业时间写在门上。",
+          "article": "die",
+          "source": "gn",
+          "page": 102026
+        },
+        {
+          "id": "a2-restaurant-009",
+          "word": "Innenhof",
+          "zh": "内院",
+          "example": "Der Innenhof ist heute ruhig.",
+          "meaning": "今天内院很安静。",
+          "article": "der",
+          "source": "gn",
+          "page": 41060
+        },
+        {
+          "id": "a2-restaurant-010",
+          "word": "Nichtraucher",
+          "zh": "不吸烟者",
+          "example": "Der Nichtraucher möchte draußen sitzen.",
+          "meaning": "这位不抽烟的客人想坐在外面。",
+          "article": "der",
+          "source": "gn",
+          "page": 61190
+        }
+      ]
+    },
+    {
+      "title": "三餐安排",
+      "words": [
+        {
+          "id": "a2-restaurant-011",
+          "word": "Frühstück",
+          "zh": "早餐",
+          "example": "Das Frühstück gibt es ab sieben.",
+          "meaning": "七点起供应早餐。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 15
+        },
+        {
+          "id": "a2-restaurant-012",
+          "word": "Mittagessen",
+          "zh": "午餐",
+          "example": "Das Mittagessen ist um zwölf fertig.",
+          "meaning": "午饭十二点做好。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "a2-restaurant-013",
+          "word": "Abendessen",
+          "zh": "晚餐",
+          "example": "Das Abendessen beginnt heute früher.",
+          "meaning": "今天晚饭提前了。",
+          "article": "das",
+          "source": "gn",
+          "page": 619
+        },
+        {
+          "id": "a2-restaurant-014",
+          "word": "Mahlzeit",
+          "zh": "一餐",
+          "example": "Die Mahlzeit ist im Preis enthalten.",
+          "meaning": "这顿饭的费用已经包含在价格里。",
+          "article": "die",
+          "source": "gn",
+          "page": 54282
+        },
+        {
+          "id": "a2-restaurant-015",
+          "word": "Essen",
+          "zh": "饭菜",
+          "example": "Das Essen schmeckt wie zu Hause.",
+          "meaning": "饭菜有家的味道。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-restaurant-016",
+          "word": "Hunger",
+          "zh": "饥饿",
+          "example": "Der Hunger kommt nach dem Training.",
+          "meaning": "练完就饿了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-restaurant-017",
+          "word": "Durst",
+          "zh": "口渴",
+          "example": "Der Durst ist nach zwei Gläsern weg.",
+          "meaning": "喝了两杯就不渴了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 13
+        },
+        {
+          "id": "a2-restaurant-018",
+          "word": "Appetit",
+          "zh": "胃口",
+          "example": "Der Appetit kommt beim Essen.",
+          "meaning": "越吃越有胃口。",
+          "article": "der",
+          "source": "gn",
+          "page": 5226
+        },
+        {
+          "id": "a2-restaurant-019",
+          "word": "Portion",
+          "zh": "一份",
+          "example": "Die Portion ist groß genug für zwei.",
+          "meaning": "这份够两个人吃。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-restaurant-020",
+          "word": "Pausenbrot",
+          "zh": "课间三明治",
+          "example": "Das Pausenbrot steckt in der Schultasche.",
+          "meaning": "课间吃的三明治在书包里。",
+          "article": "das",
+          "source": "gn",
+          "page": 65128
+        }
+      ]
+    },
+    {
+      "title": "点主菜",
+      "words": [
+        {
+          "id": "a2-restaurant-021",
+          "word": "Suppe",
+          "zh": "汤",
+          "example": "Die Suppe ist noch sehr heiß.",
+          "meaning": "汤还很烫。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-restaurant-022",
+          "word": "Pizza",
+          "zh": "披萨",
+          "example": "Die Pizza kommt direkt aus dem Ofen.",
+          "meaning": "披萨刚出炉。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-restaurant-023",
+          "word": "Hamburger",
+          "zh": "汉堡",
+          "example": "Der Hamburger ist ohne Käse.",
+          "meaning": "汉堡没加奶酪。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-restaurant-024",
+          "word": "Schnitzel",
+          "zh": "炸肉排",
+          "example": "Das Schnitzel gibt es mit Salat.",
+          "meaning": "炸肉排配沙拉。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 78
+        },
+        {
+          "id": "a2-restaurant-025",
+          "word": "Steak",
+          "zh": "牛排",
+          "example": "Das Steak ist innen noch rot.",
+          "meaning": "牛排里面还是红的。",
+          "article": "das",
+          "source": "gn",
+          "page": 83351
+        },
+        {
+          "id": "a2-restaurant-026",
+          "word": "Bratwurst",
+          "zh": "烤肠",
+          "example": "Die Bratwurst kommt auf den Grill.",
+          "meaning": "香肠放上了烤架。",
+          "article": "die",
+          "source": "gn",
+          "page": 13642
+        },
+        {
+          "id": "a2-restaurant-027",
+          "word": "Huhn",
+          "zh": "鸡",
+          "example": "Das Huhn ist schon im Ofen.",
+          "meaning": "鸡已经在烤箱里。",
+          "article": "das",
+          "source": "gn",
+          "page": 39301
+        },
+        {
+          "id": "a2-restaurant-028",
+          "word": "Rindfleisch",
+          "zh": "牛肉",
+          "example": "Das Rindfleisch kommt aus Bayern.",
+          "meaning": "牛肉来自巴伐利亚。",
+          "article": "das",
+          "source": "gn",
+          "page": 72493
+        },
+        {
+          "id": "a2-restaurant-029",
+          "word": "Schweinefleisch",
+          "zh": "猪肉",
+          "example": "Das Schweinefleisch ist heute ausverkauft.",
+          "meaning": "猪肉今天卖完了。",
+          "article": "das",
+          "source": "gn",
+          "page": 77792
+        },
+        {
+          "id": "a2-restaurant-030",
+          "word": "Braten",
+          "zh": "烤肉",
+          "example": "Der Braten braucht noch eine Stunde.",
+          "meaning": "烤肉还要一小时。",
+          "source": "gn",
+          "article": "der",
+          "page": 13620
+        }
+      ]
+    },
+    {
+      "title": "调味与厨房",
+      "words": [
+        {
+          "id": "a2-restaurant-031",
+          "word": "Pfeffer",
+          "zh": "胡椒",
+          "example": "Der Pfeffer steht neben dem Salz.",
+          "meaning": "胡椒在盐旁边。",
+          "article": "der",
+          "source": "gn",
+          "page": 65772
+        },
+        {
+          "id": "a2-restaurant-032",
+          "word": "Essig",
+          "zh": "醋",
+          "example": "Der Essig ist für den Salat.",
+          "meaning": "醋是用来拌沙拉的。",
+          "article": "der",
+          "source": "gn",
+          "page": 24040
+        },
+        {
+          "id": "a2-restaurant-033",
+          "word": "Senf",
+          "zh": "芥末酱",
+          "example": "Der Senf ist mir zu scharf.",
+          "meaning": "这芥末酱对我来说太辣了。",
+          "article": "der",
+          "source": "gn",
+          "page": 79060
+        },
+        {
+          "id": "a2-restaurant-034",
+          "word": "Soße",
+          "zh": "酱汁",
+          "example": "Die Soße passt gut zum Fisch.",
+          "meaning": "这酱汁很配鱼。",
+          "article": "die",
+          "source": "gn",
+          "page": 81097
+        },
+        {
+          "id": "a2-restaurant-035",
+          "word": "Gewürz",
+          "zh": "香料",
+          "example": "Das Gewürz riecht nach Zitrone.",
+          "meaning": "这种香料有柠檬香。",
+          "article": "das",
+          "source": "gn",
+          "page": 32737
+        },
+        {
+          "id": "a2-restaurant-036",
+          "word": "Koch",
+          "zh": "厨师",
+          "example": "Der Koch probiert die Suppe.",
+          "meaning": "厨师尝了尝汤。",
+          "source": "gn",
+          "article": "der",
+          "page": 46473
+        },
+        {
+          "id": "a2-restaurant-037",
+          "word": "Messer",
+          "zh": "刀",
+          "example": "Das Messer schneidet nicht gut.",
+          "meaning": "这把刀不快。",
+          "source": "goethe-a2",
+          "article": "das",
+          "page": 21
+        },
+        {
+          "id": "a2-restaurant-038",
+          "word": "Schale",
+          "zh": "小碗",
+          "example": "Die Schale ist voll mit Reis.",
+          "meaning": "小碗里盛满了米饭。",
+          "article": "die",
+          "source": "gn",
+          "page": 74999
+        },
+        {
+          "id": "a2-restaurant-039",
+          "word": "Brett",
+          "zh": "切菜板",
+          "example": "Das Brett ist aus Holz.",
+          "meaning": "切菜板是木头做的。",
+          "article": "das",
+          "source": "gn",
+          "page": 13859
+        },
+        {
+          "id": "a2-restaurant-040",
+          "word": "Grill",
+          "zh": "烤架",
+          "example": "Der Grill steht im Garten.",
+          "meaning": "烤架放在花园里。",
+          "article": "der",
+          "source": "gn",
+          "page": 34147
+        }
+      ]
+    },
+    {
+      "title": "饮品和甜点",
+      "words": [
+        {
+          "id": "a2-restaurant-041",
+          "word": "Tee",
+          "zh": "茶",
+          "example": "Der Tee zieht noch zwei Minuten.",
+          "meaning": "茶还要泡两分钟。",
+          "source": "goethe-a2",
+          "article": "der",
+          "page": 27
+        },
+        {
+          "id": "a2-restaurant-042",
+          "word": "Wein",
+          "zh": "葡萄酒",
+          "example": "Der Wein kommt aus Italien.",
+          "meaning": "葡萄酒来自意大利。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 30
+        },
+        {
+          "id": "a2-restaurant-043",
+          "word": "Bier",
+          "zh": "啤酒",
+          "example": "Das Bier ist alkoholfrei.",
+          "meaning": "这是无酒精啤酒。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 11
+        },
+        {
+          "id": "a2-restaurant-044",
+          "word": "Rotwein",
+          "zh": "红葡萄酒",
+          "example": "Der Rotwein passt zum Braten.",
+          "meaning": "红葡萄酒很配烤肉。",
+          "article": "der",
+          "source": "gn",
+          "page": 73131
+        },
+        {
+          "id": "a2-restaurant-045",
+          "word": "Weißwein",
+          "zh": "白葡萄酒",
+          "example": "Der Weißwein steht kalt.",
+          "meaning": "白葡萄酒正冰着。",
+          "article": "der",
+          "source": "gn",
+          "page": 96238
+        },
+        {
+          "id": "a2-restaurant-046",
+          "word": "Kanne",
+          "zh": "壶",
+          "example": "Die Kanne reicht für uns alle.",
+          "meaning": "这壶茶够大家喝。",
+          "article": "die",
+          "source": "gn",
+          "page": 43675
+        },
+        {
+          "id": "a2-restaurant-047",
+          "word": "Keks",
+          "zh": "饼干",
+          "example": "Der Keks liegt neben der Tasse.",
+          "meaning": "饼干在杯子旁边。",
+          "article": "der",
+          "source": "gn",
+          "page": 44745
+        },
+        {
+          "id": "a2-restaurant-048",
+          "word": "Nachtisch",
+          "zh": "餐后甜点",
+          "example": "Der Nachtisch kostet extra.",
+          "meaning": "餐后甜点另收费。",
+          "article": "der",
+          "source": "gn",
+          "page": 59762
+        },
+        {
+          "id": "a2-restaurant-049",
+          "word": "Pudding",
+          "zh": "布丁",
+          "example": "Der Pudding ist schon kalt.",
+          "meaning": "布丁已经凉了。",
+          "article": "der",
+          "source": "gn",
+          "page": 69006
+        },
+        {
+          "id": "a2-restaurant-050",
+          "word": "Obstkuchen",
+          "zh": "水果蛋糕",
+          "example": "Der Obstkuchen ist frisch gebacken.",
+          "meaning": "水果蛋糕刚烤好。",
+          "article": "der",
+          "source": "gn",
+          "page": 62582
+        }
+      ]
+    },
+    {
+      "title": "用餐服务",
+      "words": [
+        {
+          "id": "a2-restaurant-051",
+          "word": "Kellner",
+          "zh": "服务员",
+          "example": "Der Kellner bringt die Rechnung.",
+          "meaning": "服务员送来账单。",
+          "article": "der",
+          "source": "gn",
+          "page": 44793
+        },
+        {
+          "id": "a2-restaurant-052",
+          "word": "Kellnerin",
+          "zh": "女服务员",
+          "example": "Die Kellnerin empfiehlt den Fisch.",
+          "meaning": "女服务员推荐鱼。",
+          "article": "die",
+          "source": "gn",
+          "page": 44794
+        },
+        {
+          "id": "a2-restaurant-053",
+          "word": "Bestellung",
+          "zh": "订单",
+          "example": "Die Bestellung ist noch nicht fertig.",
+          "meaning": "这单还没做好。",
+          "article": "die",
+          "source": "gn",
+          "page": 10910
+        },
+        {
+          "id": "a2-restaurant-054",
+          "word": "Serviette",
+          "zh": "餐巾",
+          "example": "Die Serviette fällt auf den Boden.",
+          "meaning": "餐巾掉在地上。",
+          "article": "die",
+          "source": "gn",
+          "page": 79243
+        },
+        {
+          "id": "a2-restaurant-055",
+          "word": "Besteck",
+          "zh": "刀叉餐具",
+          "example": "Das Besteck fehlt noch.",
+          "meaning": "餐具还没摆上。",
+          "article": "das",
+          "source": "gn",
+          "page": 10896
+        },
+        {
+          "id": "a2-restaurant-056",
+          "word": "Tischdecke",
+          "zh": "桌布",
+          "example": "Die Tischdecke hat einen Fleck.",
+          "meaning": "桌布上有块污渍。",
+          "article": "die",
+          "source": "gn",
+          "page": 88111
+        },
+        {
+          "id": "a2-restaurant-057",
+          "word": "Trinkgeld",
+          "zh": "小费",
+          "example": "Das Trinkgeld bekommt die Kellnerin.",
+          "meaning": "小费给女服务员。",
+          "article": "das",
+          "source": "gn",
+          "page": 89399
+        },
+        {
+          "id": "a2-restaurant-058",
+          "word": "Bargeld",
+          "zh": "现金",
+          "example": "Das Bargeld reicht nicht für alle.",
+          "meaning": "现金不够付所有人的餐费。",
+          "article": "das",
+          "source": "gn",
+          "page": 9038
+        },
+        {
+          "id": "a2-restaurant-059",
+          "word": "Karte",
+          "zh": "银行卡",
+          "example": "Die Karte wird beim Bezahlen nicht erkannt.",
+          "meaning": "付款时读不出这张银行卡。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 18
+        },
+        {
+          "id": "a2-restaurant-060",
+          "word": "Bedienung",
+          "zh": "服务",
+          "example": "Die Bedienung ist hier sehr freundlich.",
+          "meaning": "这里的服务很亲切。",
+          "article": "die",
+          "source": "gn",
+          "page": 9749
+        }
+      ]
+    }
+  ],
+  "pharmacy": [
+    {
+      "title": "预约看病",
+      "words": [
+        {
+          "id": "a2-pharmacy-001",
+          "word": "Termin",
+          "zh": "预约",
+          "example": "Der Termin ist erst am Donnerstag.",
+          "meaning": "预约要到周四。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-pharmacy-002",
+          "word": "Praxis",
+          "zh": "诊所",
+          "example": "Die Praxis liegt im ersten Stock.",
+          "meaning": "诊所在二楼。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-pharmacy-003",
+          "word": "Sprechstunde",
+          "zh": "门诊时间",
+          "example": "Die Sprechstunde endet um elf.",
+          "meaning": "门诊十一点结束。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-pharmacy-004",
+          "word": "Hausarzt",
+          "zh": "家庭医生",
+          "example": "Der Hausarzt kennt mich schon lange.",
+          "meaning": "家庭医生认识我很久了。",
+          "article": "der",
+          "source": "gn",
+          "page": 36546
+        },
+        {
+          "id": "a2-pharmacy-005",
+          "word": "Zahnarzt",
+          "zh": "牙医",
+          "example": "Der Zahnarzt hat heute noch Zeit.",
+          "meaning": "牙医今天还有空。",
+          "article": "der",
+          "source": "gn",
+          "page": 98878
+        },
+        {
+          "id": "a2-pharmacy-006",
+          "word": "Patient",
+          "zh": "病人",
+          "example": "Der Patient sitzt im Wartezimmer.",
+          "meaning": "病人在候诊室坐着。",
+          "article": "der",
+          "source": "gn",
+          "page": 65026
+        },
+        {
+          "id": "a2-pharmacy-007",
+          "word": "Patientin",
+          "zh": "女病人",
+          "example": "Die Patientin hat starke Schmerzen.",
+          "meaning": "女病人疼得厉害。",
+          "article": "die",
+          "source": "gn",
+          "page": 65036
+        },
+        {
+          "id": "a2-pharmacy-008",
+          "word": "Untersuchung",
+          "zh": "身体检查",
+          "example": "Die Untersuchung dauert nicht lange.",
+          "meaning": "检查用不了多久。",
+          "article": "die",
+          "source": "gn",
+          "page": 91233
+        },
+        {
+          "id": "a2-pharmacy-009",
+          "word": "Wartezimmer",
+          "zh": "候诊室",
+          "example": "Das Wartezimmer ist schon voll.",
+          "meaning": "候诊室已经满了。",
+          "article": "das",
+          "source": "gn",
+          "page": 95262
+        },
+        {
+          "id": "a2-pharmacy-010",
+          "word": "Anmeldung",
+          "zh": "挂号处",
+          "example": "Die Anmeldung ist gleich rechts.",
+          "meaning": "挂号处就在右边。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "身体不适",
+      "words": [
+        {
+          "id": "a2-pharmacy-011",
+          "word": "Körper",
+          "zh": "身体",
+          "example": "Der Körper braucht jetzt Ruhe.",
+          "meaning": "身体现在需要休息。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-pharmacy-012",
+          "word": "Magen",
+          "zh": "胃",
+          "example": "Der Magen tut mir seit gestern weh.",
+          "meaning": "我的胃从昨天起就疼。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-pharmacy-013",
+          "word": "Lunge",
+          "zh": "肺",
+          "example": "Die Lunge ist gesund.",
+          "meaning": "肺部很健康。",
+          "article": "die",
+          "source": "gn",
+          "page": 53429
+        },
+        {
+          "id": "a2-pharmacy-014",
+          "word": "Haut",
+          "zh": "皮肤",
+          "example": "Die Haut ist sehr trocken.",
+          "meaning": "皮肤很干。",
+          "article": "die",
+          "source": "gn",
+          "page": 36726
+        },
+        {
+          "id": "a2-pharmacy-015",
+          "word": "Mund",
+          "zh": "嘴",
+          "example": "Der Mund bleibt kurz offen.",
+          "meaning": "嘴巴要张开一小会儿。",
+          "source": "goethe-a2",
+          "article": "der",
+          "page": 21
+        },
+        {
+          "id": "a2-pharmacy-016",
+          "word": "Zunge",
+          "zh": "舌头",
+          "example": "Die Zunge ist ganz rot.",
+          "meaning": "舌头很红。",
+          "article": "die",
+          "source": "gn",
+          "page": 100403
+        },
+        {
+          "id": "a2-pharmacy-017",
+          "word": "Lippe",
+          "zh": "嘴唇",
+          "example": "Die Lippe blutet ein bisschen.",
+          "meaning": "嘴唇有点出血。",
+          "article": "die",
+          "source": "gn",
+          "page": 52738
+        },
+        {
+          "id": "a2-pharmacy-018",
+          "word": "Stirn",
+          "zh": "额头",
+          "example": "Die Stirn fühlt sich heiß an.",
+          "meaning": "额头摸起来很烫。",
+          "article": "die",
+          "source": "gn",
+          "page": 84029
+        },
+        {
+          "id": "a2-pharmacy-019",
+          "word": "Schulter",
+          "zh": "肩膀",
+          "example": "Die Schulter tut beim Schwimmen weh.",
+          "meaning": "游泳时肩膀疼。",
+          "article": "die",
+          "source": "gn",
+          "page": 77374
+        },
+        {
+          "id": "a2-pharmacy-020",
+          "word": "Finger",
+          "zh": "手指",
+          "example": "Der Finger ist dick und blau.",
+          "meaning": "手指又肿又青。",
+          "article": "der",
+          "source": "gn",
+          "page": 26623
+        }
+      ]
+    },
+    {
+      "title": "感冒与过敏",
+      "words": [
+        {
+          "id": "a2-pharmacy-021",
+          "word": "Krankheit",
+          "zh": "疾病",
+          "example": "Die Krankheit dauert etwa eine Woche.",
+          "meaning": "这种病大概要持续一周。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-pharmacy-022",
+          "word": "Grippe",
+          "zh": "流感",
+          "example": "Die Grippe macht mich sehr müde.",
+          "meaning": "流感让我很疲倦。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 16
+        },
+        {
+          "id": "a2-pharmacy-023",
+          "word": "Husten",
+          "zh": "咳嗽",
+          "example": "Der Husten ist nachts schlimmer.",
+          "meaning": "晚上咳得更厉害。",
+          "source": "gn",
+          "article": "der",
+          "page": 39543
+        },
+        {
+          "id": "a2-pharmacy-024",
+          "word": "Schnupfen",
+          "zh": "感冒流鼻涕",
+          "example": "Der Schnupfen ist fast weg.",
+          "meaning": "感冒流鼻涕的症状快好了。",
+          "article": "der",
+          "source": "gn",
+          "page": 76729
+        },
+        {
+          "id": "a2-pharmacy-025",
+          "word": "Halsweh",
+          "zh": "喉咙痛",
+          "example": "Das Halsweh ist morgens besonders schlimm.",
+          "meaning": "早晨喉咙特别疼。",
+          "article": "das",
+          "source": "gn",
+          "page": 35738
+        },
+        {
+          "id": "a2-pharmacy-026",
+          "word": "Kopfschmerz",
+          "zh": "头痛",
+          "example": "Der Kopfschmerz kommt immer am Abend.",
+          "meaning": "每天晚上都会头痛。",
+          "article": "der",
+          "source": "gn",
+          "page": 47653
+        },
+        {
+          "id": "a2-pharmacy-027",
+          "word": "Allergie",
+          "zh": "过敏",
+          "example": "Die Allergie beginnt im Frühling.",
+          "meaning": "春天开始过敏。",
+          "article": "die",
+          "source": "gn",
+          "page": 3088
+        },
+        {
+          "id": "a2-pharmacy-028",
+          "word": "Staub",
+          "zh": "灰尘",
+          "example": "Der Staub in der Wohnung stört mich.",
+          "meaning": "房间里的灰尘让我不舒服。",
+          "article": "der",
+          "source": "gn",
+          "page": 83294
+        },
+        {
+          "id": "a2-pharmacy-029",
+          "word": "Tier",
+          "zh": "动物",
+          "example": "Das Tier darf nicht ins Wartezimmer.",
+          "meaning": "动物不能进候诊室。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-pharmacy-030",
+          "word": "Pollen",
+          "zh": "花粉",
+          "example": "Der Pollen kommt von einer Birke.",
+          "meaning": "花粉来自一棵桦树。",
+          "article": "der",
+          "source": "gn",
+          "page": 67308
+        }
+      ]
+    },
+    {
+      "title": "药房取药",
+      "words": [
+        {
+          "id": "a2-pharmacy-031",
+          "word": "Rezept",
+          "zh": "处方",
+          "example": "Das Rezept liegt in meiner Tasche.",
+          "meaning": "处方在我包里。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-pharmacy-032",
+          "word": "Tablette",
+          "zh": "药片",
+          "example": "Die Tablette ist schwer zu schlucken.",
+          "meaning": "这片药很难咽。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-pharmacy-033",
+          "word": "Salbe",
+          "zh": "药膏",
+          "example": "Die Salbe riecht nach Kräutern.",
+          "meaning": "药膏有草药味。",
+          "article": "die",
+          "source": "gn",
+          "page": 74106
+        },
+        {
+          "id": "a2-pharmacy-034",
+          "word": "Creme",
+          "zh": "乳霜",
+          "example": "Die Creme ist für trockene Haut.",
+          "meaning": "这款乳霜适合干性皮肤。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 12
+        },
+        {
+          "id": "a2-pharmacy-035",
+          "word": "Hustensaft",
+          "zh": "止咳糖浆",
+          "example": "Der Hustensaft schmeckt süß.",
+          "meaning": "止咳糖浆味道甜。",
+          "article": "der",
+          "source": "gn",
+          "page": 39549
+        },
+        {
+          "id": "a2-pharmacy-036",
+          "word": "Apotheker",
+          "zh": "药剂师",
+          "example": "Der Apotheker erklärt mir die Hinweise auf der Packung.",
+          "meaning": "药剂师给我讲解包装上的说明。",
+          "article": "der",
+          "source": "gn",
+          "page": 5191
+        },
+        {
+          "id": "a2-pharmacy-037",
+          "word": "Apothekerin",
+          "zh": "女药剂师",
+          "example": "Die Apothekerin sucht mein Rezept.",
+          "meaning": "女药剂师在找我的处方。",
+          "article": "die",
+          "source": "gn",
+          "page": 5195
+        },
+        {
+          "id": "a2-pharmacy-038",
+          "word": "Arznei",
+          "zh": "药物",
+          "example": "Die Arznei ist noch nicht da.",
+          "meaning": "药还没到货。",
+          "article": "die",
+          "source": "gn",
+          "page": 5947
+        },
+        {
+          "id": "a2-pharmacy-039",
+          "word": "Kamillentee",
+          "zh": "洋甘菊茶",
+          "example": "Der Kamillentee riecht gut.",
+          "meaning": "洋甘菊茶很香。",
+          "article": "der",
+          "source": "gn",
+          "page": 43486
+        },
+        {
+          "id": "a2-pharmacy-040",
+          "word": "Fieberthermometer",
+          "zh": "体温计",
+          "example": "Das Fieberthermometer zeigt 38 Grad.",
+          "meaning": "体温计显示三十八度。",
+          "article": "das",
+          "source": "gn",
+          "page": 26415
+        }
+      ]
+    },
+    {
+      "title": "小伤口处理",
+      "words": [
+        {
+          "id": "a2-pharmacy-041",
+          "word": "Wunde",
+          "zh": "伤口",
+          "example": "Die Wunde am Knie ist klein.",
+          "meaning": "膝盖上的伤口很小。",
+          "article": "die",
+          "source": "gn",
+          "page": 98184
+        },
+        {
+          "id": "a2-pharmacy-042",
+          "word": "Verletzung",
+          "zh": "受伤",
+          "example": "Die Verletzung ist beim Sport passiert.",
+          "meaning": "这是运动时受的伤。",
+          "article": "die",
+          "source": "gn",
+          "page": 92562
+        },
+        {
+          "id": "a2-pharmacy-043",
+          "word": "Verband",
+          "zh": "绷带",
+          "example": "Der Verband sitzt zu eng.",
+          "meaning": "绷带缠得太紧。",
+          "article": "der",
+          "source": "gn",
+          "page": 91976
+        },
+        {
+          "id": "a2-pharmacy-044",
+          "word": "Blut",
+          "zh": "血液",
+          "example": "Das Blut auf dem Tuch ist schon trocken.",
+          "meaning": "布上的血已经干了。",
+          "article": "das",
+          "source": "gn",
+          "page": 12749
+        },
+        {
+          "id": "a2-pharmacy-045",
+          "word": "Daumen",
+          "zh": "拇指",
+          "example": "Der Daumen ist noch dick.",
+          "meaning": "拇指还肿着。",
+          "article": "der",
+          "source": "gn",
+          "page": 17570
+        },
+        {
+          "id": "a2-pharmacy-046",
+          "word": "Zehe",
+          "zh": "脚趾",
+          "example": "Die Zehe tut im Schuh weh.",
+          "meaning": "穿着鞋时脚趾疼。",
+          "article": "die",
+          "source": "gn",
+          "page": 99112
+        },
+        {
+          "id": "a2-pharmacy-047",
+          "word": "Knochen",
+          "zh": "骨头",
+          "example": "Der Knochen ist nicht gebrochen.",
+          "meaning": "骨头没断。",
+          "article": "der",
+          "source": "gn",
+          "page": 46347
+        },
+        {
+          "id": "a2-pharmacy-048",
+          "word": "Sturz",
+          "zh": "摔倒",
+          "example": "Der Sturz ist gestern passiert.",
+          "meaning": "昨天摔了一跤。",
+          "article": "der",
+          "source": "gn",
+          "page": 84966
+        },
+        {
+          "id": "a2-pharmacy-049",
+          "word": "Hilfe",
+          "zh": "救援",
+          "example": "Die Hilfe kam sehr schnell.",
+          "meaning": "救援来得很快。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 17
+        },
+        {
+          "id": "a2-pharmacy-050",
+          "word": "Notruf",
+          "zh": "紧急呼叫",
+          "example": "Der Notruf ging bei der Polizei ein.",
+          "meaning": "警方接到了紧急呼叫。",
+          "article": "der",
+          "source": "gn",
+          "page": 61908
+        }
+      ]
+    },
+    {
+      "title": "就医手续",
+      "words": [
+        {
+          "id": "a2-pharmacy-051",
+          "word": "Krankenkasse",
+          "zh": "医保机构",
+          "example": "Meine Krankenkasse bezahlt diese Untersuchung.",
+          "meaning": "我的医保机构报销这项检查的费用。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-pharmacy-052",
+          "word": "Krankenversicherung",
+          "zh": "医疗保险",
+          "example": "Gilt meine Krankenversicherung auch im Ausland?",
+          "meaning": "我的医疗保险在国外也有效吗？",
+          "article": "die",
+          "source": "gn",
+          "page": 48142
+        },
+        {
+          "id": "a2-pharmacy-053",
+          "word": "Impfpass",
+          "zh": "疫苗接种本",
+          "example": "Der Impfpass liegt zu Hause.",
+          "meaning": "疫苗接种本在家里。",
+          "article": "der",
+          "source": "gn",
+          "page": 40516
+        },
+        {
+          "id": "a2-pharmacy-054",
+          "word": "Bescheinigung",
+          "zh": "证明",
+          "example": "Die Bescheinigung ist für meinen Arbeitgeber.",
+          "meaning": "这份证明要交给雇主。",
+          "article": "die",
+          "source": "gn",
+          "page": 10734
+        },
+        {
+          "id": "a2-pharmacy-055",
+          "word": "Kopie",
+          "zh": "复印件",
+          "example": "Die Kopie reicht hier aus.",
+          "meaning": "这里交复印件就够了。",
+          "article": "die",
+          "source": "gn",
+          "page": 47680
+        },
+        {
+          "id": "a2-pharmacy-056",
+          "word": "Familienname",
+          "zh": "姓氏",
+          "example": "Der Familienname fehlt auf dem Blatt.",
+          "meaning": "纸上没填姓氏。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-pharmacy-057",
+          "word": "Geburtsdatum",
+          "zh": "出生日期",
+          "example": "Das Geburtsdatum steht unter dem Namen.",
+          "meaning": "出生日期在姓名下面。",
+          "article": "das",
+          "source": "gn",
+          "page": 30465
+        },
+        {
+          "id": "a2-pharmacy-058",
+          "word": "Postleitzahl",
+          "zh": "邮政编码",
+          "example": "Unsere Postleitzahl hat fünf Ziffern.",
+          "meaning": "我们的邮编有五位数字。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 23
+        },
+        {
+          "id": "a2-pharmacy-059",
+          "word": "Erlaubnis",
+          "zh": "许可",
+          "example": "Die Erlaubnis der Eltern fehlt noch.",
+          "meaning": "还缺家长的许可。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 14
+        },
+        {
+          "id": "a2-pharmacy-060",
+          "word": "Bescheid",
+          "zh": "通知书",
+          "example": "Der Bescheid kommt mit der Post.",
+          "meaning": "通知书会邮寄过来。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "日常保健",
+      "words": [
+        {
+          "id": "a2-pharmacy-061",
+          "word": "Gesundheit",
+          "zh": "健康",
+          "example": "Die Gesundheit meiner Familie ist mir wichtig.",
+          "meaning": "家人的健康对我很重要。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 16
+        },
+        {
+          "id": "a2-pharmacy-062",
+          "word": "Ruhe",
+          "zh": "安静",
+          "example": "Die Ruhe im Haus tut mir gut.",
+          "meaning": "家里安静让我很舒服。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 24
+        },
+        {
+          "id": "a2-pharmacy-063",
+          "word": "Schlaf",
+          "zh": "睡眠",
+          "example": "Der Schlaf war heute Nacht unruhig.",
+          "meaning": "昨晚睡得不安稳。",
+          "article": "der",
+          "source": "gn",
+          "page": 75840
+        },
+        {
+          "id": "a2-pharmacy-064",
+          "word": "Stress",
+          "zh": "压力",
+          "example": "Der Stress bei der Arbeit macht mich müde.",
+          "meaning": "工作压力让我疲惫。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-pharmacy-065",
+          "word": "Leben",
+          "zh": "生活",
+          "example": "Das Leben auf dem Land gefällt ihr.",
+          "meaning": "她喜欢乡村生活。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-pharmacy-066",
+          "word": "Alter",
+          "zh": "年龄",
+          "example": "Das Alter spielt hier keine Rolle.",
+          "meaning": "这里年龄并不重要。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-pharmacy-067",
+          "word": "Ernährung",
+          "zh": "饮食",
+          "example": "Die Ernährung hat sich verändert.",
+          "meaning": "饮食发生了变化。",
+          "article": "die",
+          "source": "gn",
+          "page": 23639
+        },
+        {
+          "id": "a2-pharmacy-068",
+          "word": "Bewegung",
+          "zh": "运动",
+          "example": "Die Bewegung an der frischen Luft macht Spaß.",
+          "meaning": "户外运动很有趣。",
+          "article": "die",
+          "source": "gn",
+          "page": 11230
+        },
+        {
+          "id": "a2-pharmacy-069",
+          "word": "Tipp",
+          "zh": "小建议",
+          "example": "Der Tipp kommt von meiner Ärztin.",
+          "meaning": "这是我的女医生给的建议。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-pharmacy-070",
+          "word": "Sonnencreme",
+          "zh": "防晒霜",
+          "example": "Die Sonnencreme liegt im Rucksack.",
+          "meaning": "防晒霜在背包里。",
+          "article": "die",
+          "source": "gn",
+          "page": 80803
+        }
+      ]
+    }
+  ],
+  "gym": [
+    {
+      "title": "办会员卡",
+      "words": [
+        {
+          "id": "a2-gym-001",
+          "word": "Fitnessstudio",
+          "zh": "健身房",
+          "example": "Das Fitnessstudio öffnet um sechs.",
+          "meaning": "健身房六点开门。",
+          "article": "das",
+          "source": "gn",
+          "page": 26840
+        },
+        {
+          "id": "a2-gym-002",
+          "word": "Sportverein",
+          "zh": "体育俱乐部",
+          "example": "Der Sportverein sucht neue Mitglieder.",
+          "meaning": "体育俱乐部在招新会员。",
+          "article": "der",
+          "source": "gn",
+          "page": 82089
+        },
+        {
+          "id": "a2-gym-003",
+          "word": "Mitglied",
+          "zh": "会员",
+          "example": "Das Mitglied darf einen Gast mitbringen.",
+          "meaning": "这位会员可以带一位客人。",
+          "article": "das",
+          "source": "gn",
+          "page": 57339
+        },
+        {
+          "id": "a2-gym-004",
+          "word": "Vertrag",
+          "zh": "合同",
+          "example": "Der Vertrag läuft ein Jahr.",
+          "meaning": "合同期限一年。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-gym-005",
+          "word": "Kurs",
+          "zh": "课程",
+          "example": "Der Kurs findet jeden Freitag statt.",
+          "meaning": "课程安排在每周五。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 19
+        },
+        {
+          "id": "a2-gym-006",
+          "word": "Trainer",
+          "zh": "教练",
+          "example": "Der Trainer zeigt uns die Geräte.",
+          "meaning": "教练给我们介绍器械。",
+          "article": "der",
+          "source": "gn",
+          "page": 88810
+        },
+        {
+          "id": "a2-gym-007",
+          "word": "Trainerin",
+          "zh": "女教练",
+          "example": "Die Trainerin ruft später zurück.",
+          "meaning": "女教练稍后回电话。",
+          "article": "die",
+          "source": "gn",
+          "page": 88814
+        },
+        {
+          "id": "a2-gym-008",
+          "word": "Anfänger",
+          "zh": "初学者",
+          "example": "Der Anfänger braucht mehr Zeit.",
+          "meaning": "初学者需要更多时间。",
+          "article": "der",
+          "source": "gn",
+          "page": 4215
+        },
+        {
+          "id": "a2-gym-009",
+          "word": "Beitrag",
+          "zh": "会费",
+          "example": "Der Beitrag beträgt zwanzig Euro im Monat.",
+          "meaning": "每月会费是二十欧元。",
+          "article": "der",
+          "source": "gn",
+          "page": 10094
+        },
+        {
+          "id": "a2-gym-010",
+          "word": "Probetraining",
+          "zh": "试练",
+          "example": "Das Probetraining ist kostenlos.",
+          "meaning": "试练免费。",
+          "article": "das",
+          "source": "gn",
+          "page": 68228
+        }
+      ]
+    },
+    {
+      "title": "准备运动装备",
+      "words": [
+        {
+          "id": "a2-gym-011",
+          "word": "Sporttasche",
+          "zh": "运动包",
+          "example": "Die Sporttasche liegt im Auto.",
+          "meaning": "运动包在车里。",
+          "article": "die",
+          "source": "gn",
+          "page": 82080
+        },
+        {
+          "id": "a2-gym-012",
+          "word": "Sportschuh",
+          "zh": "运动鞋",
+          "example": "Der Sportschuh passt mir gut.",
+          "meaning": "这只运动鞋很合脚。",
+          "article": "der",
+          "source": "gn",
+          "page": 82067
+        },
+        {
+          "id": "a2-gym-013",
+          "word": "Trikot",
+          "zh": "球衣",
+          "example": "Das Trikot hat die Nummer neun.",
+          "meaning": "球衣上是九号。",
+          "article": "das",
+          "source": "gn",
+          "page": 89361
+        },
+        {
+          "id": "a2-gym-014",
+          "word": "Trainingshose",
+          "zh": "运动裤",
+          "example": "Die Trainingshose ist frisch gewaschen.",
+          "meaning": "这条运动裤刚洗过。",
+          "article": "die",
+          "source": "gn",
+          "page": 88830
+        },
+        {
+          "id": "a2-gym-015",
+          "word": "Helm",
+          "zh": "头盔",
+          "example": "Der Helm ist zu groß.",
+          "meaning": "头盔太大了。",
+          "article": "der",
+          "source": "gn",
+          "page": 37265
+        },
+        {
+          "id": "a2-gym-016",
+          "word": "Schläger",
+          "zh": "球拍",
+          "example": "Der Schläger gehört meiner Schwester.",
+          "meaning": "这支球拍是我妹妹的。",
+          "article": "der",
+          "source": "gn",
+          "page": 76247
+        },
+        {
+          "id": "a2-gym-017",
+          "word": "Sportgerät",
+          "zh": "运动器械",
+          "example": "Das Sportgerät ist gerade frei.",
+          "meaning": "这台运动器械现在空着。",
+          "article": "das",
+          "source": "gn",
+          "page": 82040
+        },
+        {
+          "id": "a2-gym-018",
+          "word": "Ball",
+          "zh": "球",
+          "example": "Der Ball rollt unter die Bank.",
+          "meaning": "球滚到长凳下面去了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 10
+        },
+        {
+          "id": "a2-gym-019",
+          "word": "Seil",
+          "zh": "绳",
+          "example": "Das Seil ist drei Meter lang.",
+          "meaning": "绳子有三米长。",
+          "article": "das",
+          "source": "gn",
+          "page": 78656
+        },
+        {
+          "id": "a2-gym-020",
+          "word": "Umkleide",
+          "zh": "更衣室",
+          "example": "Die Umkleide ist neben der Dusche.",
+          "meaning": "更衣室在淋浴间旁边。",
+          "article": "die",
+          "source": "gn",
+          "page": 90503
+        }
+      ]
+    },
+    {
+      "title": "热身和训练",
+      "words": [
+        {
+          "id": "a2-gym-021",
+          "word": "Training",
+          "zh": "训练",
+          "example": "Das Training dauert heute länger.",
+          "meaning": "今天训练时间更长。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-gym-022",
+          "word": "Anfang",
+          "zh": "开始",
+          "example": "Der Anfang ist oft schwer.",
+          "meaning": "开始时往往很难。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 8
+        },
+        {
+          "id": "a2-gym-023",
+          "word": "Schluss",
+          "zh": "结束",
+          "example": "Um acht ist Schluss.",
+          "meaning": "八点结束。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 25
+        },
+        {
+          "id": "a2-gym-024",
+          "word": "Schritt",
+          "zh": "步子",
+          "example": "Der Schritt ist zu groß.",
+          "meaning": "这一步迈得太大了。",
+          "article": "der",
+          "source": "gn",
+          "page": 77103
+        },
+        {
+          "id": "a2-gym-025",
+          "word": "Runde",
+          "zh": "圈",
+          "example": "Die Runde um den Platz dauert drei Minuten.",
+          "meaning": "绕场一圈要三分钟。",
+          "article": "die",
+          "source": "gn",
+          "page": 73327
+        },
+        {
+          "id": "a2-gym-026",
+          "word": "Kraft",
+          "zh": "力气",
+          "example": "Die Kraft reicht noch für eine Runde.",
+          "meaning": "还有力气再来一圈。",
+          "article": "die",
+          "source": "gn",
+          "page": 48004
+        },
+        {
+          "id": "a2-gym-027",
+          "word": "Gewicht",
+          "zh": "重量",
+          "example": "Das Gewicht lässt sich leicht ändern.",
+          "meaning": "重量很容易调节。",
+          "article": "das",
+          "source": "gn",
+          "page": 32639
+        },
+        {
+          "id": "a2-gym-028",
+          "word": "Muskel",
+          "zh": "肌肉",
+          "example": "Der Muskel tut nach dem Training weh.",
+          "meaning": "训练后这块肌肉疼。",
+          "article": "der",
+          "source": "gn",
+          "page": 58759
+        },
+        {
+          "id": "a2-gym-029",
+          "word": "Läufer",
+          "zh": "跑步者",
+          "example": "Der Läufer läuft jeden Morgen fünf Kilometer.",
+          "meaning": "这名跑者每天早上跑五公里。",
+          "article": "der",
+          "source": "gn",
+          "page": 53688
+        },
+        {
+          "id": "a2-gym-030",
+          "word": "Fitness",
+          "zh": "体能",
+          "example": "Die Fitness wird langsam besser.",
+          "meaning": "体能在慢慢变好。",
+          "article": "die",
+          "source": "gn",
+          "page": 26835
+        }
+      ]
+    },
+    {
+      "title": "球场上",
+      "words": [
+        {
+          "id": "a2-gym-031",
+          "word": "Mannschaft",
+          "zh": "球队",
+          "example": "Die Mannschaft spielt heute in Blau.",
+          "meaning": "球队今天穿蓝色球衣。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 20
+        },
+        {
+          "id": "a2-gym-032",
+          "word": "Team",
+          "zh": "团队",
+          "example": "Das Team trainiert zusammen.",
+          "meaning": "全队一起训练。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-gym-033",
+          "word": "Sportplatz",
+          "zh": "运动场",
+          "example": "Der Sportplatz liegt hinter der Schule.",
+          "meaning": "运动场在学校后面。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-gym-034",
+          "word": "Turnhalle",
+          "zh": "体育馆",
+          "example": "Die Turnhalle bleibt heute zu.",
+          "meaning": "体育馆今天不开放。",
+          "article": "die",
+          "source": "gn",
+          "page": 89965
+        },
+        {
+          "id": "a2-gym-035",
+          "word": "Spielfeld",
+          "zh": "比赛场地",
+          "example": "Das Spielfeld ist nass vom Regen.",
+          "meaning": "场地被雨淋湿了。",
+          "article": "das",
+          "source": "gn",
+          "page": 81601
+        },
+        {
+          "id": "a2-gym-036",
+          "word": "Spieler",
+          "zh": "球员",
+          "example": "Der Spieler wechselt das Trikot.",
+          "meaning": "球员换了件球衣。",
+          "article": "der",
+          "source": "gn",
+          "page": 81574
+        },
+        {
+          "id": "a2-gym-037",
+          "word": "Schiedsrichter",
+          "zh": "裁判",
+          "example": "Der Schiedsrichter pfeift das Spiel an.",
+          "meaning": "裁判吹哨开赛。",
+          "article": "der",
+          "source": "gn",
+          "page": 75508
+        },
+        {
+          "id": "a2-gym-038",
+          "word": "Punkt",
+          "zh": "分数",
+          "example": "Der Punkt geht an unser Team.",
+          "meaning": "这一分归我们队。",
+          "article": "der",
+          "source": "gn",
+          "page": 69116
+        },
+        {
+          "id": "a2-gym-039",
+          "word": "Foul",
+          "zh": "犯规",
+          "example": "Das Foul war deutlich zu sehen.",
+          "meaning": "这次犯规很明显。",
+          "article": "das",
+          "source": "gn",
+          "page": 28046
+        },
+        {
+          "id": "a2-gym-040",
+          "word": "Fan",
+          "zh": "球迷",
+          "example": "Der Fan trägt einen roten Schal.",
+          "meaning": "球迷戴着红围巾。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "title": "选择运动",
+      "words": [
+        {
+          "id": "a2-gym-041",
+          "word": "Sportart",
+          "zh": "运动项目",
+          "example": "Die Sportart ist neu für mich.",
+          "meaning": "这项运动对我来说很新鲜。",
+          "article": "die",
+          "source": "gn",
+          "page": 82018
+        },
+        {
+          "id": "a2-gym-042",
+          "word": "Basketball",
+          "zh": "篮球",
+          "example": "Der Basketball springt über den Zaun.",
+          "meaning": "篮球弹过了栅栏。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 10
+        },
+        {
+          "id": "a2-gym-043",
+          "word": "Volleyball",
+          "zh": "排球",
+          "example": "Der Volleyball liegt im Sand.",
+          "meaning": "排球在沙子上。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "a2-gym-044",
+          "word": "Tennis",
+          "zh": "网球",
+          "example": "Das Tennis im Freien macht mir Spaß.",
+          "meaning": "我喜欢在户外打网球。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 27
+        },
+        {
+          "id": "a2-gym-045",
+          "word": "Tischtennis",
+          "zh": "乒乓球",
+          "example": "Das Tischtennis nach der Schule fällt heute aus.",
+          "meaning": "今天放学后的乒乓球活动取消了。",
+          "article": "das",
+          "source": "gn",
+          "page": 88147
+        },
+        {
+          "id": "a2-gym-046",
+          "word": "Badminton",
+          "zh": "羽毛球",
+          "example": "Beim Badminton spielen wir zu zweit.",
+          "meaning": "我们两个人一起打羽毛球。",
+          "article": "das",
+          "source": "gn",
+          "page": 8392
+        },
+        {
+          "id": "a2-gym-047",
+          "word": "Ski",
+          "zh": "滑雪板",
+          "example": "Der Ski ist für mich zu lang.",
+          "meaning": "这只滑雪板对我来说太长了。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-gym-048",
+          "word": "Rad",
+          "zh": "自行车",
+          "example": "Das Rad braucht einen neuen Reifen.",
+          "meaning": "自行车要换个轮胎。",
+          "article": "das",
+          "source": "gn",
+          "page": 69832
+        },
+        {
+          "id": "a2-gym-049",
+          "word": "Schlittschuh",
+          "zh": "冰鞋",
+          "example": "Der Schlittschuh sitzt noch zu locker.",
+          "meaning": "冰鞋还没系紧。",
+          "article": "der",
+          "source": "gn",
+          "page": 76136
+        },
+        {
+          "id": "a2-gym-050",
+          "word": "Boxen",
+          "zh": "拳击",
+          "example": "Beim Boxen trägt er Handschuhe.",
+          "meaning": "他打拳时戴手套。",
+          "article": "das",
+          "source": "gn",
+          "page": 13413
+        }
+      ]
+    },
+    {
+      "title": "去游泳",
+      "words": [
+        {
+          "id": "a2-gym-051",
+          "word": "Schwimmbad",
+          "zh": "游泳馆",
+          "example": "Das Schwimmbad ist im Winter geschlossen.",
+          "meaning": "游泳馆冬天关闭。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 25
+        },
+        {
+          "id": "a2-gym-052",
+          "word": "Schwimmbrille",
+          "zh": "泳镜",
+          "example": "Die Schwimmbrille ist kaputt.",
+          "meaning": "泳镜坏了。",
+          "article": "die",
+          "source": "gn",
+          "page": 78001
+        },
+        {
+          "id": "a2-gym-053",
+          "word": "Schwimmer",
+          "zh": "游泳者",
+          "example": "Der Schwimmer springt ins Wasser.",
+          "meaning": "游泳者跳进水中。",
+          "article": "der",
+          "source": "gn",
+          "page": 78004
+        },
+        {
+          "id": "a2-gym-054",
+          "word": "Becken",
+          "zh": "池子",
+          "example": "Das Becken ist nicht tief.",
+          "meaning": "池子不深。",
+          "article": "das",
+          "source": "gn",
+          "page": 9694
+        },
+        {
+          "id": "a2-gym-055",
+          "word": "Hallenbad",
+          "zh": "室内泳池",
+          "example": "Das Hallenbad ist besonders bei Regen voll.",
+          "meaning": "下雨时室内泳池格外拥挤。",
+          "article": "das",
+          "source": "gn",
+          "page": 35668
+        },
+        {
+          "id": "a2-gym-056",
+          "word": "Freibad",
+          "zh": "露天泳池",
+          "example": "Das Freibad öffnet im Mai.",
+          "meaning": "露天泳池五月开放。",
+          "article": "das",
+          "source": "gn",
+          "page": 28350
+        },
+        {
+          "id": "a2-gym-057",
+          "word": "Schließfach",
+          "zh": "储物柜",
+          "example": "Das Schließfach kostet einen Euro.",
+          "meaning": "储物柜要一欧元。",
+          "article": "das",
+          "source": "gn",
+          "page": 76117
+        },
+        {
+          "id": "a2-gym-058",
+          "word": "Sauna",
+          "zh": "桑拿房",
+          "example": "Die Sauna ist mir zu heiß.",
+          "meaning": "桑拿房对我来说太热了。",
+          "article": "die",
+          "source": "gn",
+          "page": 74799
+        },
+        {
+          "id": "a2-gym-059",
+          "word": "Handtuchhalter",
+          "zh": "毛巾架",
+          "example": "Der Handtuchhalter ist neben der Dusche.",
+          "meaning": "毛巾架在淋浴间旁。",
+          "article": "der",
+          "source": "gn",
+          "page": 36023
+        },
+        {
+          "id": "a2-gym-060",
+          "word": "Eintrittskarte",
+          "zh": "门票",
+          "example": "Die Eintrittskarte gilt den ganzen Tag.",
+          "meaning": "门票全天有效。",
+          "article": "die",
+          "source": "gn",
+          "page": 21625
+        }
+      ]
+    },
+    {
+      "title": "参加比赛",
+      "words": [
+        {
+          "id": "a2-gym-061",
+          "word": "Wettbewerb",
+          "zh": "比赛",
+          "example": "Der Wettbewerb startet am Samstag.",
+          "meaning": "比赛周六开始。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 30
+        },
+        {
+          "id": "a2-gym-062",
+          "word": "Meisterschaft",
+          "zh": "锦标赛",
+          "example": "Die Meisterschaft findet in Leipzig statt.",
+          "meaning": "锦标赛在莱比锡举行。",
+          "article": "die",
+          "source": "gn",
+          "page": 55947
+        },
+        {
+          "id": "a2-gym-063",
+          "word": "Stadion",
+          "zh": "体育场",
+          "example": "Das Stadion ist fast voll.",
+          "meaning": "体育场快坐满了。",
+          "article": "das",
+          "source": "gn",
+          "page": 82810
+        },
+        {
+          "id": "a2-gym-064",
+          "word": "Sieg",
+          "zh": "胜利",
+          "example": "Der Sieg ist für uns wichtig.",
+          "meaning": "这场胜利对我们很重要。",
+          "source": "gn",
+          "article": "der",
+          "page": 79600
+        },
+        {
+          "id": "a2-gym-065",
+          "word": "Sieger",
+          "zh": "获胜者",
+          "example": "Der Sieger bekommt eine Medaille.",
+          "meaning": "获胜者会拿到奖牌。",
+          "article": "der",
+          "source": "gn",
+          "page": 79611
+        },
+        {
+          "id": "a2-gym-066",
+          "word": "Siegerin",
+          "zh": "女冠军",
+          "example": "Die Siegerin kommt aus Dresden.",
+          "meaning": "女冠军来自德累斯顿。",
+          "article": "die",
+          "source": "gn",
+          "page": 79613
+        },
+        {
+          "id": "a2-gym-067",
+          "word": "Glück",
+          "zh": "运气",
+          "example": "Das Glück war auf unserer Seite.",
+          "meaning": "运气站在我们这边。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 16
+        },
+        {
+          "id": "a2-gym-068",
+          "word": "Spaß",
+          "zh": "乐趣",
+          "example": "Der Spaß ist wichtiger als der Sieg.",
+          "meaning": "乐趣比胜利更重要。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 26
+        },
+        {
+          "id": "a2-gym-069",
+          "word": "Ergebnis",
+          "zh": "结果",
+          "example": "Das Ergebnis steht schon im Internet.",
+          "meaning": "结果已经在网上公布了。",
+          "article": "das",
+          "source": "gn",
+          "page": 23430
+        },
+        {
+          "id": "a2-gym-070",
+          "word": "Erfolg",
+          "zh": "成功",
+          "example": "Der Erfolg macht uns Mut.",
+          "meaning": "这次成功鼓舞了我们。",
+          "article": "der",
+          "source": "gn",
+          "page": 23398
+        }
+      ]
+    }
+  ]
+}

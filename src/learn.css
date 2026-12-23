@@ -1,0 +1,185 @@
+/* Scene navigation and memory progress share the home's warm yellow and
+   the same green as the successful throws. */
+#home-identity{max-width:65%}
+#home-stage{column-gap:9px;row-gap:5px}
+#home-stats,#home-learning{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  color:#e4e6d9;font-size:clamp(13px,1.15vw,16px);font-variant-numeric:tabular-nums
+}
+#home-learning b{color:var(--green)}
+#home-meter{position:relative;background:#0a1512d9;border-radius:4px;height:7px;overflow:hidden;margin:8px 0}
+#home-meter i,#home-meter b{position:absolute;inset:0 auto 0 0;background:var(--accent);width:var(--seen)}
+#home-meter b{width:var(--known);background:var(--green)}
+#due-count{line-height:1;font-size:12px;font-weight:700;padding:3px 5px;border-radius:10px;background:#aee58d;color:#142113}
+dialog#panel:is([data-view="library"],[data-view="journey"]){width:min(94vw,630px)}
+#chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:14px}
+#chapters button{
+  display:grid;grid-template-columns:1fr auto;gap:5px;padding:0 0 6px;min-width:0;
+  background:#24312a;border:1px solid #47544a;overflow:hidden;border-radius:5px;
+  color:var(--paper);font-size:15px;line-height:1.3
+}
+#chapters i{grid-column:span 2;width:100%;aspect-ratio:2.55;background-position:var(--px) var(--py);background-size:202% 202%;background-repeat:no-repeat}
+#chapters b{padding-left:8px;justify-self:start}
+#chapters small{color:#d7decd;font-size:13px;font-weight:600;padding-right:8px}
+#chapters [aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#3c402e}
+#chapters button:hover{border-color:var(--paper)}
+#stages button{padding:9px 10px;font-size:16px;min-height:54px}
+#stages em{font:700 21px var(--ui);color:#a6bcaa;min-width:30px}
+#stages small{font-size:13px}
+#stages [data-kind]:not([data-kind=lesson]) em{color:var(--accent)}
+#stages [data-kind]:not([data-kind=lesson]){background:#363528}
+#stages strong{white-space:nowrap;flex-shrink:0}
+#library,#review-plan{padding:14px 18px 18px}
+#library input,#library select{
+  color:var(--paper);font:inherit;font-size:16px;background:#0e1612;border:1px solid #506054;
+  border-radius:5px;min-width:0;width:100%;min-height:42px;padding:6px 9px
+}
+#library select{font-size:14px}
+#library input:focus-visible,#library select:focus-visible{outline:2px solid var(--accent)}
+#library input::placeholder{color:#a1b5a7}
+.book-top,.upcoming div,.book-example>div,.book-list summary{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.book-top{background:#22342c;border-left:4px solid var(--green);padding:11px 12px}
+.book-top strong,.book-top span,.book-list small{display:block}
+.book-top strong{font:800 24px/1.1 var(--ui);color:#f6efd9}
+.book-top span{font-size:13px;color:var(--green);margin-top:5px}
+.book-top button.primary{font-size:15px;padding-inline:12px}
+.book-guide{margin:12px 0;font-size:14px}
+.book-guide summary{color:#ffdc94;cursor:pointer;padding-block:4px}
+.book-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0 10px}
+#library output{display:block;font-size:13px;color:#b8c5bb;padding-bottom:8px}
+.book-list details{border-top:1px solid #36463e}
+.book-list summary{padding:12px 0;cursor:pointer;line-height:1.3;list-style:none}
+.book-list summary::-webkit-details-marker{display:none}
+.book-list summary b[lang]{font:700 19px/1.15 var(--ui);overflow-wrap:anywhere}
+.book-list small{font-size:13px;color:#c0cfc1;margin-top:3px;font-weight:500}
+.book-mark{flex:none;text-align:right;font-size:14px;color:#d4d7c6}
+.book-mark[data-status=learning]{color:var(--accent)}
+.book-mark[data-status=mastered]{color:var(--green)}
+.book-example{padding:12px 13px 4px;margin-bottom:10px;background:#233029;border-radius:4px}
+.book-example b{font:700 17px/1.25 var(--ui);overflow-wrap:anywhere}
+#library .book-example p{margin:3px 0 10px}
+.book-example button,.more-words{color:var(--accent);padding:0 3px;font-size:14px}
+.more-words{background:#263b32;width:100%;margin-top:10px}
+#review-plan h3{margin:0;color:var(--green)}
+#review-plan button{width:100%;margin-top:6px}
+.upcoming div{padding:12px;background:#223129;border-bottom:1px solid #45584e;font-size:15px}
+.upcoming b{color:var(--accent)}
+@media(max-width:780px),(max-height:620px){
+  #home-stats,#home-learning{font-size:12px}
+  #home-meter{margin:5px 0;height:6px}
+  #home-stage{gap:6px}
+  #home-identity{padding-inline:7px}
+}
+@media(orientation:landscape) and (max-height:460px){
+  #home{padding-bottom:calc(var(--safe-b) + 6px);--top:calc(var(--safe-t) + var(--tool) + 5px)}
+  #home-name{font-size:clamp(25px,9vh,38px);margin-top:3px}
+  #home-topic{margin:2px 0 7px;font-size:13px}
+  #home-stats{margin-top:8px}
+  .home-actions{gap:5px}
+  .home-actions button,#home-start{min-height:44px}
+  #home-identity{min-height:32px;font-size:12px}
+}
+@media(max-width:430px){
+  #library,#review-plan{padding:10px}
+  #chapters{gap:5px}
+  #chapters button{font-size:14px;gap:3px}
+  #chapters b{padding-left:5px}
+  #chapters small{padding-right:5px;font-size:11px}
+  #library select{font-size:13px;padding:4px}
+  .book-list small{font-size:12px}
+  .book-list summary b[lang]{font-size:17px}
+  #stages button{font-size:15px;padding:8px}
+  #stages small{font-size:12px}
+  #stages em{font-size:18px;min-width:22px}
+  #home-identity{min-height:36px;font-size:12px;max-width:61%}
+}
+@media(max-width:350px){
+  #home-identity{max-width:58%}
+
+  #home-stage{font-size:13px}
+  #home-grade{padding:4px 8px}
+  #chapters button{font-size:13px}
+  #chapters small{font-size:10px}
+  .book-top button.primary{font-size:13px;padding-inline:6px}
+  #stages small{max-width:38vw}
+  #due-count{padding:3px;font-size:11px}
+  #home-daily{gap:4px;padding-inline:3px}
+}
+/* Course choices have up to five Chinese characters and three digits. */
+#route-focus{font-size:14px;line-height:1.55;margin-top:3px;color:var(--green)}
+#bibliography a{color:#ffdd93}
+#bibliography :is(#download,#open-book){
+  display:flex;align-items:center;justify-content:center;min-height:44px;
+  margin-top:12px;border:1px solid var(--accent);border-radius:5px;
+  text-decoration:none;font-size:16px;font-weight:800;
+}
+#bibliography #open-book{background:var(--accent);color:#142116}
+#bibliography :is(#download,#open-book):hover{background:#ffdf8d;color:#142116}
+#chapters b{font-size:clamp(13px,3.8vw,16px);text-align:left}
+#stages em{min-width:36px;font-size:19px;text-align:center}
+#stages button{height:auto}
+#stages span{min-width:0;white-space:normal;line-height:1.25}
+#stages b,#stages small{overflow-wrap:anywhere}
+#levels strong{min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+#levels small,#levels svg{flex:none}
+@media(max-width:440px){
+  #bar{gap:6px}
+  #levels{gap:4px;padding-inline:5px}
+  #levels small{font-size:12px;padding:4px 3px}
+  #levels strong{font-size:14px}
+  #levels svg{width:14px}
+}
+@media(max-width:375px){
+  #cabinet:not(.outfit) #bar:not(.on-home) .tools{padding-inline:0}
+}
+@media(max-width:360px){
+  #bar{gap:4px}
+  #bar #go-home{min-width:40px}
+  #levels{gap:3px;padding-inline:4px}
+  #levels strong{font-size:13px}
+  #levels small{padding-inline:2px}
+  #levels svg{width:12px}
+}
+@media(max-width:335px){
+  #levels{gap:2px;padding-inline:3px}
+  #levels strong{font-size:12px}
+  #levels svg{width:10px}
+}
+.book-filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.book-list summary>div:first-child{min-width:0}
+.book-example{overflow-wrap:anywhere}
+#focus-word.stack{flex-direction:column;gap:4px}
+#focus-word.stack #zh{max-width:80vw;text-align:center;font-size:clamp(13px,2.1vh,20px)}
+#term{max-width:85vw}
+@media(max-width:550px){
+  .book-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #chapters button{display:flex;flex-flow:column nowrap;height:auto;gap:3px;padding-bottom:5px}
+  #chapters b,#chapters small{padding:0;text-align:center}
+  #chapters i{flex:none}
+  #chapters small{font-size:11px}
+  #stages em{font-size:16px;min-width:28px}
+  #stages button{gap:7px}
+}
+@media(max-width:390px){
+  #home-stage{letter-spacing:0;font-size:13px}
+  #home-identity{max-width:56%}
+  #home-grade{padding-inline:7px}
+  #chapters b{font-size:13px}
+}
+@media(orientation:landscape) and (max-height:520px){
+  #focus-word.stack{gap:2px}
+  #focus-word.stack #zh{font-size:12px}
+}
+@media(orientation:landscape) and (max-height:350px){
+  #home-name{margin:0;font-size:24px}
+  #home-meter{margin:3px 0;height:4px}
+  #home-stats{margin-top:5px}
+  #home-topic{margin:1px 0 5px}
+  #home-menu{line-height:1.2}
+}
+@media(orientation:landscape) and (max-width:780px){
+  #home-stage{flex-wrap:nowrap}
+  #home-identity{flex:0 1 auto}
+  #home-grade,#home-number,#home-points{flex:none}
+
+}

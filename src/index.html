@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111717">
+<meta name="description" content="把德语名词投进 der、das、die 三个回收桶。360 关，2,520 个名词，从 A1 练到 C2，随时回来复习。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="@@ICON@@">
+<title>Artikel thrower · A1 – C2</title>
+<style>@@STYLE@@</style>
+<!-- three.js and GLTFLoader
+@@LICENSE@@
+-->
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="start" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1.55-.84l13 8a1 1 0 0 1 0 1.68l-13 8A1 1 0 0 1 6 20z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="again" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.5 7.4"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="return" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="skip" viewBox="0 0 24 24"><path d="m5 5 10 7-10 7zM19 5v14"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+  <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0Z"/></symbol>
+  <symbol id="savings" viewBox="0 0 60 52">
+    <path d="M12 30C2 34 1 22 6 22c5 0 2 6-4 3" stroke="#f59a81" stroke-width="2.8"/>
+    <path fill="#ffad98" stroke="none" d="M8 29c0-10 9-17 22-17 3 0 6 .5 9 1.5 4-4 8-4 11-4l-2 10q3 2 5 6h4q2 0 2 2v8q0 2-2 2h-6q-2 3-6 5l-1 6h-8l-1-4H23l-1 4h-8l-1-8Q8 36 8 29Z"/>
+    <path fill="#df725f" stroke="none" d="m41 17 6-4-1.6 7Zm10 11h7v7h-7z"/>
+    <path stroke="#562f2b" stroke-width="2.4" d="M22 18q6-2 12 0m20 13v1"/>
+    <circle cx="44" cy="25" r="2" fill="#36221c" stroke="none"/>
+    <circle cx="28" cy="8" r="7" stroke="#ffdc72" stroke-width="2" fill="#ffb940"/>
+    <path stroke="#986112" stroke-width="2" d="M28 5.5v5"/>
+  </symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 5 3 3 6-5"/></symbol>
+  <symbol id="house" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 10v11h5v-7h4v7h5V10"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4m0 1c5-5 9 4 15-1v10c-6 5-10-4-15 1"/></symbol>
+  <symbol id="shirt" viewBox="0 0 24 24"><path d="M8 3 2 6l2 5 3-1v11h10V10l3 1 2-5-6-3a4 4 0 0 1-8 0Z"/></symbol>
+  <symbol id="cards" viewBox="0 0 24 24"><path d="M6 17 2 5l13-3 .8 3M8 7l14 2-2 13-14-2zM11 12l7 1m-8 3 5 .7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m-6 0 6-6"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 5h4m4 0h10M3 12h10m4 0h4M3 19h4m4 0h10"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="19" r="2"/></symbol>
+  <symbol id="forward" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6M10 20h.3m7.4 0h.3"/></symbol>
+  <symbol id="cycle" viewBox="0 0 28 28"><path d="M5 11 11 1h6l4 7 3-2-2 8-8-2 3-2-4-7-5 9zm12 14H5l-3-5 4-7-3-2 8-2 2 8-3-2-4 7h11zm5-11 5 7-3 5h-7v2l-5-5 5-6v3h6l-4-5Z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<div id="scenery" aria-hidden="true"><div id="location"></div></div>
+<main id="cabinet">
+  <header id="bar">
+    <h1><span id="brand" lang="en"><svg aria-hidden="true"><use href="#cycle"/></svg>Artikel thrower</span>
+      <button id="go-home" aria-label="返回主界面" title="返回主界面" hidden><svg aria-hidden="true"><use href="#house"/></svg></button>
+    </h1>
+    <button type="button" class="level" id="levels" aria-label="选择关卡" title="选择关卡" aria-haspopup="dialog" hidden><small id="level-tag">A1</small><strong id="level-title">超市出口</strong><svg aria-hidden="true"><use href="#down"/></svg></button>
+    <div class="tools">
+      <button id="open-cards" aria-label="我的词卡" title="我的词卡"><svg aria-hidden="true"><use href="#cards"/></svg><span class="caption">词卡</span><i id="due-dot" hidden></i></button>
+      <button id="wardrobe" aria-label="我的形象" title="我的形象"><svg aria-hidden="true"><use href="#shirt"/></svg></button>
+      <button id="quick-sound" aria-label="投掷音效" title="投掷音效"><svg aria-hidden="true"><use href="#sound"/></svg><span class="caption">音效</span></button>
+      <button id="open-options" aria-label="设置与玩法" title="设置与玩法"><svg aria-hidden="true"><use href="#sliders"/></svg><span class="caption">设置</span></button>
+      <button id="home-player" aria-label="个人资料" title="个人资料" aria-haspopup="dialog" hidden><svg aria-hidden="true"><use href="#person"/></svg><span class="caption">个人资料</span></button>
+      <button id="back" aria-label="返回" title="返回" hidden><svg aria-hidden="true"><use href="#return"/></svg></button>
+    </div>
+  </header>
+  <p id="status" role="status">正在准备关卡…</p>
+  <section id="home" aria-label="主界面" hidden>
+    <div id="home-model" aria-hidden="true"></div>
+    <div id="home-menu">
+      <div id="home-stage">
+        <strong id="home-grade"></strong><span id="home-number"></span>
+        <span id="home-identity">
+          <bdi id="home-nickname"></bdi><span id="home-points"></span>
+        </span>
+      </div>
+      <h2 id="home-name"></h2>
+      <p id="home-topic"></p>
+      <div class="home-actions">
+        <button id="home-start" aria-label="开始游戏" title="开始游戏"><svg aria-hidden="true"><use href="#start"/></svg><span class="caption">开始游戏</span></button>
+        <button id="home-daily" aria-label="每日复习" title="每日复习"><svg aria-hidden="true"><use href="#calendar"/></svg><span class="caption">每日复习</span><b id="due-count"></b></button>
+        <button id="home-levels" aria-label="选择关卡" title="选择关卡" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#flag"/></svg><span class="caption">选择关卡</span></button>
+        <button id="home-library" aria-label="我的词库" title="我的词库" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#book"/></svg><span class="caption">我的词库</span></button>
+      </div>
+      <div id="home-stats"></div>
+      <div id="home-meter" aria-hidden="true"><i></i><b></b></div>
+      <div id="home-learning"></div>
+    </div>
+  </section>
+  <section id="play" aria-label="冠词投掷" hidden>
+    <div id="arena">
+      <div id="hud">
+        <div class="progress"><b id="counter"></b><div id="marks" aria-hidden="true"></div></div>
+        <div class="points"><b id="points">0000</b><span id="streak">0 连中</span></div>
+      </div>
+      <div id="field">
+        <img id="street" width="1000" height="666" src="@@SCENE@@" alt="三个分类桶" draggable="false">
+        <div id="targets" role="group" aria-label="把手中物件投进对应的单数第一格定冠词桶">
+          <button data-bin="0" aria-label="左桶 der 阳性" aria-keyshortcuts="1">
+            <span class="sign"><strong lang="de">der</strong><kbd>1</kbd></span>
+          </button>
+          <button data-bin="1" aria-label="中桶 das 中性" aria-keyshortcuts="2">
+            <span class="sign"><strong lang="de">das</strong><kbd>2</kbd></span>
+          </button>
+          <button data-bin="2" aria-label="右桶 die 阴性" aria-keyshortcuts="3">
+            <span class="sign"><strong lang="de">die</strong><kbd>3</kbd></span>
+          </button>
+        </div>
+        <div id="item-drag" aria-hidden="true"></div>
+        <div id="flat-item" hidden aria-hidden="true"></div>
+      </div>
+      <div id="stamp" hidden aria-hidden="true"></div>
+      <div id="focus-word" aria-live="polite" aria-atomic="true">
+        <strong id="term" lang="de"></strong><span id="zh"></span>
+      </div>
+    </div>
+    <div id="console" hidden>
+      <div id="example" hidden><b lang="de" id="sentence"></b><span id="meaning"></span></div>
+      <div id="actions">
+        <button id="hear" aria-label="重听德语词组" title="重听德语词组" hidden><svg aria-hidden="true"><use href="#sound"/></svg></button>
+        <button id="next" aria-label="下一题" title="下一题" hidden><svg aria-hidden="true"><use href="#forward"/></svg></button>
+      </div>
+    </div>
+    <div class="sr" id="announcement" role="status" aria-live="polite"></div>
+  </section>
+  @@CLOSET@@
+  <small id="storage" hidden></small>
+</main>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="panel-top"><h2 id="panel-title"></h2><button id="close" aria-label="关闭" title="关闭"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+  <section id="account" hidden></section>
+  <div id="settings" hidden>
+    <div class="switches">
+      <label>中文释义<input type="checkbox" id="translation"></label>
+      <label>投掷音效<input type="checkbox" id="sound-fx"></label>
+      <label>答后朗读德语<input type="checkbox" id="speech"></label>
+      <label>投掷振动<input type="checkbox" id="vibrate"></label>
+      <label>减少动效<input type="checkbox" id="reduce"></label>
+      <label>快速换题<input type="checkbox" id="auto"></label>
+    </div>
+    <p id="voice-help"></p>
+    <div class="rules">
+      <h3 id="stage-info">冠词投掷</h3>
+      <p>点房子图标右边的关卡名或主界面的「选择关卡」，可以切换场景、继续上次的进度或下载完整词库。</p>
+      <p>看手里的物件，选择对应名词的单数第一格定冠词。阳性选 <b>der</b>，中性选 <b>das</b>，阴性选 <b>die</b>。</p>
+      <p>请按题中词义和德国标准德语的常用形式作答。部分词另有地区用法。考试中遇到多义词时，可参考德语提示。</p>
+      <p>点桶、把手里的物件拖到桶上，或按数字键 1 / 2 / 3。答错会断连，已获得的积分保留。</p>
+      <p id="score-rule">每次答对加 1 分，重玩、复习和手动补投答对都能得分。通关不额外加分。</p>
+      <p>快速模式会直接出下一题。想停下来读例句、重听或补投时，关闭「快速换题」。</p>
+      <p>新词关答错后隔三道题再考，最多穿插三次。所有学过的词都进入间隔复习。当天重玩、补投和跟练不提升掌握等级。</p>
+    </div>
+    <button id="dismiss-help" aria-label="继续游戏" title="继续游戏" class="primary"><svg aria-hidden="true"><use href="#start"/></svg></button>
+  </div>
+  <section id="journey" hidden>
+    <div id="route-meta"></div>
+    <div id="route-focus"></div>
+    <div id="grades" aria-label="按等级选择"></div>
+    <div id="chapters" aria-label="按生活场景选择"></div>
+    <div id="stages"></div>
+    <button id="sources">词库与来源 <svg><use href="#forward"/></svg></button>
+  </section>
+  <section id="bibliography" hidden>
+    <p>A1 到 C2 共 360 关、2,520 个不同名词。每级有 6 个场景，每个场景有 7 关新词和 3 关巩固。</p>
+    <p>A1 到 B1 参考 vhs 和歌德学院词表，补充词及高阶名词用 German Nouns 核对单数词性。分级按词义、搭配和使用场合编排。<a href="https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4#page=131" target="_blank" rel="noopener noreferrer">查看欧洲语言共同参考框架的词汇范围说明</a></p>
+    <div id="references"></div>
+    <a id="open-book" target="_blank" rel="noopener"@@BOOKLINK@@>打开完整词库</a>
+    <a id="download" download="Artikel thrower-词库与来源.html"@@BOOKLINK@@>下载词库与来源</a>
+    <p>如果浏览器没有保存文件，打开完整词库后可选择「打印 / 保存 PDF」。</p>
+    <button id="back-stages" aria-label="返回选关" title="返回选关"><svg aria-hidden="true"><use href="#return"/></svg></button>
+  </section>
+  <section id="library" hidden></section>
+  <section id="review-plan" hidden></section>
+  <section id="album" hidden>
+    <div class="album-meta" id="album-meta"></div>
+    <p id="review-note"></p>
+    <div id="collection"></div>
+    <button id="review" class="primary">复习错词</button>
+  </section>
+  <section id="summary" hidden>
+    <div id="scoreboard">
+      <div id="score-savings" role="img">
+        <svg aria-hidden="true" viewBox="0 0 60 52"><use href="#savings"/></svg>
+        <strong id="lifetime"></strong><span id="total"></span>
+      </div>
+      <div id="results"></div>
+      <div id="reminder"></div>
+    </div>
+    <div class="summary-actions">
+      <button id="list-cards" aria-label="词卡" title="词卡"><svg aria-hidden="true"><use href="#cards"/></svg></button>
+      <button id="restart" aria-label="再来一局" title="再来一局"><svg aria-hidden="true"><use href="#again"/></svg></button>
+      <button id="continue" aria-label="下一关" title="下一关" class="primary"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+    </div>
+  </section>
+  <section id="confirm" hidden>
+    <p>现在进入复习会结束当前这局。已收集的词卡和错词记录会保留。</p>
+    <div class="summary-actions"><button id="cancel-review">返回本局</button><button id="confirm-review" class="primary">进入复习</button></div>
+  </section>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<!-- Props from Kenney Food Kit 2.0, CC0 1.0, https://kenney.nl/assets/food-kit -->
+<script type="application/json" id="props"@@PROPFILE@@>@@PROPS@@</script>
+@@BOOK@@
+<script type="application/octet-stream" id="palette">@@PALETTE@@</script>
+<script type="application/octet-stream" id="hand-data"@@HANDFILE@@>@@HAND@@</script>
+<script type="application/octet-stream" id="second-data"@@SECONDFILE@@>@@SECOND@@</script>
+@@SCRIPT@@
+</body>
+</html>

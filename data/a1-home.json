@@ -1,0 +1,107 @@
+[
+  {
+    "title": "看看新家",
+    "words": [
+      {"id":"a1-home-001","word":"Haus","article":"das","zh":"房子","example":"Das Haus hat zwei Etagen.","meaning":"这栋房子有两层。","source":"gn","page":36532},
+      {"id":"a1-home-002","word":"Wohnung","article":"die","zh":"公寓","example":"Die Wohnung kostet 800 Euro im Monat.","meaning":"这套公寓每月租金为八百欧元。","source":"gn","page":97829},
+      {"id":"a1-home-003","word":"Keller","article":"der","zh":"地下室","example":"Der Keller ist unten links.","meaning":"地下室在楼下左边。","source":"gn","page":44758},
+      {"id":"a1-home-004","word":"Zimmer","article":"das","zh":"房间","example":"Das Zimmer ist für dich.","meaning":"这个房间给你住。","source":"gn","page":99813},
+      {"id":"a1-home-005","word":"Treppe","article":"die","zh":"楼梯","example":"Die Treppe führt nach oben.","meaning":"这段楼梯通往楼上。","source":"gn","page":89200},
+      {"id":"a1-home-006","word":"Dach","article":"das","zh":"屋顶","example":"Das Dach ist rot.","meaning":"屋顶是红色的。","source":"gn","page":17114},
+      {"id":"a1-home-007","word":"Balkon","article":"der","zh":"阳台","example":"Der Balkon ist klein, aber sonnig.","meaning":"阳台虽小，阳光却很好。","source":"gn","page":8656},
+      {"id":"a1-home-008","word":"Fenster","article":"das","zh":"窗户","example":"Das Fenster ist noch offen.","meaning":"窗户还开着。","source":"gn","page":25900},
+      {"id":"a1-home-009","word":"Wand","article":"die","zh":"墙壁","example":"Die Wand ist frisch gestrichen.","meaning":"这面墙刚刷过漆。","source":"gn","page":95054},
+      {"id":"a1-home-010","word":"Wohnzimmer","article":"das","zh":"客厅","example":"Das Wohnzimmer liegt neben der Küche.","meaning":"客厅在厨房旁边。","source":"gn","page":97863}
+    ]
+  },
+  {
+    "title": "布置房间",
+    "words": [
+      {"id":"a1-home-011","word":"Sofa","article":"das","zh":"沙发","example":"Das Sofa steht an der Wand.","meaning":"沙发靠墙放着。","source":"gn","page":80394},
+      {"id":"a1-home-012","word":"Stuhl","article":"der","zh":"椅子","example":"Der Stuhl ist noch frei.","meaning":"这把椅子还没人坐。","source":"gn","page":84879},
+      {"id":"a1-home-013","word":"Lampe","article":"die","zh":"灯","example":"Die Lampe hängt über dem Tisch.","meaning":"灯悬在桌子上方。","source":"gn","page":50474},
+      {"id":"a1-home-014","word":"Schrank","article":"der","zh":"柜子","example":"Der Schrank ist fast leer.","meaning":"柜子里几乎是空的。","source":"gn","page":76902},
+      {"id":"a1-home-015","word":"Regal","article":"das","zh":"置物架","example":"Das Regal ist aus Holz.","meaning":"置物架是木制的。","source":"gn","page":70966},
+      {"id":"a1-home-016","word":"Sessel","article":"der","zh":"单人沙发","example":"Der Sessel ist sehr bequem.","meaning":"这张单人沙发很舒服。","source":"gn","page":79258},
+      {"id":"a1-home-017","word":"Schublade","article":"die","zh":"抽屉","example":"Die Schublade geht nicht auf.","meaning":"抽屉打不开。","source":"gn","page":77167},
+      {"id":"a1-home-018","word":"Teppich","article":"der","zh":"地毯","example":"Der Teppich liegt vor dem Sofa.","meaning":"地毯铺在沙发前。","source":"gn","page":87261},
+      {"id":"a1-home-019","word":"Vorhang","article":"der","zh":"窗帘","example":"Der Vorhang ist zu lang.","meaning":"窗帘太长了。","source":"gn","page":94060},
+      {"id":"a1-home-020","word":"Schreibtisch","article":"der","zh":"书桌","example":"Der Schreibtisch steht am Fenster.","meaning":"书桌摆在窗边。","source":"gn","page":77006}
+    ]
+  },
+  {
+    "title": "在厨房做饭",
+    "words": [
+      {"id":"a1-home-021","word":"Küche","article":"die","zh":"厨房","example":"Die Küche ist gleich rechts.","meaning":"厨房就在右手边。","source":"gn","page":49973},
+      {"id":"a1-home-022","word":"Kühlschrank","article":"der","zh":"冰箱","example":"Der Kühlschrank ist voll.","meaning":"冰箱装满了。","source":"gn","page":50044},
+      {"id":"a1-home-023","word":"Geschirr","article":"das","zh":"餐具","example":"Das Geschirr ist schon sauber.","meaning":"餐具已经洗干净了。","source":"gn","page":32144},
+      {"id":"a1-home-024","word":"Herd","article":"der","zh":"炉灶","example":"Der Herd ist aus.","meaning":"炉灶关了。","source":"gn","page":37431},
+      {"id":"a1-home-025","word":"Pfanne","article":"die","zh":"平底锅","example":"Die Pfanne ist noch heiß.","meaning":"平底锅还很烫。","source":"gn","page":65739},
+      {"id":"a1-home-026","word":"Schüssel","article":"die","zh":"大碗","example":"Die Schüssel ist für den Salat.","meaning":"这个大碗用来装沙拉。","source":"gn","page":78252},
+      {"id":"a1-home-027","word":"Ofen","article":"der","zh":"烤箱","example":"Der Ofen ist jetzt warm.","meaning":"烤箱现在热了。","source":"gn","page":62685},
+      {"id":"a1-home-028","word":"Spüle","article":"die","zh":"洗碗池","example":"Die Spüle ist unter dem Fenster.","meaning":"洗碗池在窗户下面。","source":"gn","page":82600},
+      {"id":"a1-home-029","word":"Schürze","article":"die","zh":"围裙","example":"Die Schürze hängt an der Tür.","meaning":"围裙挂在门上。","source":"gn","page":78247},
+      {"id":"a1-home-030","word":"Mikrowelle","article":"die","zh":"微波炉","example":"Die Mikrowelle piept zweimal.","meaning":"微波炉响了两声。","source":"gn","page":56755}
+    ]
+  },
+  {
+    "title": "早晨洗漱",
+    "words": [
+      {"id":"a1-home-031","word":"Bad","article":"das","zh":"浴室","example":"Das Bad ist gerade besetzt.","meaning":"浴室这会儿有人用。","source":"gn","page":8207},
+      {"id":"a1-home-032","word":"Dusche","article":"die","zh":"淋浴间","example":"Die Dusche ist links neben der Tür.","meaning":"淋浴间在门的左边。","source":"gn","page":20282},
+      {"id":"a1-home-033","word":"Kamm","article":"der","zh":"梳子","example":"Der Kamm liegt im Schrank.","meaning":"梳子放在柜子里。","source":"gn","page":43496},
+      {"id":"a1-home-034","word":"Waschbecken","article":"das","zh":"洗手池","example":"Das Waschbecken ist zu hoch für das Kind.","meaning":"洗手池对孩子来说太高了。","source":"gn","page":95283},
+      {"id":"a1-home-035","word":"Zahnbürste","article":"die","zh":"牙刷","example":"Die Zahnbürste steht im Becher.","meaning":"牙刷插在杯子里。","source":"gn","page":98886},
+      {"id":"a1-home-036","word":"Shampoo","article":"das","zh":"洗发水","example":"Das Shampoo riecht nach Apfel.","meaning":"洗发水有苹果香味。","source":"gn","page":79378},
+      {"id":"a1-home-037","word":"Toilette","article":"die","zh":"厕所","example":"Die Toilette ist am Ende des Flurs.","meaning":"厕所在走廊尽头。","source":"gn","page":88291},
+      {"id":"a1-home-038","word":"Föhn","article":"der","zh":"吹风机","example":"Der Föhn ist ziemlich laut.","meaning":"吹风机的声音挺大。","source":"gn","page":29551},
+      {"id":"a1-home-039","word":"Zahnpasta","article":"die","zh":"牙膏","example":"Die Zahnpasta ist fast leer.","meaning":"牙膏快用完了。","source":"gn","page":98921},
+      {"id":"a1-home-040","word":"Badetuch","article":"das","zh":"浴巾","example":"Das Badetuch ist noch nass.","meaning":"浴巾还湿着。","source":"gn","page":8372}
+    ]
+  },
+  {
+    "title": "周末做家务",
+    "words": [
+      {"id":"a1-home-041","word":"Waschmaschine","article":"die","zh":"洗衣机","example":"Die Waschmaschine läuft schon.","meaning":"洗衣机已经在运转了。","source":"gn","page":95301},
+      {"id":"a1-home-042","word":"Besen","article":"der","zh":"扫帚","example":"Der Besen steht hinter der Tür.","meaning":"扫帚放在门后。","source":"gn","page":10802},
+      {"id":"a1-home-043","word":"Waschmittel","article":"das","zh":"洗衣剂","example":"Das Waschmittel steht neben der Maschine.","meaning":"洗衣剂放在洗衣机旁边。","source":"gn","page":95302},
+      {"id":"a1-home-044","word":"Wäsche","article":"die","zh":"换洗衣物","example":"Die Wäsche hängt auf dem Balkon.","meaning":"衣物晾在阳台上。","source":"gn","page":98393},
+      {"id":"a1-home-045","word":"Schwamm","article":"der","zh":"清洁海绵","example":"Der Schwamm liegt in der Spüle.","meaning":"清洁海绵放在洗碗池里。","source":"gn","page":77585},
+      {"id":"a1-home-046","word":"Bügeleisen","article":"das","zh":"熨斗","example":"Das Bügeleisen ist noch warm.","meaning":"熨斗还有些热。","source":"gn","page":15213},
+      {"id":"a1-home-047","word":"Staubsauger","article":"der","zh":"吸尘器","example":"Der Staubsauger steht im Flur.","meaning":"吸尘器放在走廊里。","source":"gn","page":83314},
+      {"id":"a1-home-048","word":"Mülltonne","article":"die","zh":"垃圾桶","example":"Die Mülltonne steht vor dem Haus.","meaning":"垃圾桶摆在房子前面。","source":"gn","page":59399},
+      {"id":"a1-home-049","word":"Putzmittel","article":"das","zh":"清洁剂","example":"Das Putzmittel steht oben im Regal.","meaning":"清洁剂放在架子上层。","source":"gn","page":69225},
+      {"id":"a1-home-050","word":"Müll","article":"der","zh":"垃圾","example":"Der Müll muss heute raus.","meaning":"今天得把垃圾拿出去。","source":"gn","page":59332}
+    ]
+  },
+  {
+    "title": "认识身体",
+    "words": [
+      {"id":"a1-home-051","word":"Kopf","article":"der","zh":"头","example":"Der Kopf tut mir weh.","meaning":"我头疼。","source":"gn","page":47615},
+      {"id":"a1-home-052","word":"Auge","article":"das","zh":"眼睛","example":"Das Auge ist ganz rot.","meaning":"这只眼睛很红。","source":"gn","page":6793},
+      {"id":"a1-home-053","word":"Nase","article":"die","zh":"鼻子","example":"Die Nase läuft schon wieder.","meaning":"又流鼻涕了。","source":"gn","page":60159},
+      {"id":"a1-home-054","word":"Ohr","article":"das","zh":"耳朵","example":"Das Ohr tut noch weh.","meaning":"这只耳朵还疼。","source":"gn","page":62773},
+      {"id":"a1-home-055","word":"Zahn","article":"der","zh":"牙齿","example":"Der Zahn ist locker.","meaning":"这颗牙松了。","source":"gn","page":98875},
+      {"id":"a1-home-056","word":"Hand","article":"die","zh":"手","example":"Die Hand ist ganz kalt.","meaning":"这只手冰凉。","source":"gn","page":35823},
+      {"id":"a1-home-057","word":"Gesicht","article":"das","zh":"脸","example":"Das Gesicht ist voller Farbe.","meaning":"脸上沾满了颜料。","source":"gn","page":32347},
+      {"id":"a1-home-058","word":"Arm","article":"der","zh":"手臂","example":"Der Arm ist gebrochen.","meaning":"手臂骨折了。","source":"gn","page":5715},
+      {"id":"a1-home-059","word":"Bein","article":"das","zh":"腿","example":"Das Bein tut beim Laufen weh.","meaning":"跑步时这条腿疼。","source":"gn","page":10039},
+      {"id":"a1-home-060","word":"Fuß","article":"der","zh":"脚","example":"Der Fuß passt nicht in den Schuh.","meaning":"这只脚穿不进这只鞋。","source":"gn","page":29321}
+    ]
+  },
+  {
+    "title": "看病问诊",
+    "words": [
+      {"id":"a1-home-061","word":"Ärztin","article":"die","zh":"女医生","example":"Die Ärztin kommt gleich.","meaning":"女医生马上就来。","source":"gn","page":101937},
+      {"id":"a1-home-062","word":"Bauch","article":"der","zh":"肚子","example":"Der Bauch tut mir seit gestern weh.","meaning":"我从昨天开始肚子疼。","source":"gn","page":9310},
+      {"id":"a1-home-063","word":"Fieber","article":"das","zh":"发烧","example":"Das Fieber ist endlich weg.","meaning":"终于退烧了。","source":"gn","page":26404},
+      {"id":"a1-home-064","word":"Hals","article":"der","zh":"喉咙","example":"Der Hals ist ganz trocken.","meaning":"喉咙很干。","source":"gn","page":35712},
+      {"id":"a1-home-065","word":"Knie","article":"das","zh":"膝盖","example":"Das Knie tut beim Treppensteigen weh.","meaning":"上楼梯时膝盖疼。","source":"gn","page":46311},
+      {"id":"a1-home-066","word":"Erkältung","article":"die","zh":"感冒","example":"Die Erkältung ist fast vorbei.","meaning":"感冒快好了。","source":"gn","page":23543},
+      {"id":"a1-home-067","word":"Arzt","article":"der","zh":"男医生","example":"Der Arzt fragt nach meinem Namen.","meaning":"男医生问我叫什么名字。","source":"gn","page":5962},
+      {"id":"a1-home-068","word":"Pflaster","article":"das","zh":"创可贴","example":"Das Pflaster klebt am Finger.","meaning":"创可贴贴在手指上。","source":"gn","page":65971},
+      {"id":"a1-home-069","word":"Rücken","article":"der","zh":"背部","example":"Der Rücken tut nach der Arbeit weh.","meaning":"下班后背疼。","source":"gn","page":73632},
+      {"id":"a1-home-070","word":"Schmerz","article":"der","zh":"疼痛","example":"Der Schmerz ist jetzt schwächer.","meaning":"现在没那么疼了。","source":"gn","page":76355}
+    ]
+  }
+]

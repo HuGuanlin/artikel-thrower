@@ -1,0 +1,36 @@
+/* Keep native dialog centering within the usable area in either orientation. */
+#panel {
+  --panel-t: env(safe-area-inset-top, 0px);
+  --panel-r: env(safe-area-inset-right, 0px);
+  --panel-b: env(safe-area-inset-bottom, 0px);
+  --panel-l: env(safe-area-inset-left, 0px);
+  inset: var(--panel-t) var(--panel-r) var(--panel-b) var(--panel-l);
+  scroll-padding-block-start: 64px;
+}
+dialog#panel {
+  max-width: min(94vw, calc(100vw - var(--panel-l) - var(--panel-r) - 12px));
+  max-height: min(92svh, calc(100dvh - var(--panel-t) - var(--panel-b) - 12px));
+}
+#panel #close { flex: none; }
+
+/* Keep the round actions within reach while the list scrolls. */
+#panel #summary { padding-bottom: 0; }
+#panel #summary .summary-actions {
+  position: sticky;
+  bottom: 0;
+  padding-block: 9px;
+  margin-top: 7px;
+  background: #151c19;
+  border-top: 1px solid #36443b;
+}
+
+#panel #collection summary :is(span, small) { white-space: nowrap; }
+#panel #collection .example-note p { min-width: 0; overflow-wrap: anywhere; }
+#panel #collection button { min-width: 44px; }
+
+@media (max-width: 350px) {
+  #panel #collection summary { gap: 5px; }
+  #panel #collection summary b { font-size: 16px; }
+  #panel .summary-actions button { padding-inline: 5px; }
+  #panel .album-meta { flex-wrap: wrap; font-size: 14px; }
+}

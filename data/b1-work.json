@@ -1,0 +1,1266 @@
+{
+  "hotel": [
+    {
+      "title": "选择目的地",
+      "words": [
+        {
+          "id": "b1-hotel-001",
+          "word": "Tourismus",
+          "article": "der",
+          "zh": "旅游业",
+          "example": "Viele Familien in diesem Dorf leben vom Tourismus.",
+          "meaning": "这个村子的许多家庭靠旅游业谋生。",
+          "source": "goethe-b1",
+          "page": 87
+        },
+        {
+          "id": "b1-hotel-002",
+          "word": "Region",
+          "article": "die",
+          "zh": "地区",
+          "example": "Diese Region ist für ihre alten Burgen bekannt.",
+          "meaning": "这个地区以古堡闻名。",
+          "source": "goethe-b1",
+          "page": 73
+        },
+        {
+          "id": "b1-hotel-003",
+          "word": "Klima",
+          "article": "das",
+          "zh": "气候",
+          "example": "An der Küste ist das Klima besonders mild.",
+          "meaning": "沿海地区气候格外温和。",
+          "source": "goethe-b1",
+          "page": 55
+        },
+        {
+          "id": "b1-hotel-004",
+          "word": "Urlaubsort",
+          "article": "der",
+          "zh": "度假地",
+          "example": "Unser Urlaubsort liegt direkt an einem See.",
+          "meaning": "我们的度假地就在湖边。",
+          "source": "gn",
+          "page": 91492
+        },
+        {
+          "id": "b1-hotel-005",
+          "word": "Saison",
+          "article": "die",
+          "zh": "旺季",
+          "example": "Außerhalb der Saison sind die Zimmer günstiger.",
+          "meaning": "旺季以外的房价比较便宜。",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-hotel-006",
+          "word": "Gebirge",
+          "article": "das",
+          "zh": "山地",
+          "example": "Im Gebirge kann man auch im Sommer Schnee sehen.",
+          "meaning": "在山区，夏天也能看到雪。",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-hotel-007",
+          "word": "Metropole",
+          "article": "die",
+          "zh": "大都市",
+          "example": "Von der ruhigen Insel fahren wir weiter in die Metropole.",
+          "meaning": "离开宁静的小岛后，我们继续前往大都市。",
+          "source": "goethe-b1",
+          "page": 63
+        },
+        {
+          "id": "b1-hotel-008",
+          "word": "Inselgruppe",
+          "article": "die",
+          "zh": "群岛",
+          "example": "Die Inselgruppe ist im Winter nur mit der Fähre erreichbar.",
+          "meaning": "这片群岛冬季只能乘渡轮前往。",
+          "source": "gn",
+          "page": 41150
+        },
+        {
+          "id": "b1-hotel-009",
+          "word": "Tal",
+          "article": "das",
+          "zh": "山谷",
+          "example": "Vom Balkon aus sehen wir das ganze Tal.",
+          "meaning": "从阳台望出去，整个山谷尽收眼底。",
+          "source": "goethe-b1",
+          "page": 85
+        },
+        {
+          "id": "b1-hotel-010",
+          "word": "Entfernung",
+          "article": "die",
+          "zh": "距离",
+          "example": "Die Entfernung zum Strand beträgt nur fünfhundert Meter.",
+          "meaning": "到海滩的距离只有五百米。",
+          "source": "goethe-b1",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "title": "拟订行程",
+      "words": [
+        {
+          "id": "b1-hotel-011",
+          "word": "Planung",
+          "article": "die",
+          "zh": "规划",
+          "example": "Bei der Planung hilft uns eine Freundin aus Wien.",
+          "meaning": "一位维也纳的朋友帮我们规划行程。",
+          "source": "goethe-b1",
+          "page": 70
+        },
+        {
+          "id": "b1-hotel-012",
+          "word": "Reisegruppe",
+          "article": "die",
+          "zh": "旅行团",
+          "example": "Unsere Reisegruppe hat sich für eine Fahrt ans Meer entschieden.",
+          "meaning": "我们旅行团决定去海边。",
+          "source": "gn",
+          "page": 71417
+        },
+        {
+          "id": "b1-hotel-013",
+          "word": "Broschüre",
+          "article": "die",
+          "zh": "宣传册",
+          "example": "In der Broschüre stehen die Preise für alle Ausflüge.",
+          "meaning": "宣传册里列出了所有出游项目的价格。",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-hotel-014",
+          "word": "Reiseplan",
+          "article": "der",
+          "zh": "行程计划",
+          "example": "Laut Reiseplan bleiben wir drei Nächte in Salzburg.",
+          "meaning": "按照行程计划，我们在萨尔茨堡住三晚。",
+          "source": "gn",
+          "page": 71444
+        },
+        {
+          "id": "b1-hotel-015",
+          "word": "Auswahl",
+          "article": "die",
+          "zh": "可选范围",
+          "example": "Im Juli ist die Auswahl an freien Zimmern kleiner.",
+          "meaning": "七月份可选的空房较少。",
+          "source": "goethe-b1",
+          "page": 22
+        },
+        {
+          "id": "b1-hotel-016",
+          "word": "Alternative",
+          "article": "die",
+          "zh": "替代方案",
+          "example": "Der Nachtzug wäre eine günstige Alternative zum Flug.",
+          "meaning": "相比坐飞机，夜班火车是更经济的选择。",
+          "source": "goethe-b1",
+          "page": 17
+        },
+        {
+          "id": "b1-hotel-017",
+          "word": "Aufenthalt",
+          "article": "der",
+          "zh": "停留",
+          "example": "Wir möchten unseren Aufenthalt um zwei Tage verlängern.",
+          "meaning": "我们想多待两天。",
+          "source": "goethe-b1",
+          "page": 20
+        },
+        {
+          "id": "b1-hotel-018",
+          "word": "Anreise",
+          "article": "die",
+          "zh": "抵达",
+          "example": "Wir melden uns spätestens einen Tag vor der Anreise.",
+          "meaning": "我们最迟在抵达前一天联系。",
+          "source": "gn",
+          "page": 4594
+        },
+        {
+          "id": "b1-hotel-019",
+          "word": "Rückflug",
+          "article": "der",
+          "zh": "返程航班",
+          "example": "Der Rückflug lässt sich noch bis Freitag ändern.",
+          "meaning": "返程航班周五之前还可以改。",
+          "source": "gn",
+          "page": 73657
+        },
+        {
+          "id": "b1-hotel-020",
+          "word": "Zweck",
+          "article": "der",
+          "zh": "目的",
+          "example": "Was ist der Zweck Ihrer Reise?",
+          "meaning": "您这次出行的目的是什么？",
+          "source": "goethe-b1",
+          "page": 102
+        }
+      ]
+    },
+    {
+      "title": "寻找住处",
+      "words": [
+        {
+          "id": "b1-hotel-021",
+          "word": "Quartier",
+          "article": "das",
+          "zh": "落脚处",
+          "example": "Für die erste Nacht suchen wir noch ein Quartier.",
+          "meaning": "我们还在找第一晚的落脚处。",
+          "source": "goethe-b1",
+          "page": 72
+        },
+        {
+          "id": "b1-hotel-022",
+          "word": "Pension",
+          "article": "die",
+          "zh": "家庭旅馆",
+          "example": "In dieser Pension ist das Frühstück im Preis enthalten.",
+          "meaning": "这家家庭旅馆的房价包含早餐。",
+          "source": "goethe-b1",
+          "page": 70
+        },
+        {
+          "id": "b1-hotel-023",
+          "word": "Bauernhof",
+          "article": "der",
+          "zh": "农场",
+          "example": "Die Kinder möchten auf einem Bauernhof übernachten.",
+          "meaning": "孩子们想在农场过夜。",
+          "source": "goethe-b1",
+          "page": 50
+        },
+        {
+          "id": "b1-hotel-024",
+          "word": "Ferienhaus",
+          "article": "das",
+          "zh": "度假屋",
+          "example": "Wir teilen uns das Ferienhaus mit einer anderen Familie.",
+          "meaning": "我们和另一家人合住这套度假屋。",
+          "source": "gn",
+          "page": 25947
+        },
+        {
+          "id": "b1-hotel-025",
+          "word": "Hütte",
+          "article": "die",
+          "zh": "小木屋",
+          "example": "Die letzte Hütte vor dem Gipfel hat noch Betten frei.",
+          "meaning": "山顶前最后一间小木屋还有空床位。",
+          "source": "goethe-b1",
+          "page": 51
+        },
+        {
+          "id": "b1-hotel-026",
+          "word": "Zeltplatz",
+          "article": "der",
+          "zh": "露营地",
+          "example": "Der Zeltplatz bietet warme Duschen an.",
+          "meaning": "这个露营地提供热水淋浴。",
+          "source": "gn",
+          "page": 99433
+        },
+        {
+          "id": "b1-hotel-027",
+          "word": "Gasthaus",
+          "article": "das",
+          "zh": "乡间旅店",
+          "example": "Im Gasthaus am Fluss bekommt man auch ein warmes Abendessen.",
+          "meaning": "河边的旅店还供应热晚餐。",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-hotel-028",
+          "word": "Ausblick",
+          "article": "der",
+          "zh": "远眺的景色",
+          "example": "Vom Balkon hat man einen herrlichen Ausblick auf die Berge.",
+          "meaning": "从阳台望去，群山景色壮丽。",
+          "source": "gn",
+          "page": 6958
+        },
+        {
+          "id": "b1-hotel-029",
+          "word": "Schlafsack",
+          "article": "der",
+          "zh": "睡袋",
+          "example": "Für die Übernachtung im Zelt fehlt mir noch ein Schlafsack.",
+          "meaning": "在帐篷里过夜，我还缺一个睡袋。",
+          "source": "gn",
+          "page": 75874
+        },
+        {
+          "id": "b1-hotel-030",
+          "word": "Umgebung",
+          "article": "die",
+          "zh": "周边地区",
+          "example": "Gibt es in der Umgebung einen Fahrradverleih?",
+          "meaning": "附近有租自行车的地方吗？",
+          "source": "goethe-b1",
+          "page": 89
+        }
+      ]
+    },
+    {
+      "title": "客房设施",
+      "words": [
+        {
+          "id": "b1-hotel-031",
+          "word": "Schlüsselkarte",
+          "article": "die",
+          "zh": "房卡",
+          "example": "Mit der Schlüsselkarte öffnen Sie auch die Haustür.",
+          "meaning": "这张房卡也能打开旅馆大门。",
+          "source": "gn",
+          "page": 76278
+        },
+        {
+          "id": "b1-hotel-032",
+          "word": "Korridor",
+          "article": "der",
+          "zh": "走廊",
+          "example": "Der Korridor führt direkt zu unserem Zimmer.",
+          "meaning": "这条走廊直通我们的房间。",
+          "source": "goethe-b1",
+          "page": 56
+        },
+        {
+          "id": "b1-hotel-033",
+          "word": "Doppelbett",
+          "article": "das",
+          "zh": "双人床",
+          "example": "Können wir ein Zimmer mit einem Doppelbett bekommen?",
+          "meaning": "我们可以要一间带双人床的房间吗？",
+          "source": "gn",
+          "page": 19246
+        },
+        {
+          "id": "b1-hotel-034",
+          "word": "Steckdose",
+          "article": "die",
+          "zh": "插座",
+          "example": "Neben dem Bett fehlt eine Steckdose für mein Ladegerät.",
+          "meaning": "床边缺个给充电器用的插座。",
+          "source": "goethe-b1",
+          "page": 83
+        },
+        {
+          "id": "b1-hotel-035",
+          "word": "Fernbedienung",
+          "article": "die",
+          "zh": "遥控器",
+          "example": "Die Fernbedienung für den Fernseher liegt auf dem Schreibtisch.",
+          "meaning": "电视遥控器在书桌上。",
+          "source": "goethe-b1",
+          "page": 40
+        },
+        {
+          "id": "b1-hotel-036",
+          "word": "Bademantel",
+          "article": "der",
+          "zh": "浴袍",
+          "example": "Einen Bademantel bekommen Sie kostenlos an der Rezeption.",
+          "meaning": "您可以在前台免费领取一件浴袍。",
+          "source": "gn",
+          "page": 8343
+        },
+        {
+          "id": "b1-hotel-037",
+          "word": "Klimaanlage",
+          "article": "die",
+          "zh": "空调",
+          "example": "Wie lässt sich die Klimaanlage ausschalten?",
+          "meaning": "空调怎么关？",
+          "source": "goethe-b1",
+          "page": 55
+        },
+        {
+          "id": "b1-hotel-038",
+          "word": "Kopfkissen",
+          "article": "das",
+          "zh": "枕头",
+          "example": "Ich hätte gern ein zweites Kopfkissen.",
+          "meaning": "我想再要一个枕头。",
+          "source": "gn",
+          "page": 47640
+        },
+        {
+          "id": "b1-hotel-039",
+          "word": "Fleck",
+          "article": "der",
+          "zh": "污渍",
+          "example": "Auf dem Teppich ist ein dunkler Fleck.",
+          "meaning": "地毯上有一块深色污渍。",
+          "source": "goethe-b1",
+          "page": 40
+        },
+        {
+          "id": "b1-hotel-040",
+          "word": "Ventilator",
+          "article": "der",
+          "zh": "电风扇",
+          "example": "Der Ventilator läuft nur, wenn das Fenster geschlossen ist.",
+          "meaning": "只有关窗时电风扇才会运转。",
+          "source": "gn",
+          "page": 91912
+        }
+      ]
+    },
+    {
+      "title": "住店服务",
+      "words": [
+        {
+          "id": "b1-hotel-041",
+          "word": "Hotelgast",
+          "article": "der",
+          "zh": "住客",
+          "example": "Als Hotelgast darf ich das Schwimmbad kostenlos nutzen.",
+          "meaning": "作为住客，我可以免费使用泳池。",
+          "source": "gn",
+          "page": 39191
+        },
+        {
+          "id": "b1-hotel-042",
+          "word": "Personal",
+          "article": "das",
+          "zh": "工作人员",
+          "example": "Das Personal hilft uns beim Tragen der Koffer.",
+          "meaning": "工作人员帮我们提箱子。",
+          "source": "goethe-b1",
+          "page": 70
+        },
+        {
+          "id": "b1-hotel-043",
+          "word": "Frühstücksbuffet",
+          "article": "das",
+          "zh": "自助早餐",
+          "example": "Am Frühstücksbuffet gibt es auch frisches Obst.",
+          "meaning": "自助早餐还提供新鲜水果。",
+          "source": "gn",
+          "page": 29057
+        },
+        {
+          "id": "b1-hotel-044",
+          "word": "Bar",
+          "article": "die",
+          "zh": "酒吧",
+          "example": "Die Bar im Erdgeschoss schließt um Mitternacht.",
+          "meaning": "一楼的酒吧午夜打烊。",
+          "source": "goethe-b1",
+          "page": 23
+        },
+        {
+          "id": "b1-hotel-045",
+          "word": "Wirt",
+          "article": "der",
+          "zh": "店主",
+          "example": "Der Wirt empfiehlt uns eine Spezialität der Region.",
+          "meaning": "店主为我们推荐一道当地特色菜。",
+          "source": "goethe-b1",
+          "page": 98
+        },
+        {
+          "id": "b1-hotel-046",
+          "word": "Gaststätte",
+          "article": "die",
+          "zh": "饭馆",
+          "example": "Die Gaststätte neben dem Hotel bietet mittags warme Speisen an.",
+          "meaning": "酒店旁边的饭馆中午供应热菜。",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-hotel-047",
+          "word": "Ersatz",
+          "article": "der",
+          "zh": "替代品",
+          "example": "Für den kaputten Föhn bekommen wir sofort Ersatz.",
+          "meaning": "吹风机坏了，酒店马上给我们换了一个。",
+          "source": "goethe-b1",
+          "page": 37
+        },
+        {
+          "id": "b1-hotel-048",
+          "word": "Aufschlag",
+          "article": "der",
+          "zh": "附加费",
+          "example": "Für das Frühstück im Zimmer zahlen wir einen kleinen Aufschlag.",
+          "meaning": "在客房吃早餐要另付一小笔钱。",
+          "source": "gn",
+          "page": 6695
+        },
+        {
+          "id": "b1-hotel-049",
+          "word": "Mehrwertsteuer",
+          "article": "die",
+          "zh": "增值税",
+          "example": "Ist die Mehrwertsteuer im Zimmerpreis enthalten?",
+          "meaning": "房价里含增值税吗？",
+          "source": "goethe-b1",
+          "page": 62
+        },
+        {
+          "id": "b1-hotel-050",
+          "word": "Reinigung",
+          "article": "die",
+          "zh": "清洗服务",
+          "example": "Die Reinigung des Anzugs ist im Zimmerpreis enthalten.",
+          "meaning": "西装清洗费已包含在房价中。",
+          "source": "gn",
+          "page": 71373
+        }
+      ]
+    },
+    {
+      "title": "当地游览",
+      "words": [
+        {
+          "id": "b1-hotel-051",
+          "word": "Wettervorhersage",
+          "article": "die",
+          "zh": "天气预报",
+          "example": "Vor dem Ausflug hören wir die Wettervorhersage.",
+          "meaning": "出发游玩前，我们听天气预报。",
+          "source": "goethe-b1",
+          "page": 98
+        },
+        {
+          "id": "b1-hotel-052",
+          "word": "Reiseleiter",
+          "article": "der",
+          "zh": "导游",
+          "example": "Der Reiseleiter wartet vor dem Haupteingang auf uns.",
+          "meaning": "导游在正门外等我们。",
+          "source": "gn",
+          "page": 71433
+        },
+        {
+          "id": "b1-hotel-053",
+          "word": "Rundfahrt",
+          "article": "die",
+          "zh": "环游",
+          "example": "Die Rundfahrt durch die Altstadt dauert eine Stunde.",
+          "meaning": "绕老城区游览一圈要一小时。",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-hotel-054",
+          "word": "Reisebus",
+          "article": "der",
+          "zh": "旅游大巴",
+          "example": "Der Reisebus hält direkt vor unserem Hotel.",
+          "meaning": "旅游大巴就停在我们酒店门口。",
+          "source": "gn",
+          "page": 71400
+        },
+        {
+          "id": "b1-hotel-055",
+          "word": "Burg",
+          "article": "die",
+          "zh": "城堡",
+          "example": "Zur Burg führt ein schmaler Weg durch den Wald.",
+          "meaning": "一条林间小路通向城堡。",
+          "source": "goethe-b1",
+          "page": 29
+        },
+        {
+          "id": "b1-hotel-056",
+          "word": "Burgruine",
+          "article": "die",
+          "zh": "古堡遗址",
+          "example": "Zur Burgruine führt ein steiler Weg durch den Wald.",
+          "meaning": "一条陡峭的林间小路通往古堡遗址。",
+          "source": "gn",
+          "page": 14790
+        },
+        {
+          "id": "b1-hotel-057",
+          "word": "Tagesausflug",
+          "article": "der",
+          "zh": "一日游",
+          "example": "Morgen machen wir einen Tagesausflug an die Ostsee.",
+          "meaning": "明天我们去波罗的海边玩一天。",
+          "source": "gn",
+          "page": 86170
+        },
+        {
+          "id": "b1-hotel-058",
+          "word": "Souvenir",
+          "article": "das",
+          "zh": "纪念品",
+          "example": "Als Souvenir nehme ich eine kleine Holzfigur mit.",
+          "meaning": "我带回一尊小木雕作纪念。",
+          "source": "goethe-b1",
+          "page": 81
+        },
+        {
+          "id": "b1-hotel-059",
+          "word": "Rückkehr",
+          "article": "die",
+          "zh": "返回",
+          "example": "Nach der Rückkehr ins Hotel ruhen wir uns kurz aus.",
+          "meaning": "回到酒店后，我们稍作休息。",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-hotel-060",
+          "word": "Abreise",
+          "article": "die",
+          "zh": "离店",
+          "example": "Am Tag der Abreise müssen wir bis elf Uhr auschecken.",
+          "meaning": "离店当天我们必须在十一点前退房。",
+          "source": "gn",
+          "page": 1085
+        }
+      ]
+    }
+  ],
+  "office": [
+    {
+      "title": "职业起步",
+      "words": [
+        {
+          "id": "b1-office-001",
+          "word": "Abitur",
+          "article": "das",
+          "zh": "高中毕业会考",
+          "example": "Nach dem Abitur möchte ich direkt in einem Betrieb arbeiten.",
+          "meaning": "高中毕业会考后，我想直接去公司上班。",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-office-002",
+          "word": "Lehrstelle",
+          "article": "die",
+          "zh": "学徒岗位",
+          "example": "Die Bäckerei bietet ab August eine Lehrstelle an.",
+          "meaning": "这家面包店从八月起提供一个学徒岗位。",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-office-003",
+          "word": "Praktikant",
+          "article": "der",
+          "zh": "实习生",
+          "example": "Als Praktikant durfte ich an Kundengesprächen teilnehmen.",
+          "meaning": "实习时，我可以旁听与客户的洽谈。",
+          "source": "goethe-b1",
+          "page": 71
+        },
+        {
+          "id": "b1-office-004",
+          "word": "Lehre",
+          "article": "die",
+          "zh": "学徒培训",
+          "example": "Meine Schwester macht eine Lehre bei einer Tischlerei.",
+          "meaning": "我姐姐在一家木工坊当学徒。",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-office-005",
+          "word": "Abschluss",
+          "article": "der",
+          "zh": "毕业资格",
+          "example": "Welchen Abschluss brauche ich für diesen Beruf?",
+          "meaning": "从事这个职业需要什么学历？",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-office-006",
+          "word": "Diplom",
+          "article": "das",
+          "zh": "毕业文凭",
+          "example": "Bei der Feier erhielt sie ihr Diplom.",
+          "meaning": "她在典礼上领到了毕业文凭。",
+          "source": "goethe-b1",
+          "page": 31
+        },
+        {
+          "id": "b1-office-007",
+          "word": "Fähigkeit",
+          "article": "die",
+          "zh": "能力",
+          "example": "Seine größte Stärke ist die Fähigkeit, gut zuzuhören.",
+          "meaning": "他最大的长处是善于倾听。",
+          "source": "goethe-b1",
+          "page": 38
+        },
+        {
+          "id": "b1-office-008",
+          "word": "Fremdsprache",
+          "article": "die",
+          "zh": "外语",
+          "example": "Für die Arbeit am Empfang ist eine zweite Fremdsprache nützlich.",
+          "meaning": "做前台工作，掌握第二门外语很有用。",
+          "source": "goethe-b1",
+          "page": 82
+        },
+        {
+          "id": "b1-office-009",
+          "word": "Lehrling",
+          "article": "der",
+          "zh": "学徒",
+          "example": "Der neue Lehrling arbeitet zunächst mit dem Meister zusammen.",
+          "meaning": "新学徒先跟着师傅一起干活。",
+          "source": "goethe-b1",
+          "page": 60
+        },
+        {
+          "id": "b1-office-010",
+          "word": "Karriere",
+          "article": "die",
+          "zh": "职业生涯",
+          "example": "Ihre Karriere begann in einem kleinen Familienbetrieb.",
+          "meaning": "她的职业生涯始于一家小型家族企业。",
+          "source": "goethe-b1",
+          "page": 54
+        }
+      ]
+    },
+    {
+      "title": "寻找工作",
+      "words": [
+        {
+          "id": "b1-office-011",
+          "word": "Arbeitsstelle",
+          "article": "die",
+          "zh": "工作岗位",
+          "example": "Ich suche eine Arbeitsstelle in der Nähe meiner Wohnung.",
+          "meaning": "我想在住处附近找份工作。",
+          "source": "goethe-b1",
+          "page": 19
+        },
+        {
+          "id": "b1-office-012",
+          "word": "Annonce",
+          "article": "die",
+          "zh": "招聘广告",
+          "example": "Auf die Annonce haben sich zwanzig Personen gemeldet.",
+          "meaning": "有二十个人回应了这则招聘广告。",
+          "source": "goethe-b1",
+          "page": 18
+        },
+        {
+          "id": "b1-office-013",
+          "word": "Lebenslauf",
+          "article": "der",
+          "zh": "简历",
+          "example": "Im Lebenslauf fehlt noch mein letztes Praktikum.",
+          "meaning": "简历上还没写我最近的一段实习经历。",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-office-014",
+          "word": "Anforderung",
+          "article": "die",
+          "zh": "要求",
+          "example": "Gute Sprachkenntnisse sind die wichtigste Anforderung für diese Stelle.",
+          "meaning": "这个职位最重要的要求是良好的语言能力。",
+          "source": "gn",
+          "page": 4208
+        },
+        {
+          "id": "b1-office-015",
+          "word": "Vorstellungsgespräch",
+          "article": "das",
+          "zh": "面试",
+          "example": "Zum Vorstellungsgespräch bringe ich meine Zeugnisse mit.",
+          "meaning": "面试时我会带上自己的证书。",
+          "source": "goethe-b1",
+          "page": 95
+        },
+        {
+          "id": "b1-office-016",
+          "word": "Kandidat",
+          "article": "der",
+          "zh": "候选人",
+          "example": "Der erste Kandidat hat bereits im Verkauf gearbeitet.",
+          "meaning": "第一位候选人已经有销售经验。",
+          "source": "goethe-b1",
+          "page": 53
+        },
+        {
+          "id": "b1-office-017",
+          "word": "Chance",
+          "article": "die",
+          "zh": "机会",
+          "example": "Die Firma gibt auch Anfängern eine Chance.",
+          "meaning": "这家公司也愿意给新手一个机会。",
+          "source": "goethe-b1",
+          "page": 29
+        },
+        {
+          "id": "b1-office-018",
+          "word": "Jobangebot",
+          "article": "das",
+          "zh": "工作邀约",
+          "example": "Nach kurzer Überlegung nahm ich das Jobangebot an.",
+          "meaning": "稍作考虑后，我接受了这份工作邀约。",
+          "source": "gn",
+          "page": 42428
+        },
+        {
+          "id": "b1-office-019",
+          "word": "Arbeitserlaubnis",
+          "article": "die",
+          "zh": "工作许可",
+          "example": "Meine Arbeitserlaubnis ist noch ein Jahr gültig.",
+          "meaning": "我的工作许可还有一年有效期。",
+          "source": "goethe-b1",
+          "page": 19
+        },
+        {
+          "id": "b1-office-020",
+          "word": "Arbeitsplatz",
+          "article": "der",
+          "zh": "工作地点",
+          "example": "Meinen neuen Arbeitsplatz erreiche ich bequem mit dem Rad.",
+          "meaning": "我骑车去新上班的地方很方便。",
+          "source": "goethe-b1",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "title": "认识公司",
+      "words": [
+        {
+          "id": "b1-office-021",
+          "word": "Betrieb",
+          "article": "der",
+          "zh": "企业",
+          "example": "Unser Betrieb stellt Teile für Fahrräder her.",
+          "meaning": "我们公司生产自行车零件。",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-office-022",
+          "word": "Werk",
+          "article": "das",
+          "zh": "工厂",
+          "example": "Das zweite Werk liegt im Süden der Stadt.",
+          "meaning": "第二家工厂位于城南。",
+          "source": "goethe-b1",
+          "page": 97
+        },
+        {
+          "id": "b1-office-023",
+          "word": "Abteilung",
+          "article": "die",
+          "zh": "部门",
+          "example": "In welcher Abteilung arbeiten Sie?",
+          "meaning": "您在哪个部门工作？",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-office-024",
+          "word": "Direktor",
+          "article": "der",
+          "zh": "经理",
+          "example": "Der Direktor begrüßt die neuen Mitarbeiter persönlich.",
+          "meaning": "经理亲自欢迎新员工。",
+          "source": "goethe-b1",
+          "page": 31
+        },
+        {
+          "id": "b1-office-025",
+          "word": "Sekretariat",
+          "article": "das",
+          "zh": "秘书处",
+          "example": "Im Sekretariat können Sie den Raum für morgen buchen.",
+          "meaning": "您可以在秘书处预订明天用的房间。",
+          "source": "gn",
+          "page": 78752
+        },
+        {
+          "id": "b1-office-026",
+          "word": "Mitarbeiterin",
+          "article": "die",
+          "zh": "女员工",
+          "example": "Eine erfahrene Mitarbeiterin zeigt mir den Betrieb.",
+          "meaning": "一位经验丰富的女员工带我参观公司。",
+          "source": "goethe-b1",
+          "page": 64
+        },
+        {
+          "id": "b1-office-027",
+          "word": "Fachmann",
+          "article": "der",
+          "zh": "专业人员",
+          "example": "Für die Reparatur brauchen wir einen Fachmann.",
+          "meaning": "这项维修需要找专业人员。",
+          "source": "goethe-b1",
+          "page": 38
+        },
+        {
+          "id": "b1-office-028",
+          "word": "Leitung",
+          "article": "die",
+          "zh": "管理工作",
+          "example": "Ab Montag übernimmt Frau Keller die Leitung des Büros.",
+          "meaning": "从周一起，凯勒女士负责管理办公室。",
+          "source": "goethe-b1",
+          "page": 60
+        },
+        {
+          "id": "b1-office-029",
+          "word": "Auftrag",
+          "article": "der",
+          "zh": "订单",
+          "example": "Der erste große Auftrag kam aus Österreich.",
+          "meaning": "第一笔大订单来自奥地利。",
+          "source": "goethe-b1",
+          "page": 21
+        },
+        {
+          "id": "b1-office-030",
+          "word": "Zusammenarbeit",
+          "article": "die",
+          "zh": "合作",
+          "example": "Die Zusammenarbeit mit dem neuen Team klappt gut.",
+          "meaning": "和新团队合作得很顺利。",
+          "source": "goethe-b1",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "title": "工作安排",
+      "words": [
+        {
+          "id": "b1-office-031",
+          "word": "Tagesablauf",
+          "article": "der",
+          "zh": "日常安排",
+          "example": "Mein Tagesablauf beginnt mit einem kurzen Treffen im Büro.",
+          "meaning": "我每天先在办公室开个短会。",
+          "source": "goethe-b1",
+          "page": 85
+        },
+        {
+          "id": "b1-office-032",
+          "word": "Teilzeit",
+          "article": "die",
+          "zh": "非全日制",
+          "example": "Seit Januar arbeite ich in Teilzeit.",
+          "meaning": "从一月起，我开始做非全日制工作。",
+          "source": "goethe-b1",
+          "page": 86
+        },
+        {
+          "id": "b1-office-033",
+          "word": "Dienst",
+          "article": "der",
+          "zh": "值班",
+          "example": "Wer hat am Sonntag Dienst?",
+          "meaning": "周日谁值班？",
+          "source": "goethe-b1",
+          "page": 31
+        },
+        {
+          "id": "b1-office-034",
+          "word": "Kantine",
+          "article": "die",
+          "zh": "员工食堂",
+          "example": "In der Kantine kann man zwischen drei Gerichten wählen.",
+          "meaning": "员工食堂有三道菜可供选择。",
+          "source": "goethe-b1",
+          "page": 53
+        },
+        {
+          "id": "b1-office-035",
+          "word": "Feierabend",
+          "article": "der",
+          "zh": "下班",
+          "example": "Nach Feierabend gehe ich mit Kollegen schwimmen.",
+          "meaning": "下班后我和同事去游泳。",
+          "source": "goethe-b1",
+          "page": 39
+        },
+        {
+          "id": "b1-office-036",
+          "word": "Überstunde",
+          "article": "die",
+          "zh": "加班时数",
+          "example": "Für jede Überstunde bekomme ich später eine Stunde frei.",
+          "meaning": "我每加班一小时，以后就能调休一小时。",
+          "source": "goethe-b1",
+          "page": 89
+        },
+        {
+          "id": "b1-office-037",
+          "word": "Lohn",
+          "article": "der",
+          "zh": "工资",
+          "example": "Der Lohn wird am Monatsende ausgezahlt.",
+          "meaning": "工资在月底发放。",
+          "source": "goethe-b1",
+          "page": 61
+        },
+        {
+          "id": "b1-office-038",
+          "word": "Gewerkschaft",
+          "article": "die",
+          "zh": "工会",
+          "example": "Die Gewerkschaft setzt sich für kürzere Arbeitszeiten ein.",
+          "meaning": "工会争取缩短工时。",
+          "source": "goethe-b1",
+          "page": 46
+        },
+        {
+          "id": "b1-office-039",
+          "word": "Betriebsrätin",
+          "article": "die",
+          "zh": "女职工代表",
+          "example": "Die Betriebsrätin hört sich die Wünsche der Kollegen an.",
+          "meaning": "这位女职工代表听取同事们的诉求。",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-office-040",
+          "word": "Vollzeit",
+          "article": "die",
+          "zh": "全职工时",
+          "example": "Ab Herbst möchte ich wieder in Vollzeit arbeiten.",
+          "meaning": "从秋天起，我想恢复全职工作。",
+          "source": "goethe-b1",
+          "page": 94
+        }
+      ]
+    },
+    {
+      "title": "整理办公资料",
+      "words": [
+        {
+          "id": "b1-office-041",
+          "word": "Monitor",
+          "article": "der",
+          "zh": "显示器",
+          "example": "Den zweiten Monitor nutze ich für große Tabellen.",
+          "meaning": "我用第二台显示器查看大表格。",
+          "source": "goethe-b1",
+          "page": 64
+        },
+        {
+          "id": "b1-office-042",
+          "word": "Taste",
+          "article": "die",
+          "zh": "按键",
+          "example": "Mit dieser Taste öffnest du das Menü.",
+          "meaning": "按这个键就能打开菜单。",
+          "source": "goethe-b1",
+          "page": 85
+        },
+        {
+          "id": "b1-office-043",
+          "word": "Laufwerk",
+          "article": "das",
+          "zh": "驱动器",
+          "example": "Auf diesem Laufwerk speichere ich die Berichte.",
+          "meaning": "我把报告保存在这个驱动器里。",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-office-044",
+          "word": "Kopierer",
+          "article": "der",
+          "zh": "复印机",
+          "example": "Im Kopierer steckt ein Blatt Papier fest.",
+          "meaning": "复印机里卡了一张纸。",
+          "source": "goethe-b1",
+          "page": 56
+        },
+        {
+          "id": "b1-office-045",
+          "word": "Übersicht",
+          "article": "die",
+          "zh": "概览",
+          "example": "Die Übersicht enthält alle Termine für das kommende Jahr.",
+          "meaning": "这份概览列出了来年所有日程。",
+          "source": "gn",
+          "page": 102357
+        },
+        {
+          "id": "b1-office-046",
+          "word": "Mappe",
+          "article": "die",
+          "zh": "资料夹",
+          "example": "Die rote Mappe enthält die Unterlagen für morgen.",
+          "meaning": "红色文件夹里装着明天要用的资料。",
+          "source": "goethe-b1",
+          "page": 62
+        },
+        {
+          "id": "b1-office-047",
+          "word": "Tabelle",
+          "article": "die",
+          "zh": "表格",
+          "example": "In der letzten Spalte der Tabelle stehen die Preise.",
+          "meaning": "表格最后一列列出了价格。",
+          "source": "goethe-b1",
+          "page": 85
+        },
+        {
+          "id": "b1-office-048",
+          "word": "Abbildung",
+          "article": "die",
+          "zh": "插图",
+          "example": "Die Abbildung zeigt den Aufbau der Maschine.",
+          "meaning": "插图展示了机器的构造。",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-office-049",
+          "word": "Bericht",
+          "article": "der",
+          "zh": "报告",
+          "example": "Mein Bericht über die Dienstreise ist fast fertig.",
+          "meaning": "我的出差报告快写完了。",
+          "source": "goethe-b1",
+          "page": 25
+        },
+        {
+          "id": "b1-office-050",
+          "word": "System",
+          "article": "das",
+          "zh": "系统",
+          "example": "Im neuen System finde ich die Daten viel schneller.",
+          "meaning": "用新系统查找数据快多了。",
+          "source": "goethe-b1",
+          "page": 85
+        }
+      ]
+    },
+    {
+      "title": "筹备会议",
+      "words": [
+        {
+          "id": "b1-office-051",
+          "word": "Terminkalender",
+          "article": "der",
+          "zh": "日程本",
+          "example": "Ich trage den Besuch gleich in meinen Terminkalender ein.",
+          "meaning": "我马上把这次来访记进日程本。",
+          "source": "goethe-b1",
+          "page": 86
+        },
+        {
+          "id": "b1-office-052",
+          "word": "Besprechung",
+          "article": "die",
+          "zh": "工作会议",
+          "example": "Die Besprechung beginnt ausnahmsweise erst um zehn.",
+          "meaning": "这次例会破例到十点才开始。",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-office-053",
+          "word": "Teilnehmer",
+          "article": "der",
+          "zh": "与会者",
+          "example": "Jeder Teilnehmer erhält eine Kopie der Unterlagen.",
+          "meaning": "每位与会者都会收到一份资料。",
+          "source": "goethe-b1",
+          "page": 86
+        },
+        {
+          "id": "b1-office-054",
+          "word": "Konferenz",
+          "article": "die",
+          "zh": "会议",
+          "example": "Für die Konferenz reisen Gäste aus fünf Ländern an.",
+          "meaning": "五个国家的来宾将前来参加会议。",
+          "source": "goethe-b1",
+          "page": 56
+        },
+        {
+          "id": "b1-office-055",
+          "word": "Besprechungsraum",
+          "article": "der",
+          "zh": "会议室",
+          "example": "Im großen Besprechungsraum stehen zwanzig Stühle.",
+          "meaning": "大会议室里摆着二十把椅子。",
+          "source": "gn",
+          "page": 10858
+        },
+        {
+          "id": "b1-office-056",
+          "word": "Präsentation",
+          "article": "die",
+          "zh": "演示",
+          "example": "Meine Präsentation dauert höchstens eine Viertelstunde.",
+          "meaning": "我的演示最多持续十五分钟。",
+          "source": "goethe-b1",
+          "page": 71
+        },
+        {
+          "id": "b1-office-057",
+          "word": "Vortrag",
+          "article": "der",
+          "zh": "报告发言",
+          "example": "Nach dem Vortrag bleibt Zeit für Fragen.",
+          "meaning": "报告结束后留有提问时间。",
+          "source": "goethe-b1",
+          "page": 95
+        },
+        {
+          "id": "b1-office-058",
+          "word": "Diskussion",
+          "article": "die",
+          "zh": "讨论",
+          "example": "In der Diskussion ging es vor allem um die Kosten.",
+          "meaning": "讨论主要围绕费用展开。",
+          "source": "goethe-b1",
+          "page": 31
+        },
+        {
+          "id": "b1-office-059",
+          "word": "Zeitpunkt",
+          "article": "der",
+          "zh": "时间点",
+          "example": "Wann wäre ein guter Zeitpunkt für das nächste Treffen?",
+          "meaning": "下次见面安排在什么时候合适？",
+          "source": "goethe-b1",
+          "page": 100
+        },
+        {
+          "id": "b1-office-060",
+          "word": "Entscheidung",
+          "article": "die",
+          "zh": "决定",
+          "example": "Bis Freitag müssen wir eine Entscheidung treffen.",
+          "meaning": "我们必须在周五前做决定。",
+          "source": "goethe-b1",
+          "page": 36
+        }
+      ]
+    }
+  ]
+}

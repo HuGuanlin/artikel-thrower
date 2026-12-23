@@ -1,0 +1,632 @@
+[
+  {
+    "title": "一家人相聚",
+    "words": [
+      {
+        "id": "a1-party-001",
+        "word": "Familie",
+        "article": "die",
+        "zh": "家庭",
+        "example": "Die Familie feiert zusammen.",
+        "meaning": "一家人一起庆祝。",
+        "source": "gn",
+        "page": 25158
+      },
+      {
+        "id": "a1-party-002",
+        "word": "Vater",
+        "article": "der",
+        "zh": "父亲",
+        "example": "Der Vater von Lea grillt.",
+        "meaning": "莱娅的爸爸在烤东西。",
+        "source": "gn",
+        "page": 91796
+      },
+      {
+        "id": "a1-party-003",
+        "word": "Kind",
+        "article": "das",
+        "zh": "孩子",
+        "example": "Das Kind spielt im Garten.",
+        "meaning": "孩子在花园里玩。",
+        "source": "gn",
+        "page": 45216
+      },
+      {
+        "id": "a1-party-004",
+        "word": "Mutter",
+        "article": "die",
+        "zh": "母亲",
+        "example": "Die Mutter von Ben singt.",
+        "meaning": "本的妈妈在唱歌。",
+        "source": "gn",
+        "page": 58837
+      },
+      {
+        "id": "a1-party-005",
+        "word": "Bruder",
+        "article": "der",
+        "zh": "兄弟",
+        "example": "Der kleine Bruder von Mia ist zwölf.",
+        "meaning": "米娅的弟弟十二岁。",
+        "source": "gn",
+        "page": 14153
+      },
+      {
+        "id": "a1-party-006",
+        "word": "Baby",
+        "article": "das",
+        "zh": "婴儿",
+        "example": "Das Baby schläft noch.",
+        "meaning": "宝宝还在睡觉。",
+        "source": "gn",
+        "page": 8073
+      },
+      {
+        "id": "a1-party-007",
+        "word": "Schwester",
+        "article": "die",
+        "zh": "姐妹",
+        "example": "Die große Schwester von Max tanzt.",
+        "meaning": "马克斯的姐姐在跳舞。",
+        "source": "gn",
+        "page": 77969
+      },
+      {
+        "id": "a1-party-008",
+        "word": "Sohn",
+        "article": "der",
+        "zh": "儿子",
+        "example": "Der Sohn von Eva ist schon da.",
+        "meaning": "埃娃的儿子已经到了。",
+        "source": "gn",
+        "page": 80444
+      },
+      {
+        "id": "a1-party-009",
+        "word": "Tochter",
+        "article": "die",
+        "zh": "女儿",
+        "example": "Die Tochter von Tom lacht.",
+        "meaning": "汤姆的女儿在笑。",
+        "source": "gn",
+        "page": 88221
+      },
+      {
+        "id": "a1-party-010",
+        "word": "Paar",
+        "article": "das",
+        "zh": "一对伴侣",
+        "example": "Das Paar tanzt zusammen.",
+        "meaning": "这对伴侣在一起跳舞。",
+        "source": "gn",
+        "page": 63993
+      }
+    ]
+  },
+  {
+    "title": "亲戚来做客",
+    "words": [
+      {
+        "id": "a1-party-011",
+        "word": "Großvater",
+        "article": "der",
+        "zh": "祖父或外祖父",
+        "example": "Der Großvater erzählt eine Geschichte.",
+        "meaning": "爷爷在讲故事。",
+        "source": "gn",
+        "page": 34419
+      },
+      {
+        "id": "a1-party-012",
+        "word": "Tante",
+        "article": "die",
+        "zh": "姑妈、姨妈等",
+        "example": "Die Tante kommt aus Köln.",
+        "meaning": "姨妈从科隆来。",
+        "source": "gn",
+        "page": 86452
+      },
+      {
+        "id": "a1-party-013",
+        "word": "Cousine",
+        "article": "die",
+        "zh": "堂姐妹或表姐妹",
+        "example": "Die Cousine von Anna ist neun.",
+        "meaning": "安娜的表妹九岁了。",
+        "source": "gn",
+        "page": 16807
+      },
+      {
+        "id": "a1-party-014",
+        "word": "Opa",
+        "article": "der",
+        "zh": "爷爷或外公",
+        "example": "Der Opa spielt mit dem Baby.",
+        "meaning": "外公在陪宝宝玩。",
+        "source": "gn",
+        "page": 63093
+      },
+      {
+        "id": "a1-party-015",
+        "word": "Onkel",
+        "article": "der",
+        "zh": "叔叔、舅舅等",
+        "example": "Der Onkel bringt einen Kuchen mit.",
+        "meaning": "舅舅带来一个蛋糕。",
+        "source": "gn",
+        "page": 63015
+      },
+      {
+        "id": "a1-party-016",
+        "word": "Großmutter",
+        "article": "die",
+        "zh": "祖母或外祖母",
+        "example": "Die Großmutter wohnt in Bonn.",
+        "meaning": "奶奶住在波恩。",
+        "source": "gn",
+        "page": 34365
+      },
+      {
+        "id": "a1-party-017",
+        "word": "Enkel",
+        "article": "der",
+        "zh": "孙子或外孙",
+        "example": "Der Enkel hilft seiner Oma.",
+        "meaning": "孙子在帮奶奶。",
+        "source": "gn",
+        "page": 22708
+      },
+      {
+        "id": "a1-party-018",
+        "word": "Oma",
+        "article": "die",
+        "zh": "奶奶或外婆",
+        "example": "Die Oma backt heute.",
+        "meaning": "外婆今天烤点心。",
+        "source": "gn",
+        "page": 62962
+      },
+      {
+        "id": "a1-party-019",
+        "word": "Cousin",
+        "article": "der",
+        "zh": "堂兄弟或表兄弟",
+        "example": "Der Cousin von Paul kommt später.",
+        "meaning": "保罗的表哥晚点来。",
+        "source": "gn",
+        "page": 16806
+      },
+      {
+        "id": "a1-party-020",
+        "word": "Enkelin",
+        "article": "die",
+        "zh": "孙女或外孙女",
+        "example": "Die Enkelin sitzt neben Opa.",
+        "meaning": "孙女坐在爷爷旁边。",
+        "source": "gn",
+        "page": 22711
+      }
+    ]
+  },
+  {
+    "title": "认识新朋友",
+    "words": [
+      {
+        "id": "a1-party-021",
+        "word": "Gast",
+        "article": "der",
+        "zh": "客人",
+        "example": "Der Gast kommt aus Wien.",
+        "meaning": "这位客人来自维也纳。",
+        "source": "gn",
+        "page": 30246
+      },
+      {
+        "id": "a1-party-022",
+        "word": "Frau",
+        "article": "die",
+        "zh": "女士",
+        "example": "Die Frau trägt ein rotes Kleid.",
+        "meaning": "这位女士穿着一条红色连衣裙。",
+        "source": "gn",
+        "page": 28227
+      },
+      {
+        "id": "a1-party-023",
+        "word": "Mädchen",
+        "article": "das",
+        "zh": "女孩",
+        "example": "Das Mädchen heißt Emma.",
+        "meaning": "这个女孩叫埃玛。",
+        "source": "gn",
+        "page": 59051
+      },
+      {
+        "id": "a1-party-024",
+        "word": "Freund",
+        "article": "der",
+        "zh": "男性朋友",
+        "example": "Der Freund von Max spielt Fußball.",
+        "meaning": "马克斯的朋友踢足球。",
+        "source": "gn",
+        "page": 28641
+      },
+      {
+        "id": "a1-party-025",
+        "word": "Gastgeber",
+        "article": "der",
+        "zh": "男主人",
+        "example": "Der Gastgeber begrüßt alle.",
+        "meaning": "男主人向大家问好。",
+        "source": "gn",
+        "page": 30265
+      },
+      {
+        "id": "a1-party-026",
+        "word": "Freundin",
+        "article": "die",
+        "zh": "女性朋友",
+        "example": "Die Freundin von Lisa heißt Sara.",
+        "meaning": "莉萨的朋友叫萨拉。",
+        "source": "gn",
+        "page": 28647
+      },
+      {
+        "id": "a1-party-027",
+        "word": "Junge",
+        "article": "der",
+        "zh": "男孩",
+        "example": "Der Junge winkt uns zu.",
+        "meaning": "那个男孩在向我们招手。",
+        "source": "gn",
+        "page": 42754
+      },
+      {
+        "id": "a1-party-028",
+        "word": "Ehefrau",
+        "article": "die",
+        "zh": "妻子",
+        "example": "Die Ehefrau von Tom ist Ärztin.",
+        "meaning": "汤姆的妻子是医生。",
+        "source": "gn",
+        "page": 20902
+      },
+      {
+        "id": "a1-party-029",
+        "word": "Mann",
+        "article": "der",
+        "zh": "男士",
+        "example": "Der Mann da ist mein Bruder.",
+        "meaning": "那位男士是我的哥哥。",
+        "source": "gn",
+        "page": 54686
+      },
+      {
+        "id": "a1-party-030",
+        "word": "Ehemann",
+        "article": "der",
+        "zh": "丈夫",
+        "example": "Der Ehemann von Anna spielt Klavier.",
+        "meaning": "安娜的丈夫在弹钢琴。",
+        "source": "gn",
+        "page": 20916
+      }
+    ]
+  },
+  {
+    "title": "节日与庆典",
+    "words": [
+      {
+        "id": "a1-party-031",
+        "word": "Geburtstag",
+        "article": "der",
+        "zh": "生日",
+        "example": "Der Geburtstag von Mia ist im Juni.",
+        "meaning": "米娅的生日在六月。",
+        "source": "gn",
+        "page": 30484
+      },
+      {
+        "id": "a1-party-032",
+        "word": "Party",
+        "article": "die",
+        "zh": "派对",
+        "example": "Die Party findet draußen statt.",
+        "meaning": "派对在户外举行。",
+        "source": "gn",
+        "page": 64852
+      },
+      {
+        "id": "a1-party-033",
+        "word": "Fest",
+        "article": "das",
+        "zh": "节庆活动",
+        "example": "Das Fest beginnt um sechs Uhr.",
+        "meaning": "庆典六点开始。",
+        "source": "gn",
+        "page": 26104
+      },
+      {
+        "id": "a1-party-034",
+        "word": "Glückwunsch",
+        "article": "der",
+        "zh": "祝贺",
+        "example": "Der Glückwunsch kommt von Herzen.",
+        "meaning": "这份祝贺发自内心。",
+        "source": "gn",
+        "page": 33347
+      },
+      {
+        "id": "a1-party-035",
+        "word": "Hochzeit",
+        "article": "die",
+        "zh": "婚礼",
+        "example": "Die Hochzeit ist am Samstag.",
+        "meaning": "婚礼在星期六举行。",
+        "source": "gn",
+        "page": 38479
+      },
+      {
+        "id": "a1-party-036",
+        "word": "Brautpaar",
+        "article": "das",
+        "zh": "新婚夫妇",
+        "example": "Das Brautpaar lacht.",
+        "meaning": "这对新人在笑。",
+        "source": "gn",
+        "page": 13719
+      },
+      {
+        "id": "a1-party-037",
+        "word": "Tanz",
+        "article": "der",
+        "zh": "舞蹈",
+        "example": "Der Tanz ist leicht zu lernen.",
+        "meaning": "这支舞很容易学。",
+        "source": "gn",
+        "page": 86455
+      },
+      {
+        "id": "a1-party-038",
+        "word": "Feier",
+        "article": "die",
+        "zh": "庆祝会",
+        "example": "Die Feier dauert bis Mitternacht.",
+        "meaning": "庆祝会持续到午夜。",
+        "source": "gn",
+        "page": 25645
+      },
+      {
+        "id": "a1-party-039",
+        "word": "Karneval",
+        "article": "der",
+        "zh": "狂欢节",
+        "example": "Der Karneval in Köln ist bekannt.",
+        "meaning": "科隆的狂欢节很有名。",
+        "source": "gn",
+        "page": 44050
+      },
+      {
+        "id": "a1-party-040",
+        "word": "Feiertag",
+        "article": "der",
+        "zh": "法定节假日",
+        "example": "Der Feiertag fällt auf einen Montag.",
+        "meaning": "这个节假日恰好是星期一。",
+        "source": "gn",
+        "page": 25652
+      }
+    ]
+  },
+  {
+    "title": "约个好时间",
+    "words": [
+      {
+        "id": "a1-party-041",
+        "word": "Datum",
+        "article": "das",
+        "zh": "日期",
+        "example": "Das Datum steht auf der Einladung.",
+        "meaning": "邀请函上写着日期。",
+        "source": "gn",
+        "page": 17519
+      },
+      {
+        "id": "a1-party-042",
+        "word": "Zeit",
+        "article": "die",
+        "zh": "时间",
+        "example": "Die Zeit vergeht schnell.",
+        "meaning": "时间过得真快。",
+        "source": "gn",
+        "page": 99228
+      },
+      {
+        "id": "a1-party-043",
+        "word": "Nachmittag",
+        "article": "der",
+        "zh": "下午",
+        "example": "Der Nachmittag ist noch frei.",
+        "meaning": "下午还没安排。",
+        "source": "gn",
+        "page": 59669
+      },
+      {
+        "id": "a1-party-044",
+        "word": "Woche",
+        "article": "die",
+        "zh": "一周",
+        "example": "Die Woche hat sieben Tage.",
+        "meaning": "一周有七天。",
+        "source": "gn",
+        "page": 97717
+      },
+      {
+        "id": "a1-party-045",
+        "word": "Wochenende",
+        "article": "das",
+        "zh": "周末",
+        "example": "Das Wochenende ist leider vorbei.",
+        "meaning": "可惜周末已经结束了。",
+        "source": "gn",
+        "page": 97725
+      },
+      {
+        "id": "a1-party-046",
+        "word": "Abend",
+        "article": "der",
+        "zh": "傍晚、晚上",
+        "example": "Der Abend war schön.",
+        "meaning": "这个晚上过得很愉快。",
+        "source": "gn",
+        "page": 603
+      },
+      {
+        "id": "a1-party-047",
+        "word": "Stunde",
+        "article": "die",
+        "zh": "小时",
+        "example": "Die Stunde ist fast um.",
+        "meaning": "这一小时快结束了。",
+        "source": "gn",
+        "page": 84909
+      },
+      {
+        "id": "a1-party-048",
+        "word": "Jahr",
+        "article": "das",
+        "zh": "年",
+        "example": "Das Jahr hat zwölf Monate.",
+        "meaning": "一年有十二个月。",
+        "source": "gn",
+        "page": 42048
+      },
+      {
+        "id": "a1-party-049",
+        "word": "Minute",
+        "article": "die",
+        "zh": "分钟",
+        "example": "Die Minute ist schon vorbei.",
+        "meaning": "一分钟已经过去了。",
+        "source": "gn",
+        "page": 57154
+      },
+      {
+        "id": "a1-party-050",
+        "word": "Nacht",
+        "article": "die",
+        "zh": "夜晚",
+        "example": "Die Nacht war kurz.",
+        "meaning": "这一夜很短。",
+        "source": "gn",
+        "page": 59729
+      }
+    ]
+  },
+  {
+    "title": "聊聊兴趣爱好",
+    "words": [
+      {
+        "id": "a1-party-051",
+        "word": "Hobby",
+        "article": "das",
+        "zh": "爱好",
+        "example": "Das Hobby von Ben ist Kochen.",
+        "meaning": "本的爱好是做饭。",
+        "source": "gn",
+        "page": 38302
+      },
+      {
+        "id": "a1-party-052",
+        "word": "Musik",
+        "article": "die",
+        "zh": "音乐",
+        "example": "Die Musik ist zu laut.",
+        "meaning": "音乐太响了。",
+        "source": "gn",
+        "page": 58695
+      },
+      {
+        "id": "a1-party-053",
+        "word": "Film",
+        "article": "der",
+        "zh": "电影",
+        "example": "Der Film ist lustig.",
+        "meaning": "这部电影很搞笑。",
+        "source": "gn",
+        "page": 26467
+      },
+      {
+        "id": "a1-party-054",
+        "word": "Lied",
+        "article": "das",
+        "zh": "歌曲",
+        "example": "Das Lied kenne ich auch.",
+        "meaning": "这首歌我也听过。",
+        "source": "gn",
+        "page": 52499
+      },
+      {
+        "id": "a1-party-055",
+        "word": "Sport",
+        "article": "der",
+        "zh": "体育运动",
+        "example": "Der Sport macht mir Spaß.",
+        "meaning": "我喜欢这项运动。",
+        "source": "gn",
+        "page": 82017
+      },
+      {
+        "id": "a1-party-056",
+        "word": "Kino",
+        "article": "das",
+        "zh": "电影院",
+        "example": "Das Kino ist gleich um die Ecke.",
+        "meaning": "电影院就在拐角处。",
+        "source": "gn",
+        "page": 45410
+      },
+      {
+        "id": "a1-party-057",
+        "word": "Konzert",
+        "article": "das",
+        "zh": "音乐会",
+        "example": "Das Konzert ist ausverkauft.",
+        "meaning": "这场音乐会的票卖完了。",
+        "source": "gn",
+        "page": 47567
+      },
+      {
+        "id": "a1-party-058",
+        "word": "Fußball",
+        "article": "der",
+        "zh": "足球",
+        "example": "Der Fußball liegt im Garten.",
+        "meaning": "足球在花园里。",
+        "source": "gn",
+        "page": 29326
+      },
+      {
+        "id": "a1-party-059",
+        "word": "Theater",
+        "article": "das",
+        "zh": "剧院",
+        "example": "Das Theater ist heute geschlossen.",
+        "meaning": "剧院今天不开放。",
+        "source": "gn",
+        "page": 87617
+      },
+      {
+        "id": "a1-party-060",
+        "word": "Spiel",
+        "article": "das",
+        "zh": "游戏",
+        "example": "Das Spiel ist für vier Personen.",
+        "meaning": "这个游戏适合四个人玩。",
+        "source": "gn",
+        "page": 81495
+      }
+    ]
+  }
+]

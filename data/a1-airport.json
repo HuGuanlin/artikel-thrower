@@ -1,0 +1,632 @@
+[
+  {
+    "title": "跨国旅行",
+    "words": [
+      {
+        "id": "a1-airport-001",
+        "word": "Reise",
+        "article": "die",
+        "zh": "旅行",
+        "example": "Die Reise beginnt in Berlin.",
+        "meaning": "这趟旅行从柏林开始。",
+        "source": "gn",
+        "page": 71387
+      },
+      {
+        "id": "a1-airport-002",
+        "word": "Land",
+        "article": "das",
+        "zh": "国家",
+        "example": "Das Land ist klein.",
+        "meaning": "这个国家很小。",
+        "source": "gn",
+        "page": 50490
+      },
+      {
+        "id": "a1-airport-003",
+        "word": "Reisepass",
+        "article": "der",
+        "zh": "护照",
+        "example": "Mein Reisepass liegt in der Tasche.",
+        "meaning": "我的护照在包里。",
+        "source": "gn",
+        "page": 71443
+      },
+      {
+        "id": "a1-airport-004",
+        "word": "Grenze",
+        "article": "die",
+        "zh": "边境",
+        "example": "Die Grenze ist ganz nah.",
+        "meaning": "边境就在附近。",
+        "source": "gn",
+        "page": 34046
+      },
+      {
+        "id": "a1-airport-005",
+        "word": "Visum",
+        "article": "das",
+        "zh": "签证",
+        "example": "Das Visum gilt drei Monate.",
+        "meaning": "签证有效期为三个月。",
+        "source": "gn",
+        "page": 93531
+      },
+      {
+        "id": "a1-airport-006",
+        "word": "Kontrolle",
+        "article": "die",
+        "zh": "检查",
+        "example": "Die Kontrolle dauert fünf Minuten.",
+        "meaning": "检查需要五分钟。",
+        "source": "gn",
+        "page": 47486
+      },
+      {
+        "id": "a1-airport-007",
+        "word": "Ausland",
+        "article": "das",
+        "zh": "国外",
+        "example": "Das Ausland ist für Paul ein Abenteuer.",
+        "meaning": "出国对保罗来说是一次冒险。",
+        "source": "gn",
+        "page": 7079
+      },
+      {
+        "id": "a1-airport-008",
+        "word": "Einreise",
+        "article": "die",
+        "zh": "入境",
+        "example": "Die Einreise ist ohne Visum möglich.",
+        "meaning": "可以免签入境。",
+        "source": "gn",
+        "page": 21507
+      },
+      {
+        "id": "a1-airport-009",
+        "word": "Heimat",
+        "article": "die",
+        "zh": "家乡",
+        "example": "Die Heimat meiner Mutter ist Spanien.",
+        "meaning": "我母亲的故乡是西班牙。",
+        "source": "gn",
+        "page": 37030
+      },
+      {
+        "id": "a1-airport-010",
+        "word": "Ausreise",
+        "article": "die",
+        "zh": "出境",
+        "example": "Die Ausreise ist erst morgen möglich.",
+        "meaning": "明天才能出境。",
+        "source": "gn",
+        "page": 7147
+      }
+    ]
+  },
+  {
+    "title": "准备登机",
+    "words": [
+      {
+        "id": "a1-airport-011",
+        "word": "Flughafen",
+        "article": "der",
+        "zh": "机场",
+        "example": "Der Flughafen ist sehr groß.",
+        "meaning": "这座机场很大。",
+        "source": "gn",
+        "page": 27352
+      },
+      {
+        "id": "a1-airport-012",
+        "word": "Bordkarte",
+        "article": "die",
+        "zh": "登机牌",
+        "example": "Die Bordkarte ist auf meinem Handy.",
+        "meaning": "登机牌在我的手机里。",
+        "source": "gn",
+        "page": 13259
+      },
+      {
+        "id": "a1-airport-013",
+        "word": "Handgepäck",
+        "article": "das",
+        "zh": "手提行李",
+        "example": "Das Handgepäck bleibt bei mir.",
+        "meaning": "手提行李由我随身携带。",
+        "source": "gn",
+        "page": 35941
+      },
+      {
+        "id": "a1-airport-014",
+        "word": "Flug",
+        "article": "der",
+        "zh": "航班",
+        "example": "Der Flug dauert zwei Stunden.",
+        "meaning": "这趟航班要飞两个小时。",
+        "source": "gn",
+        "page": 27329
+      },
+      {
+        "id": "a1-airport-015",
+        "word": "Abflug",
+        "article": "der",
+        "zh": "起飞",
+        "example": "Der Abflug ist um acht Uhr.",
+        "meaning": "八点起飞。",
+        "source": "gn",
+        "page": 792
+      },
+      {
+        "id": "a1-airport-016",
+        "word": "Flugticket",
+        "article": "das",
+        "zh": "机票",
+        "example": "Das Flugticket kostet achtzig Euro.",
+        "meaning": "这张机票要八十欧元。",
+        "source": "gn",
+        "page": 27407
+      },
+      {
+        "id": "a1-airport-017",
+        "word": "Pilot",
+        "article": "der",
+        "zh": "飞行员",
+        "example": "Der Pilot begrüßt uns.",
+        "meaning": "飞行员向我们问好。",
+        "source": "gn",
+        "page": 66488
+      },
+      {
+        "id": "a1-airport-018",
+        "word": "Landung",
+        "article": "die",
+        "zh": "降落",
+        "example": "Die Landung war sanft.",
+        "meaning": "飞机降落得很平稳。",
+        "source": "gn",
+        "page": 50708
+      },
+      {
+        "id": "a1-airport-019",
+        "word": "Fluggast",
+        "article": "der",
+        "zh": "乘客（飞机）",
+        "example": "Der Fluggast sitzt am Fenster.",
+        "meaning": "这位乘客坐在靠窗的位置。",
+        "source": "gn",
+        "page": 27349
+      },
+      {
+        "id": "a1-airport-020",
+        "word": "Ankunft",
+        "article": "die",
+        "zh": "抵达",
+        "example": "Die Ankunft ist um zehn Uhr.",
+        "meaning": "十点抵达。",
+        "source": "gn",
+        "page": 4449
+      }
+    ]
+  },
+  {
+    "title": "行李里的衣物",
+    "words": [
+      {
+        "id": "a1-airport-021",
+        "word": "Hose",
+        "article": "die",
+        "zh": "裤子",
+        "example": "Die Hose ist zu lang.",
+        "meaning": "这条裤子太长了。",
+        "source": "gn",
+        "page": 39121
+      },
+      {
+        "id": "a1-airport-022",
+        "word": "Kleid",
+        "article": "das",
+        "zh": "连衣裙",
+        "example": "Das Kleid passt mir gut.",
+        "meaning": "这条连衣裙我穿着很合身。",
+        "source": "gn",
+        "page": 45864
+      },
+      {
+        "id": "a1-airport-023",
+        "word": "Schal",
+        "article": "der",
+        "zh": "围巾",
+        "example": "Der Schal hält mich warm.",
+        "meaning": "这条围巾让我很暖和。",
+        "source": "gn",
+        "page": 74995
+      },
+      {
+        "id": "a1-airport-024",
+        "word": "Bluse",
+        "article": "die",
+        "zh": "女式衬衫",
+        "example": "Die Bluse ist aus Baumwolle.",
+        "meaning": "这件女式衬衫是棉质的。",
+        "source": "gn",
+        "page": 12747
+      },
+      {
+        "id": "a1-airport-025",
+        "word": "Schuh",
+        "article": "der",
+        "zh": "鞋子",
+        "example": "Der Schuh drückt.",
+        "meaning": "这只鞋挤脚。",
+        "source": "gn",
+        "page": 77179
+      },
+      {
+        "id": "a1-airport-026",
+        "word": "Socke",
+        "article": "die",
+        "zh": "短袜",
+        "example": "Die Socke hat ein Loch.",
+        "meaning": "这只袜子有个洞。",
+        "source": "gn",
+        "page": 80371
+      },
+      {
+        "id": "a1-airport-027",
+        "word": "T-Shirt",
+        "article": "das",
+        "zh": "T恤",
+        "example": "Das T-Shirt ist noch nass.",
+        "meaning": "这件T恤还是湿的。",
+        "source": "gn",
+        "page": 85979
+      },
+      {
+        "id": "a1-airport-028",
+        "word": "Badeanzug",
+        "article": "der",
+        "zh": "连体泳衣",
+        "example": "Der Badeanzug ist blau.",
+        "meaning": "这件连体泳衣是蓝色的。",
+        "source": "gn",
+        "page": 8325
+      },
+      {
+        "id": "a1-airport-029",
+        "word": "Sonnenbrille",
+        "article": "die",
+        "zh": "太阳镜",
+        "example": "Die Sonnenbrille liegt im Koffer.",
+        "meaning": "太阳镜在行李箱里。",
+        "source": "gn",
+        "page": 80800
+      },
+      {
+        "id": "a1-airport-030",
+        "word": "Badehose",
+        "article": "die",
+        "zh": "泳裤",
+        "example": "Die Badehose ist schon trocken.",
+        "meaning": "这条泳裤已经干了。",
+        "source": "gn",
+        "page": 8336
+      }
+    ]
+  },
+  {
+    "title": "出行看天气",
+    "words": [
+      {
+        "id": "a1-airport-031",
+        "word": "Sonne",
+        "article": "die",
+        "zh": "太阳",
+        "example": "Die Sonne scheint wieder.",
+        "meaning": "太阳又出来了。",
+        "source": "goethe-a1",
+        "page": 23
+      },
+      {
+        "id": "a1-airport-032",
+        "word": "Himmel",
+        "article": "der",
+        "zh": "天空",
+        "example": "Der Himmel ist ganz blau.",
+        "meaning": "天空一片湛蓝。",
+        "source": "gn",
+        "page": 37992
+      },
+      {
+        "id": "a1-airport-033",
+        "word": "Wolke",
+        "article": "die",
+        "zh": "云",
+        "example": "Die Wolke sieht aus wie ein Hund.",
+        "meaning": "这朵云看起来像只小狗。",
+        "source": "gn",
+        "page": 97930
+      },
+      {
+        "id": "a1-airport-034",
+        "word": "Wind",
+        "article": "der",
+        "zh": "风",
+        "example": "Der Wind wird stärker.",
+        "meaning": "风越来越大了。",
+        "source": "gn",
+        "page": 97265
+      },
+      {
+        "id": "a1-airport-035",
+        "word": "Regen",
+        "article": "der",
+        "zh": "雨",
+        "example": "Der Regen hört auf.",
+        "meaning": "雨停了。",
+        "source": "gn",
+        "page": 70995
+      },
+      {
+        "id": "a1-airport-036",
+        "word": "Temperatur",
+        "article": "die",
+        "zh": "气温",
+        "example": "Die Temperatur liegt bei zehn Grad.",
+        "meaning": "气温是十摄氏度。",
+        "source": "gn",
+        "page": 87167
+      },
+      {
+        "id": "a1-airport-037",
+        "word": "Regenschirm",
+        "article": "der",
+        "zh": "雨伞",
+        "example": "Der Regenschirm ist kaputt.",
+        "meaning": "这把雨伞坏了。",
+        "source": "gn",
+        "page": 71035
+      },
+      {
+        "id": "a1-airport-038",
+        "word": "Schnee",
+        "article": "der",
+        "zh": "雪",
+        "example": "Der Schnee bleibt liegen.",
+        "meaning": "地上的雪没有化。",
+        "source": "gn",
+        "page": 76555
+      },
+      {
+        "id": "a1-airport-039",
+        "word": "Sturm",
+        "article": "der",
+        "zh": "暴风",
+        "example": "Der Sturm ist vorbei.",
+        "meaning": "暴风已经过去了。",
+        "source": "gn",
+        "page": 84936
+      },
+      {
+        "id": "a1-airport-040",
+        "word": "Sonnenschein",
+        "article": "der",
+        "zh": "阳光",
+        "example": "Der Sonnenschein tut gut.",
+        "meaning": "晒着太阳很舒服。",
+        "source": "gn",
+        "page": 80839
+      }
+    ]
+  },
+  {
+    "title": "酒店与出游",
+    "words": [
+      {
+        "id": "a1-airport-041",
+        "word": "Hotel",
+        "article": "das",
+        "zh": "酒店",
+        "example": "Das Hotel liegt am Meer.",
+        "meaning": "这家酒店在海边。",
+        "source": "gn",
+        "page": 39174
+      },
+      {
+        "id": "a1-airport-042",
+        "word": "Rezeption",
+        "article": "die",
+        "zh": "前台",
+        "example": "Die Rezeption ist unten.",
+        "meaning": "前台在楼下。",
+        "source": "gn",
+        "page": 72187
+      },
+      {
+        "id": "a1-airport-043",
+        "word": "Einzelzimmer",
+        "article": "das",
+        "zh": "单人间",
+        "example": "Das Einzelzimmer ist noch frei.",
+        "meaning": "这间单人间还空着。",
+        "source": "gn",
+        "page": 21749
+      },
+      {
+        "id": "a1-airport-044",
+        "word": "Tourist",
+        "article": "der",
+        "zh": "游客",
+        "example": "Der Tourist fragt nach dem Weg.",
+        "meaning": "这位游客在问路。",
+        "source": "gn",
+        "page": 88711
+      },
+      {
+        "id": "a1-airport-045",
+        "word": "Reservierung",
+        "article": "die",
+        "zh": "预订",
+        "example": "Die Reservierung ist für zwei Personen.",
+        "meaning": "预订的是两人入住。",
+        "source": "gn",
+        "page": 71965
+      },
+      {
+        "id": "a1-airport-046",
+        "word": "Doppelzimmer",
+        "article": "das",
+        "zh": "双人间",
+        "example": "Das Doppelzimmer hat einen Balkon.",
+        "meaning": "这间双人间有阳台。",
+        "source": "gn",
+        "page": 19334
+      },
+      {
+        "id": "a1-airport-047",
+        "word": "Übernachtung",
+        "article": "die",
+        "zh": "住宿一晚",
+        "example": "Die Übernachtung kostet fünfzig Euro.",
+        "meaning": "住一晚要五十欧元。",
+        "source": "gn",
+        "page": 102297
+      },
+      {
+        "id": "a1-airport-048",
+        "word": "Ausflug",
+        "article": "der",
+        "zh": "短途游",
+        "example": "Der Ausflug beginnt nach dem Frühstück.",
+        "meaning": "短途游在早餐后开始。",
+        "source": "gn",
+        "page": 7001
+      },
+      {
+        "id": "a1-airport-049",
+        "word": "Hotelzimmer",
+        "article": "das",
+        "zh": "酒店客房",
+        "example": "Das Hotelzimmer ist sehr ruhig.",
+        "meaning": "这间酒店客房很安静。",
+        "source": "gn",
+        "page": 39216
+      },
+      {
+        "id": "a1-airport-050",
+        "word": "Jugendherberge",
+        "article": "die",
+        "zh": "青年旅舍",
+        "example": "Die Jugendherberge ist heute voll.",
+        "meaning": "青年旅舍今天住满了。",
+        "source": "gn",
+        "page": 42656
+      }
+    ]
+  },
+  {
+    "title": "海滨与山间假日",
+    "words": [
+      {
+        "id": "a1-airport-051",
+        "word": "Urlaub",
+        "article": "der",
+        "zh": "假期",
+        "example": "Der Urlaub beginnt morgen.",
+        "meaning": "假期明天开始。",
+        "source": "gn",
+        "page": 91479
+      },
+      {
+        "id": "a1-airport-052",
+        "word": "Meer",
+        "article": "das",
+        "zh": "大海",
+        "example": "Das Meer ist heute ruhig.",
+        "meaning": "今天海面很平静。",
+        "source": "gn",
+        "page": 55740
+      },
+      {
+        "id": "a1-airport-053",
+        "word": "Insel",
+        "article": "die",
+        "zh": "岛屿",
+        "example": "Die Insel ist nicht weit weg.",
+        "meaning": "那座岛离这里不远。",
+        "source": "gn",
+        "page": 41140
+      },
+      {
+        "id": "a1-airport-054",
+        "word": "Strand",
+        "article": "der",
+        "zh": "沙滩",
+        "example": "Der Strand ist fast leer.",
+        "meaning": "沙滩上几乎没人。",
+        "source": "gn",
+        "page": 84289
+      },
+      {
+        "id": "a1-airport-055",
+        "word": "Welle",
+        "article": "die",
+        "zh": "海浪",
+        "example": "Die Welle ist sehr hoch.",
+        "meaning": "这波海浪很高。",
+        "source": "gn",
+        "page": 96253
+      },
+      {
+        "id": "a1-airport-056",
+        "word": "Sand",
+        "article": "der",
+        "zh": "沙子",
+        "example": "Der Sand ist warm.",
+        "meaning": "沙子暖暖的。",
+        "source": "gn",
+        "page": 74360
+      },
+      {
+        "id": "a1-airport-057",
+        "word": "Küste",
+        "article": "die",
+        "zh": "海岸",
+        "example": "Die Küste ist hier sehr schön.",
+        "meaning": "这里的海岸很美。",
+        "source": "gn",
+        "page": 50112
+      },
+      {
+        "id": "a1-airport-058",
+        "word": "Campingplatz",
+        "article": "der",
+        "zh": "露营地",
+        "example": "Der Campingplatz liegt am Fluss.",
+        "meaning": "露营地在河边。",
+        "source": "gn",
+        "page": 15575
+      },
+      {
+        "id": "a1-airport-059",
+        "word": "Wanderung",
+        "article": "die",
+        "zh": "徒步旅行",
+        "example": "Die Wanderung dauert drei Stunden.",
+        "meaning": "这趟徒步要走三个小时。",
+        "source": "gn",
+        "page": 95100
+      },
+      {
+        "id": "a1-airport-060",
+        "word": "Berg",
+        "article": "der",
+        "zh": "山",
+        "example": "Der Berg ist tausend Meter hoch.",
+        "meaning": "这座山有一千米高。",
+        "source": "gn",
+        "page": 10415
+      }
+    ]
+  }
+]

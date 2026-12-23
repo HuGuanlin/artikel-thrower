@@ -1,0 +1,4004 @@
+{
+  "metro": [
+    {
+      "title": "城市路网规划",
+      "words": [
+        {
+          "id": "c1-metro-001",
+          "word": "Verkehrsaufkommen",
+          "article": "das",
+          "zh": "交通流量",
+          "example": "Das Verkehrsaufkommen am Stadtrand hat sich binnen zehn Jahren verdoppelt.",
+          "meaning": "城郊的交通流量在十年内翻了一番。",
+          "source": "gn",
+          "page": 92394
+        },
+        {
+          "id": "c1-metro-002",
+          "word": "Ballungsraum",
+          "article": "der",
+          "zh": "城市密集区",
+          "example": "Der Ballungsraum wächst schneller als das Schienennetz.",
+          "meaning": "城市密集区的扩张速度超过了铁路网的建设速度。",
+          "source": "gn",
+          "page": 8716
+        },
+        {
+          "id": "c1-metro-003",
+          "word": "Erschließung",
+          "article": "die",
+          "zh": "交通配套开发",
+          "example": "Die Erschließung des Neubaugebiets beginnt mit einer Buslinie.",
+          "meaning": "新区的交通配套开发从开通一条公交线路开始。",
+          "source": "gn",
+          "page": 23722
+        },
+        {
+          "id": "c1-metro-004",
+          "word": "Verkehrsknotenpunkt",
+          "article": "der",
+          "zh": "交通枢纽",
+          "example": "Der Verkehrsknotenpunkt bündelt drei Bahnlinien und den regionalen Busverkehr.",
+          "meaning": "这个交通枢纽汇集了三条铁路线和区域公交线路。",
+          "source": "gn",
+          "page": 92430
+        },
+        {
+          "id": "c1-metro-005",
+          "word": "Anbindung",
+          "article": "die",
+          "zh": "交通连接",
+          "example": "Die direkte Anbindung an den Hafen verkürzt die Transportwege.",
+          "meaning": "直通港口的交通线路缩短了运输路程。",
+          "source": "gn",
+          "page": 4080
+        },
+        {
+          "id": "c1-metro-006",
+          "word": "Infrastruktur",
+          "article": "die",
+          "zh": "基础设施",
+          "example": "Die bestehende Infrastruktur stößt bei Großveranstaltungen an ihre Grenzen.",
+          "meaning": "举办大型活动时，现有基础设施的承载能力接近极限。",
+          "source": "gn",
+          "page": 40887
+        },
+        {
+          "id": "c1-metro-007",
+          "word": "Nahverkehr",
+          "article": "der",
+          "zh": "短途公共交通",
+          "example": "Der öffentliche Nahverkehr wird im Umland schrittweise ausgebaut.",
+          "meaning": "周边地区正在逐步扩展短途公共交通网络。",
+          "source": "gn",
+          "page": 59966
+        },
+        {
+          "id": "c1-metro-008",
+          "word": "Umgehungsstraße",
+          "article": "die",
+          "zh": "绕城公路",
+          "example": "Die Umgehungsstraße leitet schwere Lastwagen am Ortskern vorbei.",
+          "meaning": "这条绕城公路引导重型卡车绕开镇中心。",
+          "source": "gn",
+          "page": 90492
+        },
+        {
+          "id": "c1-metro-009",
+          "word": "Verkehrsnetz",
+          "article": "das",
+          "zh": "交通网",
+          "example": "Das Verkehrsnetz weist im Norden noch erhebliche Lücken auf.",
+          "meaning": "北部的交通网仍有明显空白。",
+          "source": "gn",
+          "page": 92446
+        },
+        {
+          "id": "c1-metro-010",
+          "word": "Entlastung",
+          "article": "die",
+          "zh": "减轻负担",
+          "example": "Die erhoffte Entlastung der Innenstadt blieb trotz des Tunnels aus.",
+          "meaning": "隧道虽已通车，市中心的交通压力却没有如期缓解。",
+          "source": "gn",
+          "page": 22861
+        }
+      ]
+    },
+    {
+      "title": "高峰通勤调度",
+      "words": [
+        {
+          "id": "c1-metro-011",
+          "word": "Berufsverkehr",
+          "article": "der",
+          "zh": "通勤交通",
+          "example": "Der morgendliche Berufsverkehr verlagert sich zunehmend auf die Schiene.",
+          "meaning": "早晨通勤的人越来越多地改乘轨道交通。",
+          "source": "gn",
+          "page": 10676
+        },
+        {
+          "id": "c1-metro-012",
+          "word": "Stoßzeit",
+          "article": "die",
+          "zh": "高峰时段",
+          "example": "Die Stoßzeit setzt freitags bereits am frühen Nachmittag ein.",
+          "meaning": "周五的交通高峰在午后不久就开始了。",
+          "source": "gn",
+          "page": 84195
+        },
+        {
+          "id": "c1-metro-013",
+          "word": "Pendler",
+          "article": "der",
+          "zh": "通勤者",
+          "example": "Der Pendler verbringt täglich zwei Stunden im Zug.",
+          "meaning": "这名通勤者每天要坐两小时火车。",
+          "source": "gn",
+          "page": 65275
+        },
+        {
+          "id": "c1-metro-014",
+          "word": "Fahrgemeinschaft",
+          "article": "die",
+          "zh": "拼车小组",
+          "example": "Die Fahrgemeinschaft teilt sich Spritkosten und Parkgebühren.",
+          "meaning": "拼车小组共同分摊油费和停车费。",
+          "source": "gn",
+          "page": 24887
+        },
+        {
+          "id": "c1-metro-015",
+          "word": "Fahrplanwechsel",
+          "article": "der",
+          "zh": "运行图调整",
+          "example": "Der Fahrplanwechsel bringt eine zusätzliche Verbindung ins Industriegebiet.",
+          "meaning": "调整运行图后，前往工业区的班次增加了一个。",
+          "source": "gn",
+          "page": 24907
+        },
+        {
+          "id": "c1-metro-016",
+          "word": "Takt",
+          "article": "der",
+          "zh": "发车间隔",
+          "example": "Der Takt wird während der Messe von zehn auf fünf Minuten verkürzt.",
+          "meaning": "展会期间发车间隔从十分钟缩短到五分钟。",
+          "source": "gn",
+          "page": 86285
+        },
+        {
+          "id": "c1-metro-017",
+          "word": "Schienenersatzverkehr",
+          "article": "der",
+          "zh": "铁路停运替代接驳",
+          "example": "Der Schienenersatzverkehr bedient auch die kleineren Haltepunkte.",
+          "meaning": "替代接驳车也在沿线小站停靠。",
+          "source": "gn",
+          "page": 75535
+        },
+        {
+          "id": "c1-metro-018",
+          "word": "Fernverkehr",
+          "article": "der",
+          "zh": "长途客运",
+          "example": "Der Fernverkehr hat auf diesem Streckenabschnitt Vorrang.",
+          "meaning": "在这段线路上，长途客运列车优先通行。",
+          "source": "gn",
+          "page": 26066
+        },
+        {
+          "id": "c1-metro-019",
+          "word": "Mitfahrgelegenheit",
+          "article": "die",
+          "zh": "搭便车的机会",
+          "example": "Die angebotene Mitfahrgelegenheit entfällt wegen eines Motorschadens.",
+          "meaning": "因发动机损坏，原先约好的便车搭不成了。",
+          "source": "gn",
+          "page": 57331
+        },
+        {
+          "id": "c1-metro-020",
+          "word": "Ausweichroute",
+          "article": "die",
+          "zh": "备用路线",
+          "example": "Die ausgeschilderte Ausweichroute führt durch ein Wohngebiet.",
+          "meaning": "路牌指示的备用路线穿过一片居民区。",
+          "source": "gn",
+          "page": 7342
+        }
+      ]
+    },
+    {
+      "title": "车站无障碍设施",
+      "words": [
+        {
+          "id": "c1-metro-021",
+          "word": "Barrierefreiheit",
+          "article": "die",
+          "zh": "无障碍通行",
+          "example": "Die Barrierefreiheit endet derzeit am Zugang zum zweiten Gleis.",
+          "meaning": "目前无障碍通道只修到二号站台入口。",
+          "source": "gn",
+          "page": 9094
+        },
+        {
+          "id": "c1-metro-022",
+          "word": "Leitsystem",
+          "article": "das",
+          "zh": "导向系统",
+          "example": "Das taktile Leitsystem verbindet den Eingang mit den Aufzügen.",
+          "meaning": "触觉导向系统将入口与电梯连接起来。",
+          "source": "gn",
+          "page": 51884
+        },
+        {
+          "id": "c1-metro-023",
+          "word": "Bahnsteigkante",
+          "article": "die",
+          "zh": "站台边缘",
+          "example": "Die Bahnsteigkante hebt sich farblich vom Boden ab.",
+          "meaning": "站台边缘与地面有明显色差。",
+          "source": "gn",
+          "page": 8496
+        },
+        {
+          "id": "c1-metro-024",
+          "word": "Unterführung",
+          "article": "die",
+          "zh": "地下通道",
+          "example": "Die Unterführung lässt sich jetzt stufenlos durchqueren.",
+          "meaning": "现在穿过地下通道全程都不用走台阶。",
+          "source": "gn",
+          "page": 91058
+        },
+        {
+          "id": "c1-metro-025",
+          "word": "Überführung",
+          "article": "die",
+          "zh": "跨线天桥",
+          "example": "Die neue Überführung erspart Reisenden den Umweg über die Straße.",
+          "meaning": "新天桥让旅客无需绕到马路上过街。",
+          "source": "gn",
+          "page": 102215
+        },
+        {
+          "id": "c1-metro-026",
+          "word": "Türschwelle",
+          "article": "die",
+          "zh": "门槛",
+          "example": "Die erhöhte Türschwelle erschwert den Einstieg mit einem Rollstuhl.",
+          "meaning": "较高的门槛让轮椅使用者上车不便。",
+          "source": "gn",
+          "page": 90242
+        },
+        {
+          "id": "c1-metro-027",
+          "word": "Rampe",
+          "article": "die",
+          "zh": "坡道",
+          "example": "Die ausklappbare Rampe überbrückt den Höhenunterschied zum Bahnsteig.",
+          "meaning": "折叠坡道展开后能弥合车厢与站台的高度差。",
+          "source": "gn",
+          "page": 70072
+        },
+        {
+          "id": "c1-metro-028",
+          "word": "Zugang",
+          "article": "der",
+          "zh": "出入口",
+          "example": "Der südliche Zugang bleibt während des Umbaus durchgehend geöffnet.",
+          "meaning": "改建期间南侧出入口始终开放。",
+          "source": "gn",
+          "page": 100286
+        },
+        {
+          "id": "c1-metro-029",
+          "word": "Beleuchtung",
+          "article": "die",
+          "zh": "照明设施",
+          "example": "Die indirekte Beleuchtung verhindert störende Spiegelungen auf den Anzeigen.",
+          "meaning": "间接照明避免了显示屏上干扰阅读的反光。",
+          "source": "gn",
+          "page": 10198
+        },
+        {
+          "id": "c1-metro-030",
+          "word": "Bahnhofshalle",
+          "article": "die",
+          "zh": "车站大厅",
+          "example": "Die denkmalgeschützte Bahnhofshalle erhält einen zweiten Aufzug.",
+          "meaning": "受文物保护的车站大厅将增设第二部电梯。",
+          "source": "gn",
+          "page": 8460
+        }
+      ]
+    },
+    {
+      "title": "轨道与道路养护",
+      "words": [
+        {
+          "id": "c1-metro-031",
+          "word": "Instandhaltung",
+          "article": "die",
+          "zh": "维护保养",
+          "example": "Die laufende Instandhaltung bindet ein Drittel des Etats.",
+          "meaning": "日常维护占用了三分之一的预算。",
+          "source": "gn",
+          "page": 41206
+        },
+        {
+          "id": "c1-metro-032",
+          "word": "Schienennetz",
+          "article": "das",
+          "zh": "铁路网",
+          "example": "Das regionale Schienennetz wird bis zur Landesgrenze elektrifiziert.",
+          "meaning": "区域铁路网的电气化改造将一直延伸至州界。",
+          "source": "gn",
+          "page": 75537
+        },
+        {
+          "id": "c1-metro-033",
+          "word": "Oberleitung",
+          "article": "die",
+          "zh": "架空接触网",
+          "example": "Die Oberleitung riss unter der Last vereister Äste.",
+          "meaning": "覆冰树枝压断了架空接触网。",
+          "source": "gn",
+          "page": 62399
+        },
+        {
+          "id": "c1-metro-034",
+          "word": "Materialermüdung",
+          "article": "die",
+          "zh": "材料疲劳",
+          "example": "Die Materialermüdung zeigte sich in feinen Rissen an den Stahlträgern.",
+          "meaning": "钢梁上的细小裂纹是材料疲劳的表现。",
+          "source": "gn",
+          "page": 55362
+        },
+        {
+          "id": "c1-metro-035",
+          "word": "Bauabschnitt",
+          "article": "der",
+          "zh": "施工段",
+          "example": "Der zweite Bauabschnitt umfasst die Zufahrt zum Tunnel.",
+          "meaning": "第二施工段包括通往隧道的道路。",
+          "source": "gn",
+          "page": 9291
+        },
+        {
+          "id": "c1-metro-036",
+          "word": "Sanierung",
+          "article": "die",
+          "zh": "翻修改造",
+          "example": "Die Sanierung der Brücke erfolgt bei laufendem Betrieb.",
+          "meaning": "桥梁在不中断通行的情况下进行翻修。",
+          "source": "gn",
+          "page": 74435
+        },
+        {
+          "id": "c1-metro-037",
+          "word": "Fahrbahn",
+          "article": "die",
+          "zh": "行车路面",
+          "example": "Die Fahrbahn hat sich infolge der Hitze stellenweise angehoben.",
+          "meaning": "受高温影响，部分行车路面出现隆起。",
+          "source": "gn",
+          "page": 24853
+        },
+        {
+          "id": "c1-metro-038",
+          "word": "Wartung",
+          "article": "die",
+          "zh": "定期检修",
+          "example": "Die Wartung der Weichen findet überwiegend nachts statt.",
+          "meaning": "道岔的定期检修大多在夜间进行。",
+          "source": "gn",
+          "page": 95267
+        },
+        {
+          "id": "c1-metro-039",
+          "word": "Ausbau",
+          "article": "der",
+          "zh": "扩建",
+          "example": "Der zweigleisige Ausbau ermöglicht Zugbegegnungen auf freier Strecke.",
+          "meaning": "扩建为双线后，列车可以在站间线路上交会。",
+          "source": "gn",
+          "page": 6926
+        },
+        {
+          "id": "c1-metro-040",
+          "word": "Böschung",
+          "article": "die",
+          "zh": "边坡",
+          "example": "Die Böschung wird nach dem Erdrutsch mit Netzen gesichert.",
+          "meaning": "滑坡后，施工人员用防护网加固边坡。",
+          "source": "gn",
+          "page": 15142
+        }
+      ]
+    },
+    {
+      "title": "道路防护与通行",
+      "words": [
+        {
+          "id": "c1-metro-041",
+          "word": "Leitplanke",
+          "article": "die",
+          "zh": "道路护栏",
+          "example": "Die Leitplanke fing den schleudernden Wagen ab.",
+          "meaning": "护栏挡住了失控打滑的汽车。",
+          "source": "gn",
+          "page": 51876
+        },
+        {
+          "id": "c1-metro-042",
+          "word": "Sichtweite",
+          "article": "die",
+          "zh": "能见距离",
+          "example": "Die Sichtweite sank im dichten Nebel auf unter fünfzig Meter.",
+          "meaning": "浓雾中能见距离降到五十米以下。",
+          "source": "gn",
+          "page": 79520
+        },
+        {
+          "id": "c1-metro-043",
+          "word": "Fahrbahnmarkierung",
+          "article": "die",
+          "zh": "路面标线",
+          "example": "Die gelbe Fahrbahnmarkierung ersetzt vorübergehend die weiße.",
+          "meaning": "黄色路面标线暂时代替白色标线。",
+          "source": "gn",
+          "page": 24856
+        },
+        {
+          "id": "c1-metro-044",
+          "word": "Gegenverkehr",
+          "article": "der",
+          "zh": "对向来车",
+          "example": "Der Gegenverkehr ist hinter der Kuppe kaum zu erkennen.",
+          "meaning": "几乎看不到坡顶另一侧的来车。",
+          "source": "gn",
+          "page": 30865
+        },
+        {
+          "id": "c1-metro-045",
+          "word": "Bremsweg",
+          "article": "der",
+          "zh": "制动距离",
+          "example": "Der Bremsweg verlängert sich auf nassem Kopfsteinpflaster erheblich.",
+          "meaning": "在湿滑的石块路面上，制动距离明显变长。",
+          "source": "gn",
+          "page": 13812
+        },
+        {
+          "id": "c1-metro-046",
+          "word": "Verkehrsinsel",
+          "article": "die",
+          "zh": "过街安全岛",
+          "example": "Die Verkehrsinsel erleichtert das Überqueren der vierspurigen Straße.",
+          "meaning": "有了安全岛，行人更容易穿过这条四车道道路。",
+          "source": "gn",
+          "page": 92428
+        },
+        {
+          "id": "c1-metro-047",
+          "word": "Lärmschutzwand",
+          "article": "die",
+          "zh": "隔音屏障",
+          "example": "Die Lärmschutzwand schirmt die Wohnhäuser gegen den Bahnverkehr ab.",
+          "meaning": "隔音屏障阻隔了传向住宅的列车噪声。",
+          "source": "gn",
+          "page": 53678
+        },
+        {
+          "id": "c1-metro-048",
+          "word": "Überholverbot",
+          "article": "das",
+          "zh": "禁止超车规定",
+          "example": "Das Überholverbot erstreckt sich über die gesamte Gefällstrecke.",
+          "meaning": "整段下坡路均禁止超车。",
+          "source": "gn",
+          "page": 102248
+        },
+        {
+          "id": "c1-metro-049",
+          "word": "Vorfahrt",
+          "article": "die",
+          "zh": "优先通行权",
+          "example": "Die Vorfahrt der Radfahrer wird an der Einmündung häufig missachtet.",
+          "meaning": "在这个交叉口，骑车人的优先通行权常被忽视。",
+          "source": "gn",
+          "page": 94022
+        },
+        {
+          "id": "c1-metro-050",
+          "word": "Geschwindigkeitsbegrenzung",
+          "article": "die",
+          "zh": "限速规定",
+          "example": "Die Geschwindigkeitsbegrenzung gilt nur an Schultagen.",
+          "meaning": "这项限速规定仅在上课的日子生效。",
+          "source": "gn",
+          "page": 32219
+        }
+      ]
+    },
+    {
+      "title": "公共交通票务",
+      "words": [
+        {
+          "id": "c1-metro-051",
+          "word": "Beförderung",
+          "article": "die",
+          "zh": "运送",
+          "example": "Die Beförderung von Fahrrädern ist im Berufsverkehr eingeschränkt.",
+          "meaning": "通勤高峰时段，车辆载运自行车受到限制。",
+          "source": "gn",
+          "page": 9844
+        },
+        {
+          "id": "c1-metro-052",
+          "word": "Tarifzone",
+          "article": "die",
+          "zh": "计价区",
+          "example": "Die äußere Tarifzone reicht bis zum Flughafen.",
+          "meaning": "最外层计价区一直延伸到机场。",
+          "source": "gn",
+          "page": 86539
+        },
+        {
+          "id": "c1-metro-053",
+          "word": "Zeitkarte",
+          "article": "die",
+          "zh": "定期乘车票",
+          "example": "Die Zeitkarte berechtigt zu beliebig vielen Fahrten im Stadtgebiet.",
+          "meaning": "凭定期乘车票可在市内不限次数乘车。",
+          "source": "gn",
+          "page": 99267
+        },
+        {
+          "id": "c1-metro-054",
+          "word": "Fahrscheinkontrolle",
+          "article": "die",
+          "zh": "查票",
+          "example": "Die Fahrscheinkontrolle erfolgt stichprobenartig auf wechselnden Linien.",
+          "meaning": "查票人员轮换线路进行抽查。",
+          "source": "gn",
+          "page": 24955
+        },
+        {
+          "id": "c1-metro-055",
+          "word": "Beförderungsmittel",
+          "article": "das",
+          "zh": "运输工具",
+          "example": "Das gewählte Beförderungsmittel muss im Antrag angegeben werden.",
+          "meaning": "申请表上须注明所选交通工具。",
+          "source": "gn",
+          "page": 9848
+        },
+        {
+          "id": "c1-metro-056",
+          "word": "Vergünstigung",
+          "article": "die",
+          "zh": "优惠待遇",
+          "example": "Die tarifliche Vergünstigung gilt ausschließlich außerhalb des Berufsverkehrs.",
+          "meaning": "这项票价优惠仅限通勤高峰以外的时段。",
+          "source": "gn",
+          "page": 92304
+        },
+        {
+          "id": "c1-metro-057",
+          "word": "Beförderungsentgelt",
+          "article": "das",
+          "zh": "乘车费用",
+          "example": "Das erhöhte Beförderungsentgelt ist binnen vierzehn Tagen zu entrichten.",
+          "meaning": "须在十四天内缴清加收的乘车费用。",
+          "source": "gn",
+          "page": 9847
+        },
+        {
+          "id": "c1-metro-058",
+          "word": "Schwarzfahrt",
+          "article": "die",
+          "zh": "逃票乘车",
+          "example": "Die Schwarzfahrt fiel erst bei der zweiten Kontrolle auf.",
+          "meaning": "这次逃票直到第二次查票时才被发现。",
+          "source": "gn",
+          "page": 77671
+        },
+        {
+          "id": "c1-metro-059",
+          "word": "Gültigkeit",
+          "article": "die",
+          "zh": "有效性",
+          "example": "Die Gültigkeit des Tickets endet am Folgetag um drei Uhr.",
+          "meaning": "车票的有效期到次日凌晨三点为止。",
+          "source": "gn",
+          "page": 35177
+        },
+        {
+          "id": "c1-metro-060",
+          "word": "Sonderzug",
+          "article": "der",
+          "zh": "加开专列",
+          "example": "Der Sonderzug darf ohne Reservierung nicht genutzt werden.",
+          "meaning": "这趟专列须提前预订才能乘坐。",
+          "source": "gn",
+          "page": 80759
+        }
+      ]
+    }
+  ],
+  "airport": [
+    {
+      "title": "航线与航班安排",
+      "words": [
+        {
+          "id": "c1-airport-001",
+          "word": "Luftfahrt",
+          "article": "die",
+          "zh": "航空业",
+          "example": "Die zivile Luftfahrt erholt sich nur langsam von der Krise.",
+          "meaning": "民航业正从危机中缓慢复苏。",
+          "source": "gn",
+          "page": 53277
+        },
+        {
+          "id": "c1-airport-002",
+          "word": "Linienflug",
+          "article": "der",
+          "zh": "定期航班",
+          "example": "Der neue Linienflug verbindet die Insel ganzjährig mit dem Festland.",
+          "meaning": "新开通的定期航班全年往返于海岛与大陆之间。",
+          "source": "gn",
+          "page": 52665
+        },
+        {
+          "id": "c1-airport-003",
+          "word": "Flugverkehr",
+          "article": "der",
+          "zh": "航空交通",
+          "example": "Der Flugverkehr wurde nach Auflösung des Nebels wieder aufgenommen.",
+          "meaning": "大雾散去后，航空交通恢复了。",
+          "source": "gn",
+          "page": 27414
+        },
+        {
+          "id": "c1-airport-004",
+          "word": "Flugroute",
+          "article": "die",
+          "zh": "飞行路线",
+          "example": "Die Flugroute verläuft außerhalb des gesperrten Gebiets.",
+          "meaning": "航线绕开了禁飞区。",
+          "source": "gn",
+          "page": 27391
+        },
+        {
+          "id": "c1-airport-005",
+          "word": "Fluggesellschaft",
+          "article": "die",
+          "zh": "航空公司",
+          "example": "Die Fluggesellschaft stellt zwei unrentable Verbindungen ein.",
+          "meaning": "航空公司将停飞两条亏损航线。",
+          "source": "gn",
+          "page": 27351
+        },
+        {
+          "id": "c1-airport-006",
+          "word": "Zwischenlandung",
+          "article": "die",
+          "zh": "经停",
+          "example": "Die Zwischenlandung dient ausschließlich der Betankung.",
+          "meaning": "此次经停只为加油。",
+          "source": "gn",
+          "page": 100893
+        },
+        {
+          "id": "c1-airport-007",
+          "word": "Nachtflugverbot",
+          "article": "das",
+          "zh": "夜航禁令",
+          "example": "Das Nachtflugverbot tritt jeweils um 23 Uhr in Kraft.",
+          "meaning": "夜航禁令每天晚上十一点开始生效。",
+          "source": "gn",
+          "page": 59753
+        },
+        {
+          "id": "c1-airport-008",
+          "word": "Flugstrecke",
+          "article": "die",
+          "zh": "航程",
+          "example": "Die tatsächliche Flugstrecke übersteigt die Luftlinie deutlich.",
+          "meaning": "实际航程远大于直线距离。",
+          "source": "gn",
+          "page": 27404
+        },
+        {
+          "id": "c1-airport-009",
+          "word": "Abflughafen",
+          "article": "der",
+          "zh": "出发机场",
+          "example": "Der ursprüngliche Abflughafen wurde kurzfristig geändert.",
+          "meaning": "原定出发机场临时发生了变更。",
+          "source": "gn",
+          "page": 793
+        },
+        {
+          "id": "c1-airport-010",
+          "word": "Billigflieger",
+          "article": "der",
+          "zh": "廉价航空公司",
+          "example": "Der Billigflieger berechnet für jedes aufgegebene Gepäckstück eine Gebühr.",
+          "meaning": "这家廉航对每件托运行李都收费。",
+          "source": "gn",
+          "page": 11853
+        }
+      ]
+    },
+    {
+      "title": "机场与飞行管制",
+      "words": [
+        {
+          "id": "c1-airport-011",
+          "word": "Flugsicherung",
+          "article": "die",
+          "zh": "空中交通管制",
+          "example": "Die Flugsicherung wies der Maschine eine andere Höhe zu.",
+          "meaning": "空管部门为这架飞机指定了另一个飞行高度。",
+          "source": "gn",
+          "page": 27400
+        },
+        {
+          "id": "c1-airport-012",
+          "word": "Fluglotse",
+          "article": "der",
+          "zh": "空中交通管制员",
+          "example": "Der Fluglotse erteilte die Freigabe zur Landung.",
+          "meaning": "空管员发出了着陆许可。",
+          "source": "gn",
+          "page": 27371
+        },
+        {
+          "id": "c1-airport-013",
+          "word": "Kontrollturm",
+          "article": "der",
+          "zh": "指挥塔台",
+          "example": "Der Kontrollturm bietet freie Sicht auf beide Startbahnen.",
+          "meaning": "从指挥塔台可无遮挡地看到两条起飞跑道。",
+          "source": "gn",
+          "page": 47506
+        },
+        {
+          "id": "c1-airport-014",
+          "word": "Bodenpersonal",
+          "article": "das",
+          "zh": "地勤人员",
+          "example": "Das Bodenpersonal bereitet die Maschine auf den Rückflug vor.",
+          "meaning": "地勤人员正在为飞机返航做准备。",
+          "source": "gn",
+          "page": 12978
+        },
+        {
+          "id": "c1-airport-015",
+          "word": "Besatzung",
+          "article": "die",
+          "zh": "机组人员",
+          "example": "Die Besatzung meldete ungewöhnliche Vibrationen im Heck.",
+          "meaning": "机组报告机尾出现异常振动。",
+          "source": "gn",
+          "page": 10707
+        },
+        {
+          "id": "c1-airport-016",
+          "word": "Cockpit",
+          "article": "das",
+          "zh": "驾驶舱",
+          "example": "Das Cockpit ist durch eine verstärkte Tür gesichert.",
+          "meaning": "驾驶舱装有加固舱门。",
+          "source": "gn",
+          "page": 16474
+        },
+        {
+          "id": "c1-airport-017",
+          "word": "Landebahn",
+          "article": "die",
+          "zh": "着陆跑道",
+          "example": "Die Landebahn musste nach starkem Schneefall geräumt werden.",
+          "meaning": "大雪过后，着陆跑道需要清雪。",
+          "source": "gn",
+          "page": 50513
+        },
+        {
+          "id": "c1-airport-018",
+          "word": "Fahrwerk",
+          "article": "das",
+          "zh": "起落架",
+          "example": "Das Fahrwerk ließ sich zunächst nicht vollständig ausfahren.",
+          "meaning": "起落架起初无法完全放下。",
+          "source": "gn",
+          "page": 24998
+        },
+        {
+          "id": "c1-airport-019",
+          "word": "Triebwerk",
+          "article": "das",
+          "zh": "航空发动机",
+          "example": "Das linke Triebwerk wurde vorsorglich abgeschaltet.",
+          "meaning": "为防意外，左侧发动机已关闭。",
+          "source": "gn",
+          "page": 89329
+        },
+        {
+          "id": "c1-airport-020",
+          "word": "Landeklappe",
+          "article": "die",
+          "zh": "着陆襟翼",
+          "example": "Die beschädigte Landeklappe wurde bei der Inspektion entdeckt.",
+          "meaning": "检修时发现一块着陆襟翼受损。",
+          "source": "gn",
+          "page": 50518
+        }
+      ]
+    },
+    {
+      "title": "机上突发状况",
+      "words": [
+        {
+          "id": "c1-airport-021",
+          "word": "Zwischenfall",
+          "article": "der",
+          "zh": "突发事件",
+          "example": "Der Zwischenfall ereignete sich kurz vor dem Landeanflug.",
+          "meaning": "事件发生在飞机即将进近着陆时。",
+          "source": "gn",
+          "page": 100875
+        },
+        {
+          "id": "c1-airport-022",
+          "word": "Turbulenz",
+          "article": "die",
+          "zh": "气流颠簸",
+          "example": "Die heftige Turbulenz überraschte selbst erfahrene Flugbegleiter.",
+          "meaning": "这次剧烈颠簸连经验丰富的乘务员都始料未及。",
+          "source": "gn",
+          "page": 89923
+        },
+        {
+          "id": "c1-airport-023",
+          "word": "Sicherheitsvorkehrung",
+          "article": "die",
+          "zh": "安全预防措施",
+          "example": "Die zusätzliche Sicherheitsvorkehrung verzögerte den Abflug.",
+          "meaning": "额外的安全措施导致起飞推迟。",
+          "source": "gn",
+          "page": 79491
+        },
+        {
+          "id": "c1-airport-024",
+          "word": "Kurzschluss",
+          "article": "der",
+          "zh": "短路",
+          "example": "Der Kurzschluss in der Bordküche löste den Rauchmelder aus.",
+          "meaning": "机上厨房发生短路，触发了烟雾报警器。",
+          "source": "gn",
+          "page": 49599
+        },
+        {
+          "id": "c1-airport-025",
+          "word": "Notlandung",
+          "article": "die",
+          "zh": "紧急降落",
+          "example": "Die Notlandung auf einem Militärflugplatz verlief ohne Verletzte.",
+          "meaning": "飞机在军用机场紧急降落，无人受伤。",
+          "source": "gn",
+          "page": 61894
+        },
+        {
+          "id": "c1-airport-026",
+          "word": "Evakuierung",
+          "article": "die",
+          "zh": "紧急疏散",
+          "example": "Die Evakuierung der Kabine dauerte weniger als zwei Minuten.",
+          "meaning": "客舱疏散用时不到两分钟。",
+          "source": "gn",
+          "page": 24320
+        },
+        {
+          "id": "c1-airport-027",
+          "word": "Sauerstoffmaske",
+          "article": "die",
+          "zh": "氧气面罩",
+          "example": "Die Sauerstoffmaske hing direkt vor meinem Gesicht.",
+          "meaning": "氧气面罩垂在我面前。",
+          "source": "gn",
+          "page": 74739
+        },
+        {
+          "id": "c1-airport-028",
+          "word": "Fluchtweg",
+          "article": "der",
+          "zh": "逃生通道",
+          "example": "Der gekennzeichnete Fluchtweg führte zum hinteren Ausgang der Kabine.",
+          "meaning": "标示的逃生通道通往客舱后部出口。",
+          "source": "gn",
+          "page": 27321
+        },
+        {
+          "id": "c1-airport-029",
+          "word": "Schwimmweste",
+          "article": "die",
+          "zh": "救生衣",
+          "example": "Die Schwimmweste befand sich unter der Sitzfläche.",
+          "meaning": "救生衣放在座垫下面。",
+          "source": "gn",
+          "page": 78024
+        },
+        {
+          "id": "c1-airport-030",
+          "word": "Rettungseinsatz",
+          "article": "der",
+          "zh": "救援行动",
+          "example": "Der Rettungseinsatz erforderte die Sperrung einer Startbahn.",
+          "meaning": "为开展救援，机场关闭了一条起飞跑道。",
+          "source": "gn",
+          "page": 72090
+        }
+      ]
+    },
+    {
+      "title": "跨境证件与居留",
+      "words": [
+        {
+          "id": "c1-airport-031",
+          "word": "Staatsangehörigkeit",
+          "article": "die",
+          "zh": "国籍",
+          "example": "Die Staatsangehörigkeit geht aus dem Reisepass hervor.",
+          "meaning": "从护照上可以查到国籍。",
+          "source": "gn",
+          "page": 82663
+        },
+        {
+          "id": "c1-airport-032",
+          "word": "Aufenthaltstitel",
+          "article": "der",
+          "zh": "居留许可凭证",
+          "example": "Der elektronische Aufenthaltstitel wird separat zugestellt.",
+          "meaning": "电子居留证会单独寄送。",
+          "source": "gn",
+          "page": 6573
+        },
+        {
+          "id": "c1-airport-033",
+          "word": "Grenzübertritt",
+          "article": "der",
+          "zh": "越境",
+          "example": "Der Grenzübertritt wurde mit einem Stempel dokumentiert.",
+          "meaning": "这次越境通过盖章留了记录。",
+          "source": "gn",
+          "page": 34095
+        },
+        {
+          "id": "c1-airport-034",
+          "word": "Herkunftsland",
+          "article": "das",
+          "zh": "原籍国",
+          "example": "Das Herkunftsland ist im Antrag vollständig auszuschreiben.",
+          "meaning": "申请表上须填写原籍国全称。",
+          "source": "gn",
+          "page": 37475
+        },
+        {
+          "id": "c1-airport-035",
+          "word": "Einreisegenehmigung",
+          "article": "die",
+          "zh": "入境许可",
+          "example": "Die vorläufige Einreisegenehmigung gilt für eine einzige Reise.",
+          "meaning": "这份临时入境许可仅限单次旅行使用。",
+          "source": "gn",
+          "page": 21510
+        },
+        {
+          "id": "c1-airport-036",
+          "word": "Aufenthaltsdauer",
+          "article": "die",
+          "zh": "停留期限",
+          "example": "Die zulässige Aufenthaltsdauer wurde um drei Tage überschritten.",
+          "meaning": "实际停留时间超过获准期限三天。",
+          "source": "gn",
+          "page": 6566
+        },
+        {
+          "id": "c1-airport-037",
+          "word": "Zielland",
+          "article": "das",
+          "zh": "目的地国",
+          "example": "Das Zielland verlangt einen Nachweis über die Unterkunft.",
+          "meaning": "目的地国要求提供住宿证明。",
+          "source": "gn",
+          "page": 99695
+        },
+        {
+          "id": "c1-airport-038",
+          "word": "Reisedokument",
+          "article": "das",
+          "zh": "旅行证件",
+          "example": "Das vorgelegte Reisedokument wies deutliche Wasserschäden auf.",
+          "meaning": "出示的旅行证件有明显的水渍损伤。",
+          "source": "gn",
+          "page": 71404
+        },
+        {
+          "id": "c1-airport-039",
+          "word": "Passkontrolle",
+          "article": "die",
+          "zh": "护照查验",
+          "example": "Die automatisierte Passkontrolle scheiterte am defekten Chip.",
+          "meaning": "芯片故障导致护照自动查验失败。",
+          "source": "gn",
+          "page": 64944
+        },
+        {
+          "id": "c1-airport-040",
+          "word": "Einreiseverbot",
+          "article": "das",
+          "zh": "入境禁令",
+          "example": "Das befristete Einreiseverbot wurde vorzeitig aufgehoben.",
+          "meaning": "这项有期限的入境禁令提前解除了。",
+          "source": "gn",
+          "page": 21514
+        }
+      ]
+    },
+    {
+      "title": "海关与货物申报",
+      "words": [
+        {
+          "id": "c1-airport-041",
+          "word": "Zollkontrolle",
+          "article": "die",
+          "zh": "海关查验",
+          "example": "Die Zollkontrolle brachte mehrere nicht angemeldete Uhren zutage.",
+          "meaning": "海关查验时发现了数块未申报的手表。",
+          "source": "gn",
+          "page": 100107
+        },
+        {
+          "id": "c1-airport-042",
+          "word": "Einfuhr",
+          "article": "die",
+          "zh": "进口",
+          "example": "Die Einfuhr lebender Pflanzen wurde vorübergehend ausgesetzt.",
+          "meaning": "活体植物的进口暂时中止了。",
+          "source": "gn",
+          "page": 21340
+        },
+        {
+          "id": "c1-airport-043",
+          "word": "Herkunftsnachweis",
+          "article": "der",
+          "zh": "原产地证明",
+          "example": "Der Herkunftsnachweis fehlte in den Begleitpapieren.",
+          "meaning": "随货文件中缺少原产地证明。",
+          "source": "gn",
+          "page": 37476
+        },
+        {
+          "id": "c1-airport-044",
+          "word": "Ausfuhr",
+          "article": "die",
+          "zh": "货物出口",
+          "example": "Die Ausfuhr der Geräte verzögerte sich wegen fehlender Unterlagen.",
+          "meaning": "因文件不全，这批设备的出口推迟了。",
+          "source": "gn",
+          "page": 7010
+        },
+        {
+          "id": "c1-airport-045",
+          "word": "Deklaration",
+          "article": "die",
+          "zh": "申报",
+          "example": "Die Deklaration der Ware enthielt eine falsche Gewichtsangabe.",
+          "meaning": "货物申报中的重量信息有误。",
+          "source": "gn",
+          "page": 17788
+        },
+        {
+          "id": "c1-airport-046",
+          "word": "Schmuggel",
+          "article": "der",
+          "zh": "走私",
+          "example": "Der Schmuggel geschützter Reptilien flog bei einer Routinekontrolle auf.",
+          "meaning": "例行检查时查出了一起受保护爬行动物走私案。",
+          "source": "gn",
+          "page": 76450
+        },
+        {
+          "id": "c1-airport-047",
+          "word": "Beschlagnahme",
+          "article": "die",
+          "zh": "查扣",
+          "example": "Die Beschlagnahme betraf sämtliche Kisten der Lieferung.",
+          "meaning": "这批货物的所有箱子都被查扣了。",
+          "source": "gn",
+          "page": 10746
+        },
+        {
+          "id": "c1-airport-048",
+          "word": "Zollamt",
+          "article": "das",
+          "zh": "海关办事处",
+          "example": "Das zuständige Zollamt forderte die Originalrechnung an.",
+          "meaning": "主管海关办事处要求提供发票原件。",
+          "source": "gn",
+          "page": 100100
+        },
+        {
+          "id": "c1-airport-049",
+          "word": "Handelsware",
+          "article": "die",
+          "zh": "贸易商品",
+          "example": "Die Handelsware war als privates Reisegepäck deklariert worden.",
+          "meaning": "这些贸易商品被申报为私人旅行行李。",
+          "source": "gn",
+          "page": 35928
+        },
+        {
+          "id": "c1-airport-050",
+          "word": "Zolltarif",
+          "article": "der",
+          "zh": "关税税则",
+          "example": "Der neue Zolltarif unterscheidet zwischen rohen und verarbeiteten Erzeugnissen.",
+          "meaning": "新关税税则将原料与加工品区别对待。",
+          "source": "gn",
+          "page": 100117
+        }
+      ]
+    },
+    {
+      "title": "空运与物流链",
+      "words": [
+        {
+          "id": "c1-airport-051",
+          "word": "Luftfracht",
+          "article": "die",
+          "zh": "航空货运",
+          "example": "Die Luftfracht lohnt sich vor allem bei zeitkritischen Lieferungen.",
+          "meaning": "对时效要求高的货物尤其值得采用空运。",
+          "source": "gn",
+          "page": 53285
+        },
+        {
+          "id": "c1-airport-052",
+          "word": "Spedition",
+          "article": "die",
+          "zh": "货运代理公司",
+          "example": "Die Spedition übernimmt den Weitertransport ab Flughafen.",
+          "meaning": "货运代理公司负责从机场起的后续运输。",
+          "source": "gn",
+          "page": 81287
+        },
+        {
+          "id": "c1-airport-053",
+          "word": "Frachtbrief",
+          "article": "der",
+          "zh": "运单",
+          "example": "Der Frachtbrief nennt einen anderen Empfänger als die Rechnung.",
+          "meaning": "运单所列收货人与发票上的不一致。",
+          "source": "gn",
+          "page": 28066
+        },
+        {
+          "id": "c1-airport-054",
+          "word": "Frachtgut",
+          "article": "das",
+          "zh": "承运货物",
+          "example": "Das empfindliche Frachtgut wurde in stoßfesten Behältern befördert.",
+          "meaning": "这批易损货物装在防撞容器中运输。",
+          "source": "gn",
+          "page": 28069
+        },
+        {
+          "id": "c1-airport-055",
+          "word": "Frachtraum",
+          "article": "der",
+          "zh": "货舱",
+          "example": "Der Frachtraum wird für den Tiertransport beheizt.",
+          "meaning": "为运送动物，货舱内开启了供暖。",
+          "source": "gn",
+          "page": 28074
+        },
+        {
+          "id": "c1-airport-056",
+          "word": "Gefahrgut",
+          "article": "das",
+          "zh": "危险货物",
+          "example": "Das falsch gekennzeichnete Gefahrgut wurde vor dem Verladen aussortiert.",
+          "meaning": "装货前，标识有误的危险货物被单独挑了出来。",
+          "source": "gn",
+          "page": 30624
+        },
+        {
+          "id": "c1-airport-057",
+          "word": "Umschlag",
+          "article": "der",
+          "zh": "货物转运",
+          "example": "Der Umschlag der Container erfolgt direkt am Terminal.",
+          "meaning": "集装箱直接在货运站转运。",
+          "source": "gn",
+          "page": 90548
+        },
+        {
+          "id": "c1-airport-058",
+          "word": "Umschlagplatz",
+          "article": "der",
+          "zh": "货运中转枢纽",
+          "example": "Der Flughafen hat sich zum wichtigsten Umschlagplatz für Luftpost in der Region entwickelt.",
+          "meaning": "这座机场已发展为本地区最重要的航空邮件中转枢纽。",
+          "source": "gn",
+          "page": 90550
+        },
+        {
+          "id": "c1-airport-059",
+          "word": "Frachtflugzeug",
+          "article": "das",
+          "zh": "货运飞机",
+          "example": "Das Frachtflugzeug brachte Ersatzteile ins Krisengebiet.",
+          "meaning": "货运飞机把备件运往危机地区。",
+          "source": "gn",
+          "page": 28068
+        },
+        {
+          "id": "c1-airport-060",
+          "word": "Logistik",
+          "article": "die",
+          "zh": "物流组织",
+          "example": "Die Logistik der Hilfslieferung koordiniert ein Team vor Ort.",
+          "meaning": "救援物资的物流由现场团队统筹。",
+          "source": "gn",
+          "page": 52981
+        }
+      ]
+    }
+  ],
+  "park": [
+    {
+      "title": "保护地与栖息环境",
+      "words": [
+        {
+          "id": "c1-park-001",
+          "word": "Biodiversität",
+          "article": "die",
+          "zh": "生物多样性",
+          "example": "Die Biodiversität nimmt selbst auf kleinen Blühflächen messbar zu.",
+          "meaning": "即使在小片开花植物区，也能测出生物多样性的增加。",
+          "source": "gn",
+          "page": 11984
+        },
+        {
+          "id": "c1-park-002",
+          "word": "Naturschutzgebiet",
+          "article": "das",
+          "zh": "自然保护区",
+          "example": "Das Naturschutzgebiet umfasst den gesamten Oberlauf des Flusses.",
+          "meaning": "这个自然保护区涵盖了整段河流上游。",
+          "source": "gn",
+          "page": 60368
+        },
+        {
+          "id": "c1-park-003",
+          "word": "Feuchtgebiet",
+          "article": "das",
+          "zh": "湿地",
+          "example": "Das Feuchtgebiet dient seltenen Watvögeln als Rastplatz.",
+          "meaning": "这片湿地是珍稀涉禽的休息地。",
+          "source": "gn",
+          "page": 26240
+        },
+        {
+          "id": "c1-park-004",
+          "word": "Aue",
+          "article": "die",
+          "zh": "河漫滩",
+          "example": "Die Aue steht im Frühjahr regelmäßig unter Wasser.",
+          "meaning": "这片河漫滩每年春天都会被水淹没。",
+          "source": "gn",
+          "page": 6523
+        },
+        {
+          "id": "c1-park-005",
+          "word": "Hochmoor",
+          "article": "das",
+          "zh": "高位泥炭沼泽",
+          "example": "Das Hochmoor wird ausschließlich durch Niederschläge gespeist.",
+          "meaning": "这片高位泥炭沼泽的水分完全来自降水。",
+          "source": "gn",
+          "page": 38388
+        },
+        {
+          "id": "c1-park-006",
+          "word": "Reservat",
+          "article": "das",
+          "zh": "保护地",
+          "example": "Das Reservat grenzt unmittelbar an landwirtschaftliche Flächen.",
+          "meaning": "这片保护地紧邻农用地。",
+          "source": "gn",
+          "page": 71958
+        },
+        {
+          "id": "c1-park-007",
+          "word": "Mangrove",
+          "article": "die",
+          "zh": "红树",
+          "example": "Die Mangrove bildet ein dichtes Geflecht aus Stelzwurzeln.",
+          "meaning": "这棵红树的支柱根交织成密网。",
+          "source": "gn",
+          "page": 54661
+        },
+        {
+          "id": "c1-park-008",
+          "word": "Nationalpark",
+          "article": "der",
+          "zh": "国家公园",
+          "example": "Der Nationalpark lässt umgestürzte Bäume bewusst liegen.",
+          "meaning": "国家公园有意保留倒下的树木。",
+          "source": "gn",
+          "page": 60265
+        },
+        {
+          "id": "c1-park-009",
+          "word": "Wildnis",
+          "article": "die",
+          "zh": "荒野",
+          "example": "Die Wildnis kehrt auf die stillgelegten Militärflächen zurück.",
+          "meaning": "废弃的军事用地逐渐恢复了荒野风貌。",
+          "source": "gn",
+          "page": 97179
+        },
+        {
+          "id": "c1-park-010",
+          "word": "Nische",
+          "article": "die",
+          "zh": "生态位",
+          "example": "Die ökologische Nische des verschwundenen Käfers blieb lange unbesetzt.",
+          "meaning": "这种甲虫消失后，其生态位长期空缺。",
+          "source": "gn",
+          "page": 61475
+        }
+      ]
+    },
+    {
+      "title": "植物生长与繁衍",
+      "words": [
+        {
+          "id": "c1-park-011",
+          "word": "Vegetation",
+          "article": "die",
+          "zh": "植被",
+          "example": "Die karge Vegetation erholt sich nur langsam von Trittschäden.",
+          "meaning": "稀疏的植被遭踩踏后恢复得很慢。",
+          "source": "gn",
+          "page": 91844
+        },
+        {
+          "id": "c1-park-012",
+          "word": "Keimung",
+          "article": "die",
+          "zh": "发芽",
+          "example": "Die Keimung setzt erst nach einer längeren Kälteperiode ein.",
+          "meaning": "要经过较长的低温期，种子才开始发芽。",
+          "source": "gn",
+          "page": 44740
+        },
+        {
+          "id": "c1-park-013",
+          "word": "Wurzelwerk",
+          "article": "das",
+          "zh": "根系",
+          "example": "Das dichte Wurzelwerk stabilisiert den sandigen Hang.",
+          "meaning": "密集的根系稳固了沙质坡地。",
+          "source": "gn",
+          "page": 98299
+        },
+        {
+          "id": "c1-park-014",
+          "word": "Fotosynthese",
+          "article": "die",
+          "zh": "光合作用",
+          "example": "Die Fotosynthese ist bei diesen Algen auch unter dem Eis möglich.",
+          "meaning": "这些藻类在冰下也能进行光合作用。",
+          "source": "gn",
+          "page": 28034
+        },
+        {
+          "id": "c1-park-015",
+          "word": "Nährstoff",
+          "article": "der",
+          "zh": "养分",
+          "example": "Der fehlende Nährstoff ließ sich in der Bodenprobe bestimmen.",
+          "meaning": "通过土壤样本可以查明缺少哪种养分。",
+          "source": "gn",
+          "page": 62211
+        },
+        {
+          "id": "c1-park-016",
+          "word": "Blütezeit",
+          "article": "die",
+          "zh": "花期",
+          "example": "Die Blütezeit hat sich um fast zwei Wochen vorverlagert.",
+          "meaning": "花期提前了将近两周。",
+          "source": "gn",
+          "page": 12908
+        },
+        {
+          "id": "c1-park-017",
+          "word": "Blütenstaub",
+          "article": "der",
+          "zh": "花粉",
+          "example": "Der gelbe Blütenstaub haftet am Körper der Hummel.",
+          "meaning": "黄色花粉附着在熊蜂身上。",
+          "source": "gn",
+          "page": 12904
+        },
+        {
+          "id": "c1-park-018",
+          "word": "Ausbreitung",
+          "article": "die",
+          "zh": "扩散",
+          "example": "Die Ausbreitung der Wasserpflanze lässt sich kaum noch eindämmen.",
+          "meaning": "这种水生植物的扩散已很难遏制。",
+          "source": "gn",
+          "page": 6960
+        },
+        {
+          "id": "c1-park-019",
+          "word": "Vermehrung",
+          "article": "die",
+          "zh": "繁殖",
+          "example": "Die vegetative Vermehrung erfolgt hier über unterirdische Ausläufer.",
+          "meaning": "这种植物通过地下匍匐茎进行营养繁殖。",
+          "source": "gn",
+          "page": 92602
+        },
+        {
+          "id": "c1-park-020",
+          "word": "Blattgrün",
+          "article": "das",
+          "zh": "叶绿素",
+          "example": "Das Blattgrün wird im Herbst allmählich abgebaut.",
+          "meaning": "叶绿素在秋季逐渐分解。",
+          "source": "gn",
+          "page": 12387
+        }
+      ]
+    },
+    {
+      "title": "野生动物种群",
+      "words": [
+        {
+          "id": "c1-park-021",
+          "word": "Population",
+          "article": "die",
+          "zh": "种群",
+          "example": "Die isolierte Population umfasst nur noch vierzig Tiere.",
+          "meaning": "这个与外界隔绝的种群只剩四十只动物。",
+          "source": "gn",
+          "page": 67477
+        },
+        {
+          "id": "c1-park-022",
+          "word": "Fressfeind",
+          "article": "der",
+          "zh": "天敌",
+          "example": "Der wichtigste natürliche Fressfeind fehlt auf der Insel.",
+          "meaning": "岛上缺少最主要的天敌。",
+          "source": "gn",
+          "page": 28613
+        },
+        {
+          "id": "c1-park-023",
+          "word": "Beutetier",
+          "article": "das",
+          "zh": "猎物",
+          "example": "Das Beutetier entkam durch einen schmalen Felsspalt.",
+          "meaning": "猎物从一条狭窄的岩缝逃脱了。",
+          "source": "gn",
+          "page": 11181
+        },
+        {
+          "id": "c1-park-024",
+          "word": "Tarnung",
+          "article": "die",
+          "zh": "伪装",
+          "example": "Die natürliche Tarnung des Falters macht ihn auf Baumrinde fast unsichtbar.",
+          "meaning": "这只蛾凭借天然伪装，停在树皮上几乎看不见。",
+          "source": "gn",
+          "page": 86548
+        },
+        {
+          "id": "c1-park-025",
+          "word": "Revier",
+          "article": "das",
+          "zh": "领地",
+          "example": "Das Revier des Luchses erstreckt sich über mehrere Täler.",
+          "meaning": "这只猞猁的领地横跨数个山谷。",
+          "source": "gn",
+          "page": 72141
+        },
+        {
+          "id": "c1-park-026",
+          "word": "Vogelzug",
+          "article": "der",
+          "zh": "鸟类迁徙",
+          "example": "Der herbstliche Vogelzug erreicht im Oktober seinen Höhepunkt.",
+          "meaning": "秋季鸟类迁徙在十月达到高峰。",
+          "source": "gn",
+          "page": 93659
+        },
+        {
+          "id": "c1-park-027",
+          "word": "Winterquartier",
+          "article": "das",
+          "zh": "越冬地",
+          "example": "Das Winterquartier der Fledermäuse bleibt für Besucher gesperrt.",
+          "meaning": "蝙蝠越冬地仍禁止游客进入。",
+          "source": "gn",
+          "page": 97412
+        },
+        {
+          "id": "c1-park-028",
+          "word": "Fortpflanzung",
+          "article": "die",
+          "zh": "繁育",
+          "example": "Die Fortpflanzung dieser Fischart setzt fließendes Wasser voraus.",
+          "meaning": "这种鱼需要流水环境才能繁育。",
+          "source": "gn",
+          "page": 27981
+        },
+        {
+          "id": "c1-park-029",
+          "word": "Verdrängung",
+          "article": "die",
+          "zh": "排挤",
+          "example": "Die Verdrängung heimischer Arten lässt sich am Seeufer beobachten.",
+          "meaning": "在湖岸可以观察到本土物种受到排挤的现象。",
+          "source": "gn",
+          "page": 92134
+        },
+        {
+          "id": "c1-park-030",
+          "word": "Aussterben",
+          "article": "das",
+          "zh": "灭绝",
+          "example": "Das lokale Aussterben der Art konnte gerade noch verhindert werden.",
+          "meaning": "这个物种在当地险些灭绝，所幸及时避免了。",
+          "source": "gn",
+          "page": 7251
+        }
+      ]
+    },
+    {
+      "title": "气候与空气监测",
+      "words": [
+        {
+          "id": "c1-park-031",
+          "word": "Erderwärmung",
+          "article": "die",
+          "zh": "全球变暖",
+          "example": "Die Erderwärmung beschleunigt den Rückzug vieler Gletscher.",
+          "meaning": "全球变暖加速了许多冰川的退缩。",
+          "source": "gn",
+          "page": 23259
+        },
+        {
+          "id": "c1-park-032",
+          "word": "Treibhauseffekt",
+          "article": "der",
+          "zh": "温室效应",
+          "example": "Der natürliche Treibhauseffekt wird durch menschliche Aktivitäten verstärkt.",
+          "meaning": "人类活动加剧了天然温室效应。",
+          "source": "gn",
+          "page": 89142
+        },
+        {
+          "id": "c1-park-033",
+          "word": "Ausstoß",
+          "article": "der",
+          "zh": "排放量",
+          "example": "Der Ausstoß von Kohlendioxid ging im Verkehrssektor leicht zurück.",
+          "meaning": "交通领域的二氧化碳排放量略有下降。",
+          "source": "gn",
+          "page": 7255
+        },
+        {
+          "id": "c1-park-034",
+          "word": "Treibhausgas",
+          "article": "das",
+          "zh": "温室气体",
+          "example": "Das Treibhausgas Methan entweicht aus dem tauenden Boden.",
+          "meaning": "温室气体甲烷从解冻的土壤中逸出。",
+          "source": "gn",
+          "page": 89143
+        },
+        {
+          "id": "c1-park-035",
+          "word": "Feinstaub",
+          "article": "der",
+          "zh": "细颗粒物",
+          "example": "Der Feinstaub stammt hier vor allem aus privaten Holzöfen.",
+          "meaning": "当地的细颗粒物主要来自家用燃木炉。",
+          "source": "gn",
+          "page": 25703
+        },
+        {
+          "id": "c1-park-036",
+          "word": "Luftqualität",
+          "article": "die",
+          "zh": "空气质量",
+          "example": "Die Luftqualität verschlechterte sich bei anhaltender Windstille.",
+          "meaning": "持续无风导致空气质量恶化。",
+          "source": "gn",
+          "page": 53332
+        },
+        {
+          "id": "c1-park-037",
+          "word": "Schadstoff",
+          "article": "der",
+          "zh": "污染物",
+          "example": "Der Schadstoff wurde an mehreren Messstellen nachgewiesen.",
+          "meaning": "多个监测点都检测到了这种污染物。",
+          "source": "gn",
+          "page": 74930
+        },
+        {
+          "id": "c1-park-038",
+          "word": "Hitzewelle",
+          "article": "die",
+          "zh": "热浪",
+          "example": "Die Hitzewelle setzte den frisch gepflanzten Bäumen stark zu.",
+          "meaning": "热浪让刚栽下的树木深受影响。",
+          "source": "gn",
+          "page": 38288
+        },
+        {
+          "id": "c1-park-039",
+          "word": "Dürre",
+          "article": "die",
+          "zh": "干旱",
+          "example": "Die lang anhaltende Dürre ließ selbst tiefe Brunnen versiegen.",
+          "meaning": "长期干旱导致连深井都干涸了。",
+          "source": "gn",
+          "page": 20556
+        },
+        {
+          "id": "c1-park-040",
+          "word": "Extremwetter",
+          "article": "das",
+          "zh": "极端天气",
+          "example": "Das Extremwetter richtete vor allem in den Bergregionen Schäden an.",
+          "meaning": "此次极端天气主要在山区造成了破坏。",
+          "source": "gn",
+          "page": 24618
+        }
+      ]
+    },
+    {
+      "title": "水土与河流治理",
+      "words": [
+        {
+          "id": "c1-park-041",
+          "word": "Niederschlag",
+          "article": "der",
+          "zh": "降水",
+          "example": "Der Niederschlag fiel in höheren Lagen überwiegend als Schnee.",
+          "meaning": "高海拔地区的降水以雪为主。",
+          "source": "gn",
+          "page": 61284
+        },
+        {
+          "id": "c1-park-042",
+          "word": "Verdunstung",
+          "article": "die",
+          "zh": "蒸发",
+          "example": "Die Verdunstung kühlt die Luft über den begrünten Dächern ab.",
+          "meaning": "水分蒸发使绿化屋顶上方的空气降温。",
+          "source": "gn",
+          "page": 92137
+        },
+        {
+          "id": "c1-park-043",
+          "word": "Grundwasser",
+          "article": "das",
+          "zh": "地下水",
+          "example": "Das Grundwasser ist stellenweise mit Nitrat belastet.",
+          "meaning": "部分地区的地下水受到硝酸盐污染。",
+          "source": "gn",
+          "page": 34562
+        },
+        {
+          "id": "c1-park-044",
+          "word": "Bodenversiegelung",
+          "article": "die",
+          "zh": "地表硬化",
+          "example": "Die zunehmende Bodenversiegelung verhindert das Versickern von Regenwasser.",
+          "meaning": "日益严重的地表硬化阻碍雨水渗入地下。",
+          "source": "gn",
+          "page": 12993
+        },
+        {
+          "id": "c1-park-045",
+          "word": "Erosion",
+          "article": "die",
+          "zh": "侵蚀",
+          "example": "Die Erosion hat tiefe Rinnen im Hang hinterlassen.",
+          "meaning": "侵蚀作用在山坡上留下了深沟。",
+          "source": "gn",
+          "page": 23658
+        },
+        {
+          "id": "c1-park-046",
+          "word": "Rückhaltebecken",
+          "article": "das",
+          "zh": "蓄洪池",
+          "example": "Das Rückhaltebecken füllte sich innerhalb weniger Stunden.",
+          "meaning": "蓄洪池几小时内就蓄满了水。",
+          "source": "gn",
+          "page": 73668
+        },
+        {
+          "id": "c1-park-047",
+          "word": "Deich",
+          "article": "der",
+          "zh": "防洪堤",
+          "example": "Der Deich hielt dem steigenden Wasserdruck stand.",
+          "meaning": "防洪堤顶住了不断增大的水压。",
+          "source": "gn",
+          "page": 17749
+        },
+        {
+          "id": "c1-park-048",
+          "word": "Renaturierung",
+          "article": "die",
+          "zh": "生态修复",
+          "example": "Die Renaturierung gab dem Bach sein ursprüngliches Bett zurück.",
+          "meaning": "生态修复让小溪重回原来的河床。",
+          "source": "gn",
+          "page": 71703
+        },
+        {
+          "id": "c1-park-049",
+          "word": "Kläranlage",
+          "article": "die",
+          "zh": "污水处理厂",
+          "example": "Die Kläranlage erhält eine zusätzliche Filterstufe.",
+          "meaning": "污水处理厂将增设一道过滤工序。",
+          "source": "gn",
+          "page": 46217
+        },
+        {
+          "id": "c1-park-050",
+          "word": "Bewässerung",
+          "article": "die",
+          "zh": "灌溉",
+          "example": "Die gezielte Bewässerung beschränkt sich auf junge Bäume.",
+          "meaning": "定向灌溉只用于幼树。",
+          "source": "gn",
+          "page": 11291
+        }
+      ]
+    },
+    {
+      "title": "林业与资源循环",
+      "words": [
+        {
+          "id": "c1-park-051",
+          "word": "Forstwirtschaft",
+          "article": "die",
+          "zh": "林业经营",
+          "example": "Die regionale Forstwirtschaft setzt verstärkt auf Mischwälder.",
+          "meaning": "当地林业经营更加重视混交林。",
+          "source": "gn",
+          "page": 27963
+        },
+        {
+          "id": "c1-park-052",
+          "word": "Rodung",
+          "article": "die",
+          "zh": "林地清除",
+          "example": "Die Rodung des Waldstücks wurde bis zum Herbst verschoben.",
+          "meaning": "这片林地的清除工作推迟到了秋天。",
+          "source": "gn",
+          "page": 72736
+        },
+        {
+          "id": "c1-park-053",
+          "word": "Aufforstung",
+          "article": "die",
+          "zh": "植树造林",
+          "example": "Die Aufforstung der Brandfläche dauert mehrere Jahre.",
+          "meaning": "火烧迹地的造林需要数年时间。",
+          "source": "gn",
+          "page": 6585
+        },
+        {
+          "id": "c1-park-054",
+          "word": "Nachhaltigkeit",
+          "article": "die",
+          "zh": "可持续性",
+          "example": "Die Nachhaltigkeit des Projekts hängt vom Wasserverbrauch ab.",
+          "meaning": "项目能否持续开展取决于用水量。",
+          "source": "gn",
+          "page": 59612
+        },
+        {
+          "id": "c1-park-055",
+          "word": "Wertstoff",
+          "article": "der",
+          "zh": "可回收材料",
+          "example": "Der zurückgewonnene Wertstoff fließt erneut in die Produktion ein.",
+          "meaning": "回收得到的材料重新投入生产。",
+          "source": "gn",
+          "page": 96662
+        },
+        {
+          "id": "c1-park-056",
+          "word": "Kompostierung",
+          "article": "die",
+          "zh": "堆肥处理",
+          "example": "Die Kompostierung des Laubs erfolgt direkt im Park.",
+          "meaning": "落叶直接在园内进行堆肥处理。",
+          "source": "gn",
+          "page": 47081
+        },
+        {
+          "id": "c1-park-057",
+          "word": "Sondermüll",
+          "article": "der",
+          "zh": "特殊废弃物",
+          "example": "Der gesammelte Sondermüll wird getrennt abtransportiert.",
+          "meaning": "收集到的特殊废弃物会单独运走。",
+          "source": "gn",
+          "page": 80719
+        },
+        {
+          "id": "c1-park-058",
+          "word": "Deponie",
+          "article": "die",
+          "zh": "垃圾填埋场",
+          "example": "Die stillgelegte Deponie wird weiterhin auf austretende Gase überwacht.",
+          "meaning": "已停用的填埋场仍在接受气体逸出监测。",
+          "source": "gn",
+          "page": 18020
+        },
+        {
+          "id": "c1-park-059",
+          "word": "Recycling",
+          "article": "das",
+          "zh": "回收再利用",
+          "example": "Das Recycling der Verbundstoffe erfordert aufwendige Trennverfahren.",
+          "meaning": "回收复合材料需要复杂的分离工艺。",
+          "source": "gn",
+          "page": 70821
+        },
+        {
+          "id": "c1-park-060",
+          "word": "Umweltbelastung",
+          "article": "die",
+          "zh": "环境负担",
+          "example": "Die Umweltbelastung durch Einwegbecher sank nach Einführung des Pfandsystems.",
+          "meaning": "推行押金制后，一次性杯子带来的环境负担减轻了。",
+          "source": "gn",
+          "page": 90593
+        }
+      ]
+    }
+  ],
+  "hotel": [
+    {
+      "title": "客房预订与淡旺季",
+      "words": [
+        {
+          "id": "c1-hotel-001",
+          "word": "Hotellerie",
+          "article": "die",
+          "zh": "酒店业",
+          "example": "Die örtliche Hotellerie profitiert vom neuen Messegelände.",
+          "meaning": "当地酒店业受益于新建的展览中心。",
+          "source": "gn",
+          "page": 39199
+        },
+        {
+          "id": "c1-hotel-002",
+          "word": "Beherbergungsbetrieb",
+          "article": "der",
+          "zh": "住宿经营单位",
+          "example": "Der kleine Beherbergungsbetrieb verfügt über zwölf Gästezimmer.",
+          "meaning": "这家小型住宿经营单位共有十二间客房。",
+          "source": "gn",
+          "page": 9952
+        },
+        {
+          "id": "c1-hotel-003",
+          "word": "Belegung",
+          "article": "die",
+          "zh": "入住情况",
+          "example": "Die Belegung schwankt im Jahresverlauf erheblich.",
+          "meaning": "入住情况随季节变化而大幅波动。",
+          "source": "gn",
+          "page": 10188
+        },
+        {
+          "id": "c1-hotel-004",
+          "word": "Hochsaison",
+          "article": "die",
+          "zh": "旅游旺季",
+          "example": "Die Hochsaison beginnt mit den ersten Sommerferien im Nachbarland.",
+          "meaning": "邻国开始放暑假时，当地便进入旅游旺季。",
+          "source": "gn",
+          "page": 38407
+        },
+        {
+          "id": "c1-hotel-005",
+          "word": "Frühbucherrabatt",
+          "article": "der",
+          "zh": "早订折扣",
+          "example": "Der Frühbucherrabatt entfällt bei einer nachträglichen Änderung des Reisetermins.",
+          "meaning": "事后更改出行日期将无法享受早订折扣。",
+          "source": "gn",
+          "page": 28986
+        },
+        {
+          "id": "c1-hotel-006",
+          "word": "Gästehaus",
+          "article": "das",
+          "zh": "客舍",
+          "example": "Das Gästehaus liegt abseits der viel befahrenen Uferstraße.",
+          "meaning": "客舍远离车流密集的滨水公路。",
+          "source": "gn",
+          "page": 35113
+        },
+        {
+          "id": "c1-hotel-007",
+          "word": "Verpflegungspauschale",
+          "article": "die",
+          "zh": "包干餐费",
+          "example": "Das Tagungshotel weist die Verpflegungspauschale im Angebot gesondert aus.",
+          "meaning": "这家会议酒店在报价单上单独列出了包干餐费。",
+          "source": "gn",
+          "page": 92695
+        },
+        {
+          "id": "c1-hotel-008",
+          "word": "Ferienwohnung",
+          "article": "die",
+          "zh": "度假公寓",
+          "example": "Die Ferienwohnung lässt sich wochenweise mieten.",
+          "meaning": "这套度假公寓可以按周租用。",
+          "source": "gn",
+          "page": 25958
+        },
+        {
+          "id": "c1-hotel-009",
+          "word": "Nebensaison",
+          "article": "die",
+          "zh": "旅游淡季",
+          "example": "Die Nebensaison nutzt der Betrieb für umfangreiche Renovierungen.",
+          "meaning": "酒店利用淡季进行大规模翻修。",
+          "source": "gn",
+          "page": 60542
+        },
+        {
+          "id": "c1-hotel-010",
+          "word": "Vollpension",
+          "article": "die",
+          "zh": "含三餐的住宿",
+          "example": "In diesem Hotel können sich spät anreisende Gäste mit Vollpension das entfallene Abendessen gutschreiben lassen.",
+          "meaning": "在这家酒店，预订全膳服务却因晚到而错过晚餐的客人可申请抵扣相应餐费。",
+          "source": "gn",
+          "page": 93867
+        }
+      ]
+    },
+    {
+      "title": "前厅与客房服务",
+      "words": [
+        {
+          "id": "c1-hotel-011",
+          "word": "Empfangshalle",
+          "article": "die",
+          "zh": "接待大厅",
+          "example": "Die Empfangshalle wurde für den Andrang der Reisegruppen umgestaltet.",
+          "meaning": "为了应对旅游团集中抵达，酒店重新布置了接待大厅。",
+          "source": "gn",
+          "page": 22463
+        },
+        {
+          "id": "c1-hotel-012",
+          "word": "Hoteldirektor",
+          "article": "der",
+          "zh": "酒店总经理",
+          "example": "Der Hoteldirektor nahm die Gäste persönlich in Empfang.",
+          "meaning": "酒店总经理亲自迎接客人。",
+          "source": "gn",
+          "page": 39186
+        },
+        {
+          "id": "c1-hotel-013",
+          "word": "Gepäckraum",
+          "article": "der",
+          "zh": "行李寄存室",
+          "example": "Der Gepäckraum ist nur mit einer Zugangskarte zu öffnen.",
+          "meaning": "行李寄存室只能刷门禁卡打开。",
+          "source": "gn",
+          "page": 31705
+        },
+        {
+          "id": "c1-hotel-014",
+          "word": "Servicepersonal",
+          "article": "das",
+          "zh": "服务人员",
+          "example": "Das Servicepersonal ist auch nachts über eine interne Nummer erreichbar.",
+          "meaning": "夜间也可以拨打内线联系服务人员。",
+          "source": "gn",
+          "page": 79235
+        },
+        {
+          "id": "c1-hotel-015",
+          "word": "Pförtner",
+          "article": "der",
+          "zh": "门房值班员",
+          "example": "Der Pförtner verwies die Lieferanten auf den Seiteneingang.",
+          "meaning": "门房值班员指引送货人员从侧门进入。",
+          "source": "gn",
+          "page": 66086
+        },
+        {
+          "id": "c1-hotel-016",
+          "word": "Wäscherei",
+          "article": "die",
+          "zh": "洗衣房",
+          "example": "Die hauseigene Wäscherei liefert die gereinigte Kleidung aufs Zimmer.",
+          "meaning": "酒店洗衣房会把洗好的衣物送到客房。",
+          "source": "gn",
+          "page": 98402
+        },
+        {
+          "id": "c1-hotel-017",
+          "word": "Gepäckträger",
+          "article": "der",
+          "zh": "行李员",
+          "example": "Der Gepäckträger brachte die Koffer ins Nebengebäude.",
+          "meaning": "行李员把箱子送到了附楼。",
+          "source": "gn",
+          "page": 31709
+        },
+        {
+          "id": "c1-hotel-018",
+          "word": "Tresor",
+          "article": "der",
+          "zh": "保险柜",
+          "example": "Der elektronische Tresor ließ sich erst mithilfe des Hotelpersonals wieder öffnen.",
+          "meaning": "在酒店工作人员的帮助下，电子保险柜才重新打开。",
+          "source": "gn",
+          "page": 89219
+        },
+        {
+          "id": "c1-hotel-019",
+          "word": "Hausordnung",
+          "article": "die",
+          "zh": "住店须知",
+          "example": "Die Hausordnung regelt den Zutritt für externe Besucher.",
+          "meaning": "住店须知规定了外来访客的进出要求。",
+          "source": "gn",
+          "page": 36670
+        },
+        {
+          "id": "c1-hotel-020",
+          "word": "Kinderbetreuung",
+          "article": "die",
+          "zh": "儿童托管",
+          "example": "Die kostenlose Kinderbetreuung muss im Voraus angemeldet werden.",
+          "meaning": "免费儿童托管需要提前登记。",
+          "source": "gn",
+          "page": 45229
+        }
+      ]
+    },
+    {
+      "title": "配套设施与休闲",
+      "words": [
+        {
+          "id": "c1-hotel-021",
+          "word": "Ausstattung",
+          "article": "die",
+          "zh": "设施配置",
+          "example": "Die technische Ausstattung der Zimmer wurde grundlegend modernisiert.",
+          "meaning": "客房的技术设备已全面升级。",
+          "source": "gn",
+          "page": 7237
+        },
+        {
+          "id": "c1-hotel-022",
+          "word": "Wellnessbereich",
+          "article": "der",
+          "zh": "康体休闲区",
+          "example": "Der Wellnessbereich ist ausschließlich Hausgästen vorbehalten.",
+          "meaning": "康体休闲区仅向住店客人开放。",
+          "source": "gn",
+          "page": 96279
+        },
+        {
+          "id": "c1-hotel-023",
+          "word": "Dachterrasse",
+          "article": "die",
+          "zh": "屋顶露台",
+          "example": "Die Dachterrasse ist bei starkem Wind nicht zugänglich.",
+          "meaning": "大风时屋顶露台关闭。",
+          "source": "gn",
+          "page": 17173
+        },
+        {
+          "id": "c1-hotel-024",
+          "word": "Thermalbad",
+          "article": "das",
+          "zh": "温泉浴场",
+          "example": "Das benachbarte Thermalbad ist über einen beheizten Gang mit dem Hotel verbunden.",
+          "meaning": "旁边的温泉浴场通过一条供暖走廊与酒店相连。",
+          "source": "gn",
+          "page": 87718
+        },
+        {
+          "id": "c1-hotel-025",
+          "word": "Meerblick",
+          "article": "der",
+          "zh": "海景",
+          "example": "Der zugesicherte Meerblick beschränkte sich auf einen schmalen Ausschnitt.",
+          "meaning": "承诺的海景实际上只能看到一小片。",
+          "source": "gn",
+          "page": 55744
+        },
+        {
+          "id": "c1-hotel-026",
+          "word": "Ruheraum",
+          "article": "der",
+          "zh": "静休室",
+          "example": "Der Ruheraum grenzt unmittelbar an die Sauna.",
+          "meaning": "静休室紧挨桑拿房。",
+          "source": "gn",
+          "page": 73258
+        },
+        {
+          "id": "c1-hotel-027",
+          "word": "Wintergarten",
+          "article": "der",
+          "zh": "玻璃暖房",
+          "example": "Der verglaste Wintergarten dient in der Nebensaison als Frühstücksraum.",
+          "meaning": "淡季时，这间玻璃暖房用作早餐厅。",
+          "source": "gn",
+          "page": 97381
+        },
+        {
+          "id": "c1-hotel-028",
+          "word": "Tiefgarage",
+          "article": "die",
+          "zh": "地下车库",
+          "example": "Die Tiefgarage bietet nur eine geringe Durchfahrtshöhe.",
+          "meaning": "地下车库的限高较低。",
+          "source": "gn",
+          "page": 87891
+        },
+        {
+          "id": "c1-hotel-029",
+          "word": "Aufenthaltsraum",
+          "article": "der",
+          "zh": "公共休息室",
+          "example": "Der gemeinsame Aufenthaltsraum steht auch nach dem Auschecken zur Verfügung.",
+          "meaning": "退房后仍可使用公共休息室。",
+          "source": "gn",
+          "page": 6570
+        },
+        {
+          "id": "c1-hotel-030",
+          "word": "Annehmlichkeit",
+          "article": "die",
+          "zh": "便利服务",
+          "example": "Eine besondere Annehmlichkeit ist der kostenlose Transfer zum Bahnhof.",
+          "meaning": "免费接送至火车站是一项格外贴心的服务。",
+          "source": "gn",
+          "page": 4533
+        }
+      ]
+    },
+    {
+      "title": "入住问题排查",
+      "words": [
+        {
+          "id": "c1-hotel-031",
+          "word": "Geruchsbelästigung",
+          "article": "die",
+          "zh": "异味困扰",
+          "example": "Die Geruchsbelästigung ging von der defekten Lüftung aus.",
+          "meaning": "异味来自发生故障的通风设备。",
+          "source": "gn",
+          "page": 31870
+        },
+        {
+          "id": "c1-hotel-032",
+          "word": "Wasserschaden",
+          "article": "der",
+          "zh": "漏水损坏",
+          "example": "Der Wasserschaden machte beide Suiten vorübergehend unbewohnbar.",
+          "meaning": "漏水导致两间套房暂时无法入住。",
+          "source": "gn",
+          "page": 95454
+        },
+        {
+          "id": "c1-hotel-033",
+          "word": "Ruhestörung",
+          "article": "die",
+          "zh": "扰人清静的行为",
+          "example": "Die nächtliche Ruhestörung ging vom Festsaal im Erdgeschoss aus.",
+          "meaning": "夜间扰人的噪声来自一楼宴会厅。",
+          "source": "gn",
+          "page": 73266
+        },
+        {
+          "id": "c1-hotel-034",
+          "word": "Schimmelbefall",
+          "article": "der",
+          "zh": "霉菌滋生",
+          "example": "Der Schimmelbefall war hinter dem Schrank deutlich sichtbar.",
+          "meaning": "柜子后面有明显的霉斑。",
+          "source": "gn",
+          "page": 75724
+        },
+        {
+          "id": "c1-hotel-035",
+          "word": "Verunreinigung",
+          "article": "die",
+          "zh": "污物污染",
+          "example": "Die Verunreinigung des Poolwassers fiel bei einer Routineprüfung auf.",
+          "meaning": "例行检查发现泳池水受到了污染。",
+          "source": "gn",
+          "page": 93039
+        },
+        {
+          "id": "c1-hotel-036",
+          "word": "Stromausfall",
+          "article": "der",
+          "zh": "停电",
+          "example": "Der Stromausfall legte beide Aufzüge für Stunden lahm.",
+          "meaning": "停电导致两部电梯停运了好几个小时。",
+          "source": "gn",
+          "page": 84694
+        },
+        {
+          "id": "c1-hotel-037",
+          "word": "Schalldämmung",
+          "article": "die",
+          "zh": "隔音性能",
+          "example": "Die unzureichende Schalldämmung ließ jedes Gespräch im Flur hörbar werden.",
+          "meaning": "隔音太差，走廊里的谈话都听得见。",
+          "source": "gn",
+          "page": 75013
+        },
+        {
+          "id": "c1-hotel-038",
+          "word": "Schädlingsbefall",
+          "article": "der",
+          "zh": "虫害侵扰",
+          "example": "Der gemeldete Schädlingsbefall ließ sich bei der Besichtigung nicht bestätigen.",
+          "meaning": "现场查看时未能证实有人反映的虫害问题。",
+          "source": "gn",
+          "page": 78122
+        },
+        {
+          "id": "c1-hotel-039",
+          "word": "Belüftung",
+          "article": "die",
+          "zh": "通风",
+          "example": "Die natürliche Belüftung reicht im fensterlosen Bad nicht aus.",
+          "meaning": "无窗浴室的自然通风不够充分。",
+          "source": "gn",
+          "page": 10247
+        },
+        {
+          "id": "c1-hotel-040",
+          "word": "Verstopfung",
+          "article": "die",
+          "zh": "堵塞",
+          "example": "Die Verstopfung im Abfluss wurde noch am selben Abend beseitigt.",
+          "meaning": "排水管堵塞的问题当晚就解决了。",
+          "source": "gn",
+          "page": 92906
+        }
+      ]
+    },
+    {
+      "title": "投诉与补救",
+      "words": [
+        {
+          "id": "c1-hotel-041",
+          "word": "Beschwerde",
+          "article": "die",
+          "zh": "投诉",
+          "example": "Die Beschwerde bezieht sich auf den Baulärm im Nachbarzimmer.",
+          "meaning": "这起投诉涉及隔壁客房的施工噪声。",
+          "source": "gn",
+          "page": 10771
+        },
+        {
+          "id": "c1-hotel-042",
+          "word": "Unzulänglichkeit",
+          "article": "die",
+          "zh": "不足之处",
+          "example": "Die technische Unzulänglichkeit der Anlage war der Hotelleitung bereits bekannt.",
+          "meaning": "酒店管理层早已知道这套设施存在技术缺陷。",
+          "source": "gn",
+          "page": 91357
+        },
+        {
+          "id": "c1-hotel-043",
+          "word": "Beeinträchtigung",
+          "article": "die",
+          "zh": "不良影响",
+          "example": "Die Beeinträchtigung durch den Küchengeruch hielt mehrere Tage an.",
+          "meaning": "厨房气味带来的困扰持续了数日。",
+          "source": "gn",
+          "page": 9776
+        },
+        {
+          "id": "c1-hotel-044",
+          "word": "Unmut",
+          "article": "der",
+          "zh": "不满情绪",
+          "example": "Der Unmut der Gäste richtete sich vor allem gegen die fehlende Information.",
+          "meaning": "客人最不满的是酒店没有告知情况。",
+          "source": "gn",
+          "page": 90945
+        },
+        {
+          "id": "c1-hotel-045",
+          "word": "Abhilfe",
+          "article": "die",
+          "zh": "补救办法",
+          "example": "Die versprochene Abhilfe ließ bis zum nächsten Morgen auf sich warten.",
+          "meaning": "酒店承诺的补救措施直到次日早晨才落实。",
+          "source": "gn",
+          "page": 877
+        },
+        {
+          "id": "c1-hotel-046",
+          "word": "Zumutung",
+          "article": "die",
+          "zh": "难以接受的要求",
+          "example": "Die lange Wartezeit war für die erschöpften Gäste eine Zumutung.",
+          "meaning": "对疲惫的客人来说，等这么久实在难以接受。",
+          "source": "gn",
+          "page": 100396
+        },
+        {
+          "id": "c1-hotel-047",
+          "word": "Behebung",
+          "article": "die",
+          "zh": "修复",
+          "example": "Die Behebung des Schadens erforderte den Austausch einer Leitung.",
+          "meaning": "修复这处损坏需要更换一段管道。",
+          "source": "gn",
+          "page": 9945
+        },
+        {
+          "id": "c1-hotel-048",
+          "word": "Entschädigung",
+          "article": "die",
+          "zh": "赔偿",
+          "example": "Die angebotene Entschädigung deckte kaum die zusätzlichen Fahrtkosten.",
+          "meaning": "酒店提出的赔偿勉强够支付额外车费。",
+          "source": "gn",
+          "page": 22941
+        },
+        {
+          "id": "c1-hotel-049",
+          "word": "Kostenerstattung",
+          "article": "die",
+          "zh": "费用偿还",
+          "example": "Die Kostenerstattung erfolgte gegen Vorlage der Taxiquittung.",
+          "meaning": "出示出租车收据后，车费得到了报销。",
+          "source": "gn",
+          "page": 47928
+        },
+        {
+          "id": "c1-hotel-050",
+          "word": "Wiedergutmachung",
+          "article": "die",
+          "zh": "弥补损失",
+          "example": "Als Wiedergutmachung bot uns das Hotel eine zusätzliche Übernachtung an.",
+          "meaning": "作为补偿，酒店提出让我们多住一晚。",
+          "source": "gn",
+          "page": 97022
+        }
+      ]
+    },
+    {
+      "title": "旅游接待与客流",
+      "words": [
+        {
+          "id": "c1-hotel-051",
+          "word": "Fremdenverkehr",
+          "article": "der",
+          "zh": "旅游接待业",
+          "example": "Der Fremdenverkehr ist die wichtigste Einnahmequelle der Insel.",
+          "meaning": "旅游接待业是岛上最重要的收入来源。",
+          "source": "gn",
+          "page": 28549
+        },
+        {
+          "id": "c1-hotel-052",
+          "word": "Reiseveranstalter",
+          "article": "der",
+          "zh": "旅游承办商",
+          "example": "Der Reiseveranstalter brachte die Gruppe in einem anderen Hotel unter.",
+          "meaning": "旅游承办商安排团队入住了另一家酒店。",
+          "source": "gn",
+          "page": 71463
+        },
+        {
+          "id": "c1-hotel-053",
+          "word": "Pauschalreise",
+          "article": "die",
+          "zh": "包价旅游",
+          "example": "Die Pauschalreise schließt sämtliche Transfers vor Ort ein.",
+          "meaning": "这项包价旅游包含当地所有接送服务。",
+          "source": "gn",
+          "page": 65118
+        },
+        {
+          "id": "c1-hotel-054",
+          "word": "Reiseleitung",
+          "article": "die",
+          "zh": "领队服务",
+          "example": "Die deutschsprachige Reiseleitung ist während des gesamten Aufenthalts erreichbar.",
+          "meaning": "整个停留期间都能联系到德语领队。",
+          "source": "gn",
+          "page": 71435
+        },
+        {
+          "id": "c1-hotel-055",
+          "word": "Kurort",
+          "article": "der",
+          "zh": "疗养胜地",
+          "example": "Der traditionsreiche Kurort wirbt mit seinen Thermalquellen.",
+          "meaning": "这座历史悠久的疗养小镇以温泉吸引游客。",
+          "source": "gn",
+          "page": 49527
+        },
+        {
+          "id": "c1-hotel-056",
+          "word": "Kreuzfahrt",
+          "article": "die",
+          "zh": "邮轮旅行",
+          "example": "Die Kreuzfahrt beginnt mit zwei Übernachtungen im Hafenviertel.",
+          "meaning": "邮轮之旅先安排游客在港区住两晚。",
+          "source": "gn",
+          "page": 48413
+        },
+        {
+          "id": "c1-hotel-057",
+          "word": "Ausflugsziel",
+          "article": "das",
+          "zh": "短途游目的地",
+          "example": "Das beliebte Ausflugsziel ist inzwischen nur per Shuttlebus erreichbar.",
+          "meaning": "如今只能搭乘接驳巴士前往这个热门短途游景点。",
+          "source": "gn",
+          "page": 7006
+        },
+        {
+          "id": "c1-hotel-058",
+          "word": "Massenandrang",
+          "article": "der",
+          "zh": "人潮涌入",
+          "example": "Der unerwartete Massenandrang überforderte die örtlichen Betriebe.",
+          "meaning": "突如其来的大批游客让当地商家难以应付。",
+          "source": "gn",
+          "page": 55253
+        },
+        {
+          "id": "c1-hotel-059",
+          "word": "Besucherzahl",
+          "article": "die",
+          "zh": "游客人数",
+          "example": "Die jährliche Besucherzahl hat erstmals die Millionengrenze überschritten.",
+          "meaning": "年游客人数首次突破百万。",
+          "source": "gn",
+          "page": 10955
+        },
+        {
+          "id": "c1-hotel-060",
+          "word": "Massentourismus",
+          "article": "der",
+          "zh": "大规模旅游",
+          "example": "Der zunehmende Massentourismus belastet die Wasserversorgung der Insel.",
+          "meaning": "大规模旅游不断发展，给岛上的供水带来了压力。",
+          "source": "gn",
+          "page": 55303
+        }
+      ]
+    }
+  ],
+  "hospital": [
+    {
+      "title": "急诊与入院登记",
+      "words": [
+        {
+          "id": "c1-hospital-001",
+          "word": "Notaufnahme",
+          "article": "die",
+          "zh": "急诊科",
+          "example": "Die Notaufnahme richtete einen separaten Wartebereich für Kinder ein.",
+          "meaning": "急诊科为儿童单独开辟了候诊区。",
+          "source": "gn",
+          "page": 61824
+        },
+        {
+          "id": "c1-hospital-002",
+          "word": "Bereitschaftsdienst",
+          "article": "der",
+          "zh": "值班医疗服务",
+          "example": "Der ärztliche Bereitschaftsdienst war am Wochenende stark ausgelastet.",
+          "meaning": "周末值班医疗服务十分繁忙。",
+          "source": "gn",
+          "page": 10407
+        },
+        {
+          "id": "c1-hospital-003",
+          "word": "Rettungsdienst",
+          "article": "der",
+          "zh": "紧急救护服务",
+          "example": "Der Rettungsdienst meldete den Patienten telefonisch in der Klinik an.",
+          "meaning": "急救人员提前打电话通知医院接收病人。",
+          "source": "gn",
+          "page": 72089
+        },
+        {
+          "id": "c1-hospital-004",
+          "word": "Einweisung",
+          "article": "die",
+          "zh": "住院转介",
+          "example": "Die Einweisung ins Krankenhaus erfolgte auf Veranlassung der Hausärztin.",
+          "meaning": "家庭医生安排了住院转介。",
+          "source": "gn",
+          "page": 21666
+        },
+        {
+          "id": "c1-hospital-005",
+          "word": "Ambulanz",
+          "article": "die",
+          "zh": "医院门诊部",
+          "example": "Die neurologische Ambulanz vergibt Termine auch online.",
+          "meaning": "神经科门诊也接受网上预约。",
+          "source": "gn",
+          "page": 3697
+        },
+        {
+          "id": "c1-hospital-006",
+          "word": "Anamnese",
+          "article": "die",
+          "zh": "病史采集",
+          "example": "Die ausführliche Anamnese brachte eine frühere Operation zur Sprache.",
+          "meaning": "详细询问病史时，患者提到以前做过一次手术。",
+          "source": "gn",
+          "page": 4028
+        },
+        {
+          "id": "c1-hospital-007",
+          "word": "Patientenakte",
+          "article": "die",
+          "zh": "病历档案",
+          "example": "Die elektronische Patientenakte enthielt bereits den letzten Laborbericht.",
+          "meaning": "电子病历中已有上次的化验报告。",
+          "source": "gn",
+          "page": 65029
+        },
+        {
+          "id": "c1-hospital-008",
+          "word": "Intensivstation",
+          "article": "die",
+          "zh": "重症监护室",
+          "example": "Die Intensivstation wurde um vier Betten erweitert.",
+          "meaning": "重症监护室新增了四张床位。",
+          "source": "gn",
+          "page": 41308
+        },
+        {
+          "id": "c1-hospital-009",
+          "word": "Überweisung",
+          "article": "die",
+          "zh": "转诊单",
+          "example": "Die Überweisung zur Kardiologie lag am Empfang bereit.",
+          "meaning": "转往心脏科的转诊单已备好，可在前台领取。",
+          "source": "gn",
+          "page": 102399
+        },
+        {
+          "id": "c1-hospital-010",
+          "word": "Pflegepersonal",
+          "article": "das",
+          "zh": "护理人员",
+          "example": "Das Pflegepersonal dokumentiert jede Übergabe am Krankenbett.",
+          "meaning": "护理人员会记录每一次床边交接班。",
+          "source": "gn",
+          "page": 66001
+        }
+      ]
+    },
+    {
+      "title": "检查与诊断依据",
+      "words": [
+        {
+          "id": "c1-hospital-011",
+          "word": "Befund",
+          "article": "der",
+          "zh": "检查所见",
+          "example": "Der schriftliche Befund lag erst am Folgetag vor.",
+          "meaning": "书面检查结果到第二天才出来。",
+          "source": "gn",
+          "page": 9841
+        },
+        {
+          "id": "c1-hospital-012",
+          "word": "Blutbild",
+          "article": "das",
+          "zh": "血常规结果",
+          "example": "Das aktuelle Blutbild wich kaum vom Vorbefund ab.",
+          "meaning": "这次的血常规结果与上次几乎没有差别。",
+          "source": "gn",
+          "page": 12758
+        },
+        {
+          "id": "c1-hospital-013",
+          "word": "Gewebeprobe",
+          "article": "die",
+          "zh": "组织样本",
+          "example": "Die entnommene Gewebeprobe ging direkt an die Pathologie.",
+          "meaning": "取出的组织样本直接送往病理科。",
+          "source": "gn",
+          "page": 32606
+        },
+        {
+          "id": "c1-hospital-014",
+          "word": "Diagnose",
+          "article": "die",
+          "zh": "诊断",
+          "example": "Die endgültige Diagnose stand erst nach der zweiten Untersuchung fest.",
+          "meaning": "直到第二次检查后才确定最终诊断。",
+          "source": "gn",
+          "page": 18326
+        },
+        {
+          "id": "c1-hospital-015",
+          "word": "Laborwert",
+          "article": "der",
+          "zh": "化验指标",
+          "example": "Der auffällige Laborwert wurde bei der Visite besprochen.",
+          "meaning": "查房时讨论了这项异常的化验指标。",
+          "source": "gn",
+          "page": 50210
+        },
+        {
+          "id": "c1-hospital-016",
+          "word": "Röntgenaufnahme",
+          "article": "die",
+          "zh": "X光片",
+          "example": "Die Röntgenaufnahme zeigte einen feinen Riss im Knochen.",
+          "meaning": "X光片显示骨头上有一道细小裂纹。",
+          "source": "gn",
+          "page": 73576
+        },
+        {
+          "id": "c1-hospital-017",
+          "word": "Ultraschall",
+          "article": "der",
+          "zh": "超声检查",
+          "example": "Der Ultraschall ergab keinen Hinweis auf eine innere Blutung.",
+          "meaning": "超声检查未发现内出血迹象。",
+          "source": "gn",
+          "page": 90442
+        },
+        {
+          "id": "c1-hospital-018",
+          "word": "Biopsie",
+          "article": "die",
+          "zh": "活体组织检查",
+          "example": "Die Biopsie erfolgte unter örtlicher Betäubung.",
+          "meaning": "这次活检在局部麻醉下进行。",
+          "source": "gn",
+          "page": 12055
+        },
+        {
+          "id": "c1-hospital-019",
+          "word": "Computertomografie",
+          "article": "die",
+          "zh": "计算机断层扫描",
+          "example": "Die Computertomografie musste wegen eines Gerätefehlers verschoben werden.",
+          "meaning": "因设备故障，计算机断层扫描不得不推迟。",
+          "source": "gn",
+          "page": 16608
+        },
+        {
+          "id": "c1-hospital-020",
+          "word": "Herzfrequenz",
+          "article": "die",
+          "zh": "心率",
+          "example": "Die Herzfrequenz wurde während der gesamten Untersuchung aufgezeichnet.",
+          "meaning": "整个检查过程中都记录了心率。",
+          "source": "gn",
+          "page": 37660
+        }
+      ]
+    },
+    {
+      "title": "症状与病情变化",
+      "words": [
+        {
+          "id": "c1-hospital-021",
+          "word": "Krankheitsbild",
+          "article": "das",
+          "zh": "临床表现",
+          "example": "Das Krankheitsbild war anfangs schwer einzuordnen.",
+          "meaning": "起初很难判断这些临床表现属于哪种疾病。",
+          "source": "gn",
+          "page": 48154
+        },
+        {
+          "id": "c1-hospital-022",
+          "word": "Symptom",
+          "article": "das",
+          "zh": "症状",
+          "example": "Das erste Symptom trat bereits auf der Rückreise auf.",
+          "meaning": "返程途中就出现了第一个症状。",
+          "source": "gn",
+          "page": 85552
+        },
+        {
+          "id": "c1-hospital-023",
+          "word": "Atemnot",
+          "article": "die",
+          "zh": "呼吸困难",
+          "example": "Die Atemnot verstärkte sich beim Treppensteigen.",
+          "meaning": "爬楼梯时呼吸困难加重了。",
+          "source": "gn",
+          "page": 6292
+        },
+        {
+          "id": "c1-hospital-024",
+          "word": "Schwellung",
+          "article": "die",
+          "zh": "肿胀",
+          "example": "Die Schwellung am Handgelenk ging über Nacht zurück.",
+          "meaning": "手腕的肿胀一夜之间减轻了。",
+          "source": "gn",
+          "page": 77888
+        },
+        {
+          "id": "c1-hospital-025",
+          "word": "Bewusstlosigkeit",
+          "article": "die",
+          "zh": "意识丧失",
+          "example": "Die kurze Bewusstlosigkeit wurde von zwei Passanten beobachtet.",
+          "meaning": "两名路人目睹了患者短暂失去意识的过程。",
+          "source": "gn",
+          "page": 11278
+        },
+        {
+          "id": "c1-hospital-026",
+          "word": "Lähmung",
+          "article": "die",
+          "zh": "瘫痪",
+          "example": "Die Lähmung betraf zunächst nur den linken Arm.",
+          "meaning": "起初只有左臂出现瘫痪。",
+          "source": "gn",
+          "page": 53623
+        },
+        {
+          "id": "c1-hospital-027",
+          "word": "Hautausschlag",
+          "article": "der",
+          "zh": "皮疹",
+          "example": "Der Hautausschlag breitete sich auf den Rücken aus.",
+          "meaning": "皮疹扩散到了背部。",
+          "source": "gn",
+          "page": 36728
+        },
+        {
+          "id": "c1-hospital-028",
+          "word": "Kreislaufkollaps",
+          "article": "der",
+          "zh": "循环虚脱",
+          "example": "Der Kreislaufkollaps ereignete sich im Wartezimmer.",
+          "meaning": "患者在候诊室里发生了循环虚脱。",
+          "source": "gn",
+          "page": 48319
+        },
+        {
+          "id": "c1-hospital-029",
+          "word": "Verlauf",
+          "article": "der",
+          "zh": "病程",
+          "example": "Der weitere Verlauf ließ sich zunächst nicht abschätzen.",
+          "meaning": "起初还无法判断接下来的病程。",
+          "source": "gn",
+          "page": 92547
+        },
+        {
+          "id": "c1-hospital-030",
+          "word": "Komplikation",
+          "article": "die",
+          "zh": "并发症",
+          "example": "Die unerwartete Komplikation verlängerte den Klinikaufenthalt.",
+          "meaning": "意外出现的并发症延长了住院时间。",
+          "source": "gn",
+          "page": 47058
+        }
+      ]
+    },
+    {
+      "title": "手术与术后监护",
+      "words": [
+        {
+          "id": "c1-hospital-031",
+          "word": "Eingriff",
+          "article": "der",
+          "zh": "手术干预",
+          "example": "Der geplante Eingriff wurde auf Wunsch des Patienten vertagt.",
+          "meaning": "应患者要求，原定手术推迟了。",
+          "source": "gn",
+          "page": 21386
+        },
+        {
+          "id": "c1-hospital-032",
+          "word": "Vollnarkose",
+          "article": "die",
+          "zh": "全身麻醉",
+          "example": "Die Vollnarkose dauerte knapp zwei Stunden.",
+          "meaning": "全身麻醉持续了将近两小时。",
+          "source": "gn",
+          "page": 93866
+        },
+        {
+          "id": "c1-hospital-033",
+          "word": "Chirurgie",
+          "article": "die",
+          "zh": "外科",
+          "example": "Die Chirurgie übernahm die weitere Behandlung der Verletzung.",
+          "meaning": "外科接手了伤处的后续治疗。",
+          "source": "gn",
+          "page": 16132
+        },
+        {
+          "id": "c1-hospital-034",
+          "word": "Implantat",
+          "article": "das",
+          "zh": "植入物",
+          "example": "Das beschädigte Implantat wurde bei einem zweiten Eingriff entfernt.",
+          "meaning": "受损的植入物在第二次手术中取出。",
+          "source": "gn",
+          "page": 40567
+        },
+        {
+          "id": "c1-hospital-035",
+          "word": "Naht",
+          "article": "die",
+          "zh": "手术缝线",
+          "example": "Die Naht am Knie war bei der Kontrolle noch sichtbar.",
+          "meaning": "复查时膝盖上的手术缝线还看得见。",
+          "source": "gn",
+          "page": 59960
+        },
+        {
+          "id": "c1-hospital-036",
+          "word": "Katheter",
+          "article": "der",
+          "zh": "导管",
+          "example": "Der Katheter wurde am Morgen nach der Operation entfernt.",
+          "meaning": "导管在术后第二天早上拔除了。",
+          "source": "gn",
+          "page": 44471
+        },
+        {
+          "id": "c1-hospital-037",
+          "word": "Bluttransfusion",
+          "article": "die",
+          "zh": "输血",
+          "example": "Die Bluttransfusion ist im Operationsbericht vermerkt.",
+          "meaning": "手术报告中记录了输血情况。",
+          "source": "gn",
+          "page": 12836
+        },
+        {
+          "id": "c1-hospital-038",
+          "word": "Beatmung",
+          "article": "die",
+          "zh": "辅助通气",
+          "example": "Die künstliche Beatmung wurde auf der Intensivstation fortgesetzt.",
+          "meaning": "患者在重症监护室继续接受人工通气。",
+          "source": "gn",
+          "page": 9662
+        },
+        {
+          "id": "c1-hospital-039",
+          "word": "Transplantation",
+          "article": "die",
+          "zh": "移植手术",
+          "example": "Die Transplantation fand nach monatelanger Wartezeit statt.",
+          "meaning": "等待数月之后，患者终于接受了移植手术。",
+          "source": "gn",
+          "page": 88946
+        },
+        {
+          "id": "c1-hospital-040",
+          "word": "Desinfektion",
+          "article": "die",
+          "zh": "消毒",
+          "example": "Die Desinfektion des Operationssaals nahm eine Stunde in Anspruch.",
+          "meaning": "手术室消毒花了一个小时。",
+          "source": "gn",
+          "page": 18101
+        }
+      ]
+    },
+    {
+      "title": "药物与给药记录",
+      "words": [
+        {
+          "id": "c1-hospital-041",
+          "word": "Arzneimittel",
+          "article": "das",
+          "zh": "药品",
+          "example": "Das angeforderte Arzneimittel war in der Klinikapotheke vorrätig.",
+          "meaning": "医院药房备有所需的药品。",
+          "source": "gn",
+          "page": 5949
+        },
+        {
+          "id": "c1-hospital-042",
+          "word": "Wirkstoff",
+          "article": "der",
+          "zh": "活性成分",
+          "example": "Der Wirkstoff ist auf der Packung deutlich ausgewiesen.",
+          "meaning": "包装上清楚标出了活性成分。",
+          "source": "gn",
+          "page": 97495
+        },
+        {
+          "id": "c1-hospital-043",
+          "word": "Dosierung",
+          "article": "die",
+          "zh": "用药剂量安排",
+          "example": "Die Dosierung wurde im Behandlungsplan handschriftlich ergänzt.",
+          "meaning": "用药剂量安排已手写补充到治疗方案中。",
+          "source": "gn",
+          "page": 19448
+        },
+        {
+          "id": "c1-hospital-044",
+          "word": "Verabreichung",
+          "article": "die",
+          "zh": "给药",
+          "example": "Die erste Verabreichung erfolgte unter ärztlicher Aufsicht.",
+          "meaning": "首次给药在医生监督下进行。",
+          "source": "gn",
+          "page": 91932
+        },
+        {
+          "id": "c1-hospital-045",
+          "word": "Nebenwirkung",
+          "article": "die",
+          "zh": "副作用",
+          "example": "Die vermutete Nebenwirkung wurde der zuständigen Stelle gemeldet.",
+          "meaning": "疑似副作用已上报主管部门。",
+          "source": "gn",
+          "page": 60566
+        },
+        {
+          "id": "c1-hospital-046",
+          "word": "Wechselwirkung",
+          "article": "die",
+          "zh": "药物相互作用",
+          "example": "Die mögliche Wechselwirkung kam im Gespräch mit der Apothekerin zur Sprache.",
+          "meaning": "与药剂师交谈时提到了可能发生的药物相互作用。",
+          "source": "gn",
+          "page": 95643
+        },
+        {
+          "id": "c1-hospital-047",
+          "word": "Infusion",
+          "article": "die",
+          "zh": "静脉输液",
+          "example": "Die Infusion lief während des Transports weiter.",
+          "meaning": "转运途中输液仍在继续。",
+          "source": "gn",
+          "page": 40891
+        },
+        {
+          "id": "c1-hospital-048",
+          "word": "Injektion",
+          "article": "die",
+          "zh": "注射",
+          "example": "Die Uhrzeit der Injektion steht im Pflegeprotokoll.",
+          "meaning": "护理记录中注明了注射时间。",
+          "source": "gn",
+          "page": 40979
+        },
+        {
+          "id": "c1-hospital-049",
+          "word": "Packungsbeilage",
+          "article": "die",
+          "zh": "药品说明书",
+          "example": "Die Packungsbeilage liegt inzwischen auch in Großdruck vor.",
+          "meaning": "这份药品说明书现在也有大字版了。",
+          "source": "gn",
+          "page": 64038
+        },
+        {
+          "id": "c1-hospital-050",
+          "word": "Verschreibung",
+          "article": "die",
+          "zh": "处方",
+          "example": "Die elektronische Verschreibung ging direkt an die gewählte Apotheke.",
+          "meaning": "电子处方直接发送到了选定的药房。",
+          "source": "gn",
+          "page": 92789
+        }
+      ]
+    },
+    {
+      "title": "出院与康复照护",
+      "words": [
+        {
+          "id": "c1-hospital-051",
+          "word": "Entlassung",
+          "article": "die",
+          "zh": "出院",
+          "example": "Die Entlassung aus der Klinik ist für Freitag vorgesehen.",
+          "meaning": "预计周五出院。",
+          "source": "gn",
+          "page": 22856
+        },
+        {
+          "id": "c1-hospital-052",
+          "word": "Rehabilitation",
+          "article": "die",
+          "zh": "康复治疗",
+          "example": "Die ambulante Rehabilitation beginnt in der kommenden Woche.",
+          "meaning": "门诊康复治疗将于下周开始。",
+          "source": "gn",
+          "page": 71178
+        },
+        {
+          "id": "c1-hospital-053",
+          "word": "Genesung",
+          "article": "die",
+          "zh": "康复过程",
+          "example": "Die vollständige Genesung nahm mehrere Monate in Anspruch.",
+          "meaning": "完全康复花了数月时间。",
+          "source": "gn",
+          "page": 31528
+        },
+        {
+          "id": "c1-hospital-054",
+          "word": "Prognose",
+          "article": "die",
+          "zh": "预后判断",
+          "example": "Die behandelnde Ärztin gab eine vorsichtige Prognose ab.",
+          "meaning": "主治医生对预后作出了谨慎判断。",
+          "source": "gn",
+          "page": 68334
+        },
+        {
+          "id": "c1-hospital-055",
+          "word": "Rückfall",
+          "article": "der",
+          "zh": "复发",
+          "example": "Der Rückfall machte eine erneute Aufnahme erforderlich.",
+          "meaning": "病情复发，患者需要再次入院。",
+          "source": "gn",
+          "page": 73655
+        },
+        {
+          "id": "c1-hospital-056",
+          "word": "Ergotherapie",
+          "article": "die",
+          "zh": "作业治疗",
+          "example": "Die Ergotherapie konzentrierte sich auf alltägliche Handgriffe.",
+          "meaning": "作业治疗侧重训练日常手部动作。",
+          "source": "gn",
+          "page": 23446
+        },
+        {
+          "id": "c1-hospital-057",
+          "word": "Belastbarkeit",
+          "article": "die",
+          "zh": "身体耐受能力",
+          "example": "Die körperliche Belastbarkeit nahm im Laufe der Reha allmählich zu.",
+          "meaning": "在康复过程中，身体耐受能力逐渐提高。",
+          "source": "gn",
+          "page": 10170
+        },
+        {
+          "id": "c1-hospital-058",
+          "word": "Hilfsmittel",
+          "article": "das",
+          "zh": "辅助器具",
+          "example": "Das angepasste Hilfsmittel erleichtert ihr das selbstständige Anziehen.",
+          "meaning": "量身调适的辅助器具让她更容易独立穿衣。",
+          "source": "gn",
+          "page": 37951
+        },
+        {
+          "id": "c1-hospital-059",
+          "word": "Pflegebedürftigkeit",
+          "article": "die",
+          "zh": "护理依赖状态",
+          "example": "Die Pflegebedürftigkeit wurde bei einem Hausbesuch beurteilt.",
+          "meaning": "工作人员上门评估了患者对护理的依赖程度。",
+          "source": "gn",
+          "page": 65988
+        },
+        {
+          "id": "c1-hospital-060",
+          "word": "Mobilität",
+          "article": "die",
+          "zh": "行动能力",
+          "example": "Die eingeschränkte Mobilität erschwerte die Rückkehr in die eigene Wohnung.",
+          "meaning": "行动不便让患者难以回到自己家中生活。",
+          "source": "gn",
+          "page": 57658
+        }
+      ]
+    },
+    {
+      "title": "传染病与公共卫生",
+      "words": [
+        {
+          "id": "c1-hospital-061",
+          "word": "Gesundheitsamt",
+          "article": "das",
+          "zh": "公共卫生局",
+          "example": "Das Gesundheitsamt untersuchte mehrere Erkrankungen an derselben Schule.",
+          "meaning": "公共卫生局调查了发生在同一所学校的多起病例。",
+          "source": "gn",
+          "page": 32465
+        },
+        {
+          "id": "c1-hospital-062",
+          "word": "Ausbruch",
+          "article": "der",
+          "zh": "疫情暴发",
+          "example": "Der Ausbruch ließ sich auf eine gemeinsame Veranstaltung zurückführen.",
+          "meaning": "调查发现，这次疫情暴发可追溯到同一场活动。",
+          "source": "gn",
+          "page": 6961
+        },
+        {
+          "id": "c1-hospital-063",
+          "word": "Krankheitserreger",
+          "article": "der",
+          "zh": "病原体",
+          "example": "Der Krankheitserreger wurde in einer Wasserprobe nachgewiesen.",
+          "meaning": "在一份水样中检出了病原体。",
+          "source": "gn",
+          "page": 48155
+        },
+        {
+          "id": "c1-hospital-064",
+          "word": "Infektionskette",
+          "article": "die",
+          "zh": "感染传播链",
+          "example": "Die Infektionskette ließ sich bis zu einer privaten Feier zurückverfolgen.",
+          "meaning": "这条感染传播链可以追溯到一次私人聚会。",
+          "source": "gn",
+          "page": 40796
+        },
+        {
+          "id": "c1-hospital-065",
+          "word": "Inkubationszeit",
+          "article": "die",
+          "zh": "潜伏期",
+          "example": "Die geschätzte Inkubationszeit wurde im Bericht nachträglich korrigiert.",
+          "meaning": "报告中估算的潜伏期后来得到了修正。",
+          "source": "gn",
+          "page": 41024
+        },
+        {
+          "id": "c1-hospital-066",
+          "word": "Quarantäne",
+          "article": "die",
+          "zh": "检疫隔离",
+          "example": "Die angeordnete Quarantäne endete am Montag.",
+          "meaning": "规定的检疫隔离于周一结束。",
+          "source": "gn",
+          "page": 69506
+        },
+        {
+          "id": "c1-hospital-067",
+          "word": "Impfquote",
+          "article": "die",
+          "zh": "疫苗接种率",
+          "example": "Die Impfquote unterscheidet sich deutlich zwischen den Bezirken.",
+          "meaning": "各区的疫苗接种率差异明显。",
+          "source": "gn",
+          "page": 40523
+        },
+        {
+          "id": "c1-hospital-068",
+          "word": "Prävention",
+          "article": "die",
+          "zh": "预防工作",
+          "example": "Die kommunale Prävention richtet sich verstärkt an Jugendliche.",
+          "meaning": "当地的疾病预防工作更加关注青少年。",
+          "source": "gn",
+          "page": 68839
+        },
+        {
+          "id": "c1-hospital-069",
+          "word": "Risikogruppe",
+          "article": "die",
+          "zh": "高风险人群",
+          "example": "Die Studie erfasste jede Risikogruppe getrennt.",
+          "meaning": "研究分别统计了各个高风险人群的数据。",
+          "source": "gn",
+          "page": 72572
+        },
+        {
+          "id": "c1-hospital-070",
+          "word": "Sterblichkeit",
+          "article": "die",
+          "zh": "死亡率",
+          "example": "Die Sterblichkeit ging im Beobachtungszeitraum leicht zurück.",
+          "meaning": "观察期内死亡率略有下降。",
+          "source": "gn",
+          "page": 83681
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "新闻编辑部运作",
+      "words": [
+        {
+          "id": "c1-news-001",
+          "word": "Redaktion",
+          "article": "die",
+          "zh": "编辑部",
+          "example": "Die Redaktion entschied sich gegen eine Veröffentlichung der Bilder.",
+          "meaning": "编辑部决定不刊发这组图片。",
+          "source": "gn",
+          "page": 70825
+        },
+        {
+          "id": "c1-news-002",
+          "word": "Ressort",
+          "article": "das",
+          "zh": "新闻采编部门",
+          "example": "Das Ressort Wirtschaft übernimmt die Berichterstattung über die Fusion.",
+          "meaning": "财经部负责报道这起合并案。",
+          "source": "gn",
+          "page": 72001
+        },
+        {
+          "id": "c1-news-003",
+          "word": "Redaktionsschluss",
+          "article": "der",
+          "zh": "截稿时间",
+          "example": "Der Redaktionsschluss wurde wegen der laufenden Auszählung verschoben.",
+          "meaning": "由于计票仍在进行，截稿时间推迟了。",
+          "source": "gn",
+          "page": 70828
+        },
+        {
+          "id": "c1-news-004",
+          "word": "Chefredakteur",
+          "article": "der",
+          "zh": "总编辑",
+          "example": "Der Chefredakteur gab die überarbeitete Titelseite zum Druck frei.",
+          "meaning": "总编辑批准将修改后的头版付印。",
+          "source": "gn",
+          "page": 15952
+        },
+        {
+          "id": "c1-news-005",
+          "word": "Nachrichtenagentur",
+          "article": "die",
+          "zh": "通讯社",
+          "example": "Die Nachrichtenagentur versorgt mehrere Regionalzeitungen mit Meldungen.",
+          "meaning": "这家通讯社为多份地方报纸供稿。",
+          "source": "gn",
+          "page": 59689
+        },
+        {
+          "id": "c1-news-006",
+          "word": "Korrespondent",
+          "article": "der",
+          "zh": "驻外记者",
+          "example": "Der Korrespondent berichtete aus dem überfluteten Küstengebiet.",
+          "meaning": "驻外记者从遭洪水侵袭的沿海地区发回报道。",
+          "source": "gn",
+          "page": 47840
+        },
+        {
+          "id": "c1-news-007",
+          "word": "Pressestelle",
+          "article": "die",
+          "zh": "新闻办公室",
+          "example": "Die Pressestelle verwies auf eine bevorstehende Erklärung.",
+          "meaning": "新闻办公室表示即将发表声明。",
+          "source": "gn",
+          "page": 67992
+        },
+        {
+          "id": "c1-news-008",
+          "word": "Pressefotograf",
+          "article": "der",
+          "zh": "新闻摄影记者",
+          "example": "Der Pressefotograf hielt die Ankunft der Geretteten fest.",
+          "meaning": "新闻摄影记者记录了获救人员抵达的场景。",
+          "source": "gn",
+          "page": 67974
+        },
+        {
+          "id": "c1-news-009",
+          "word": "Herausgeber",
+          "article": "der",
+          "zh": "出版负责人",
+          "example": "Der Herausgeber kündigte eine Neuausrichtung der Wochenzeitung an.",
+          "meaning": "出版负责人宣布周报将调整定位。",
+          "source": "gn",
+          "page": 37382
+        },
+        {
+          "id": "c1-news-010",
+          "word": "Berichterstattung",
+          "article": "die",
+          "zh": "新闻报道",
+          "example": "Die laufende Berichterstattung bindet fast das gesamte Team.",
+          "meaning": "持续跟进报道几乎动用了整个团队。",
+          "source": "gn",
+          "page": 10546
+        }
+      ]
+    },
+    {
+      "title": "采访与消息来源",
+      "words": [
+        {
+          "id": "c1-news-011",
+          "word": "Recherche",
+          "article": "die",
+          "zh": "调查采编",
+          "example": "Die monatelange Recherche führte die Reporterin bis nach Helsinki.",
+          "meaning": "长达数月的调查让这名记者一路追查到了赫尔辛基。",
+          "source": "gn",
+          "page": 70659
+        },
+        {
+          "id": "c1-news-012",
+          "word": "Informant",
+          "article": "der",
+          "zh": "消息提供者",
+          "example": "Der Informant bestand auf einem Treffen ohne Kamera.",
+          "meaning": "消息提供者坚持在没有摄像机的情况下会面。",
+          "source": "gn",
+          "page": 40846
+        },
+        {
+          "id": "c1-news-013",
+          "word": "Quelle",
+          "article": "die",
+          "zh": "消息来源",
+          "example": "Die zweite Quelle bestätigte den Zeitpunkt unabhängig von der ersten.",
+          "meaning": "第二个消息来源独立证实了事发时间。",
+          "source": "gn",
+          "page": 69591
+        },
+        {
+          "id": "c1-news-014",
+          "word": "Augenzeuge",
+          "article": "der",
+          "zh": "目击者",
+          "example": "Der Augenzeuge schilderte den Einsturz aus nächster Nähe.",
+          "meaning": "目击者描述了自己近距离看到的坍塌过程。",
+          "source": "gn",
+          "page": 6847
+        },
+        {
+          "id": "c1-news-015",
+          "word": "Pressekonferenz",
+          "article": "die",
+          "zh": "记者会",
+          "example": "Die kurzfristig einberufene Pressekonferenz endete ohne Fragerunde.",
+          "meaning": "这场临时召开的记者会没有安排提问环节就结束了。",
+          "source": "gn",
+          "page": 67979
+        },
+        {
+          "id": "c1-news-016",
+          "word": "Mitschnitt",
+          "article": "der",
+          "zh": "现场录音或录像",
+          "example": "Der Mitschnitt des Gesprächs liegt der Redaktion vollständig vor.",
+          "meaning": "编辑部掌握了这次谈话的完整录音。",
+          "source": "gn",
+          "page": 57397
+        },
+        {
+          "id": "c1-news-017",
+          "word": "Hintergrundinformation",
+          "article": "die",
+          "zh": "背景资料",
+          "example": "Die zusätzliche Hintergrundinformation stammt aus einem internen Rundschreiben.",
+          "meaning": "这条补充背景资料来自一份内部通报。",
+          "source": "gn",
+          "page": 38082
+        },
+        {
+          "id": "c1-news-018",
+          "word": "Bildmaterial",
+          "article": "das",
+          "zh": "影像资料",
+          "example": "Das unveröffentlichte Bildmaterial zeigt die ersten Minuten nach dem Unfall.",
+          "meaning": "尚未公开的影像记录了事故发生后的最初几分钟。",
+          "source": "gn",
+          "page": 11736
+        },
+        {
+          "id": "c1-news-019",
+          "word": "Anonymität",
+          "article": "die",
+          "zh": "匿名状态",
+          "example": "Die Anonymität der befragten Person blieb gewahrt.",
+          "meaning": "受访者的身份没有被公开。",
+          "source": "gn",
+          "page": 4559
+        },
+        {
+          "id": "c1-news-020",
+          "word": "Stellungnahme",
+          "article": "die",
+          "zh": "正式回应",
+          "example": "Die schriftliche Stellungnahme traf kurz vor Sendebeginn ein.",
+          "meaning": "书面回应在节目开播前不久送达。",
+          "source": "gn",
+          "page": 83596
+        }
+      ]
+    },
+    {
+      "title": "事实核查与更正",
+      "words": [
+        {
+          "id": "c1-news-021",
+          "word": "Faktencheck",
+          "article": "der",
+          "zh": "事实核查",
+          "example": "Der Faktencheck deckte einen Fehler in der Zeitangabe auf.",
+          "meaning": "事实核查发现时间标注有误。",
+          "source": "gn",
+          "page": 25040
+        },
+        {
+          "id": "c1-news-022",
+          "word": "Echtheit",
+          "article": "die",
+          "zh": "真实性",
+          "example": "Die Echtheit des Videos ließ sich anhand älterer Aufnahmen prüfen.",
+          "meaning": "通过早期影像可以核查这段视频的真伪。",
+          "source": "gn",
+          "page": 20722
+        },
+        {
+          "id": "c1-news-023",
+          "word": "Indiz",
+          "article": "das",
+          "zh": "间接证据",
+          "example": "Das auffällige Straßenschild lieferte ein erstes Indiz für den Aufnahmeort.",
+          "meaning": "醒目的路牌为判断拍摄地点提供了第一条线索。",
+          "source": "gn",
+          "page": 40682
+        },
+        {
+          "id": "c1-news-024",
+          "word": "Plausibilität",
+          "article": "die",
+          "zh": "合理可信程度",
+          "example": "Die Plausibilität der Zahlen wurde anhand der Vorjahresdaten beurteilt.",
+          "meaning": "编辑依据上年度数据判断这些数字是否合理。",
+          "source": "gn",
+          "page": 66921
+        },
+        {
+          "id": "c1-news-025",
+          "word": "Falschmeldung",
+          "article": "die",
+          "zh": "错误报道",
+          "example": "Die Falschmeldung verbreitete sich schneller als ihre Korrektur.",
+          "meaning": "错误报道的传播速度快于更正消息。",
+          "source": "gn",
+          "page": 25125
+        },
+        {
+          "id": "c1-news-026",
+          "word": "Dementi",
+          "article": "das",
+          "zh": "正式否认",
+          "example": "Das Dementi des Ministeriums bezog sich nur auf den letzten Absatz.",
+          "meaning": "该部门的否认声明只针对最后一段。",
+          "source": "gn",
+          "page": 17873
+        },
+        {
+          "id": "c1-news-027",
+          "word": "Fälschung",
+          "article": "die",
+          "zh": "伪造品",
+          "example": "Die vermeintliche Urkunde erwies sich als Fälschung.",
+          "meaning": "那份所谓的证书被证实是伪造品。",
+          "source": "gn",
+          "page": 29520
+        },
+        {
+          "id": "c1-news-028",
+          "word": "Gegendarstellung",
+          "article": "die",
+          "zh": "当事方反驳声明",
+          "example": "Die Gegendarstellung erschien an derselben Stelle wie der ursprüngliche Bericht.",
+          "meaning": "当事方的反驳声明刊登在原报道所在的同一位置。",
+          "source": "gn",
+          "page": 30774
+        },
+        {
+          "id": "c1-news-029",
+          "word": "Glaubwürdigkeit",
+          "article": "die",
+          "zh": "公信力",
+          "example": "Die Glaubwürdigkeit des Senders litt unter den wiederholten Fehlern.",
+          "meaning": "一再出错损害了这家电视台的公信力。",
+          "source": "gn",
+          "page": 33102
+        },
+        {
+          "id": "c1-news-030",
+          "word": "Berichtigung",
+          "article": "die",
+          "zh": "更正启事",
+          "example": "Die Berichtigung nennt ausdrücklich beide verwechselten Orte.",
+          "meaning": "更正启事明确列出了被混淆的两个地点。",
+          "source": "gn",
+          "page": 10547
+        }
+      ]
+    },
+    {
+      "title": "版面与报道体裁",
+      "words": [
+        {
+          "id": "c1-news-031",
+          "word": "Eilmeldung",
+          "article": "die",
+          "zh": "快讯",
+          "example": "Die Eilmeldung ging wenige Sekunden nach der Entscheidung ein.",
+          "meaning": "决定作出几秒钟后，快讯就传来了。",
+          "source": "gn",
+          "page": 21219
+        },
+        {
+          "id": "c1-news-032",
+          "word": "Aufmacher",
+          "article": "der",
+          "zh": "头条报道",
+          "example": "Der Aufmacher der Sonntagsausgabe widmet sich der Wohnungsnot.",
+          "meaning": "周日版的头条聚焦住房短缺问题。",
+          "source": "gn",
+          "page": 6648
+        },
+        {
+          "id": "c1-news-033",
+          "word": "Schlagzeile",
+          "article": "die",
+          "zh": "新闻标题",
+          "example": "Die zugespitzte Schlagzeile weckte falsche Erwartungen.",
+          "meaning": "刻意夸张的标题让读者产生了错误预期。",
+          "source": "gn",
+          "page": 75934
+        },
+        {
+          "id": "c1-news-034",
+          "word": "Titelseite",
+          "article": "die",
+          "zh": "头版",
+          "example": "Die Titelseite zeigt eine Luftaufnahme des zerstörten Hafens.",
+          "meaning": "头版刊登了受损港口的航拍照片。",
+          "source": "gn",
+          "page": 88179
+        },
+        {
+          "id": "c1-news-035",
+          "word": "Leitartikel",
+          "article": "der",
+          "zh": "社论",
+          "example": "Der Leitartikel fordert einen offenen Umgang mit den Versäumnissen.",
+          "meaning": "社论呼吁坦诚面对工作中的疏漏。",
+          "source": "gn",
+          "page": 51841
+        },
+        {
+          "id": "c1-news-036",
+          "word": "Reportage",
+          "article": "die",
+          "zh": "现场特写",
+          "example": "Die Reportage begleitet eine Fischerfamilie durch den Winter.",
+          "meaning": "这篇特写跟踪记录了一个渔民家庭如何度过冬天。",
+          "source": "gn",
+          "page": 71813
+        },
+        {
+          "id": "c1-news-037",
+          "word": "Kolumne",
+          "article": "die",
+          "zh": "专栏",
+          "example": "Die wöchentliche Kolumne greift Fragen aus der Leserschaft auf.",
+          "meaning": "这个每周专栏回应读者提出的问题。",
+          "source": "gn",
+          "page": 46843
+        },
+        {
+          "id": "c1-news-038",
+          "word": "Dossier",
+          "article": "das",
+          "zh": "专题资料汇编",
+          "example": "Das Dossier bündelt die wichtigsten Recherchen zur Wasserknappheit.",
+          "meaning": "这份专题资料汇集了有关水资源短缺的主要调查成果。",
+          "source": "gn",
+          "page": 19452
+        },
+        {
+          "id": "c1-news-039",
+          "word": "Sonderausgabe",
+          "article": "die",
+          "zh": "特刊",
+          "example": "Die Sonderausgabe war bereits am Mittag vergriffen.",
+          "meaning": "特刊到中午就售罄了。",
+          "source": "gn",
+          "page": 80689
+        },
+        {
+          "id": "c1-news-040",
+          "word": "Pressemitteilung",
+          "article": "die",
+          "zh": "新闻通稿",
+          "example": "Die Pressemitteilung enthielt noch keine Angaben zur Schadenshöhe.",
+          "meaning": "新闻通稿尚未说明损失金额。",
+          "source": "gn",
+          "page": 67983
+        }
+      ]
+    },
+    {
+      "title": "广播与电视播出",
+      "words": [
+        {
+          "id": "c1-news-041",
+          "word": "Rundfunk",
+          "article": "der",
+          "zh": "广播电视",
+          "example": "Der öffentlich-rechtliche Rundfunk übertrug die Gedenkfeier live.",
+          "meaning": "公共广播电视机构直播了纪念仪式。",
+          "source": "gn",
+          "page": 73333
+        },
+        {
+          "id": "c1-news-042",
+          "word": "Sendezeit",
+          "article": "die",
+          "zh": "播出时长",
+          "example": "Die verfügbare Sendezeit reichte nur für zwei Interviews.",
+          "meaning": "可用的播出时长只够安排两段访谈。",
+          "source": "gn",
+          "page": 79047
+        },
+        {
+          "id": "c1-news-043",
+          "word": "Hörfunk",
+          "article": "der",
+          "zh": "广播电台",
+          "example": "Der regionale Hörfunk meldete die Straßensperren zuerst.",
+          "meaning": "当地广播电台最先报道了道路封闭的消息。",
+          "source": "gn",
+          "page": 39993
+        },
+        {
+          "id": "c1-news-044",
+          "word": "Liveübertragung",
+          "article": "die",
+          "zh": "现场直播",
+          "example": "Die Liveübertragung brach wegen eines Stromausfalls ab.",
+          "meaning": "停电导致现场直播中断。",
+          "source": "gn",
+          "page": 52868
+        },
+        {
+          "id": "c1-news-045",
+          "word": "Nachrichtensprecher",
+          "article": "der",
+          "zh": "新闻播音员",
+          "example": "Der Nachrichtensprecher korrigierte die Zahl noch während der Sendung.",
+          "meaning": "新闻播音员在节目结束前就更正了这个数字。",
+          "source": "gn",
+          "page": 59696
+        },
+        {
+          "id": "c1-news-046",
+          "word": "Einblendung",
+          "article": "die",
+          "zh": "画面叠加信息",
+          "example": "Die Einblendung zeigte versehentlich den Namen des Vorgängers.",
+          "meaning": "屏幕字幕误打出了前任的名字。",
+          "source": "gn",
+          "page": 21277
+        },
+        {
+          "id": "c1-news-047",
+          "word": "Moderation",
+          "article": "die",
+          "zh": "节目主持",
+          "example": "Die Moderation der Sondersendung übernahm eine erfahrene Reporterin.",
+          "meaning": "特别节目由一位资深女记者主持。",
+          "source": "gn",
+          "page": 57713
+        },
+        {
+          "id": "c1-news-048",
+          "word": "Ausstrahlung",
+          "article": "die",
+          "zh": "播出",
+          "example": "Die erste Ausstrahlung fiel mit dem Jahrestag der Rettung zusammen.",
+          "meaning": "节目首播恰逢救援行动周年纪念日。",
+          "source": "gn",
+          "page": 7256
+        },
+        {
+          "id": "c1-news-049",
+          "word": "Einschaltquote",
+          "article": "die",
+          "zh": "收视率",
+          "example": "Die Einschaltquote stieg während des Interviews deutlich an.",
+          "meaning": "访谈期间收视率明显上升。",
+          "source": "gn",
+          "page": 21536
+        },
+        {
+          "id": "c1-news-050",
+          "word": "Schalte",
+          "article": "die",
+          "zh": "现场连线",
+          "example": "Die Schalte ins Ausland kam erst beim zweiten Versuch zustande.",
+          "meaning": "与国外现场的连线在第二次尝试时才接通。",
+          "source": "gn",
+          "page": 75035
+        }
+      ]
+    },
+    {
+      "title": "民意调查与反响",
+      "words": [
+        {
+          "id": "c1-news-051",
+          "word": "Meinungsbildung",
+          "article": "die",
+          "zh": "意见形成",
+          "example": "Die öffentliche Meinungsbildung wird auch von lokalen Medien geprägt.",
+          "meaning": "地方媒体也会影响公众意见的形成。",
+          "source": "gn",
+          "page": 55915
+        },
+        {
+          "id": "c1-news-052",
+          "word": "Meinungsumfrage",
+          "article": "die",
+          "zh": "民意调查",
+          "example": "Die jüngste Meinungsumfrage erfasst erstmals auch Jugendliche ab sechzehn.",
+          "meaning": "最新民调首次将年满十六岁的青少年纳入调查。",
+          "source": "gn",
+          "page": 55925
+        },
+        {
+          "id": "c1-news-053",
+          "word": "Meinungsforschung",
+          "article": "die",
+          "zh": "民意研究",
+          "example": "Die digitale Meinungsforschung erreicht bestimmte Altersgruppen nur schwer.",
+          "meaning": "通过数字渠道开展的民意研究很难覆盖某些年龄群体。",
+          "source": "gn",
+          "page": 55919
+        },
+        {
+          "id": "c1-news-054",
+          "word": "Repräsentativität",
+          "article": "die",
+          "zh": "代表性",
+          "example": "Die geringe Beteiligung schränkt die Repräsentativität der Umfrage ein.",
+          "meaning": "参与率低限制了调查的代表性。",
+          "source": "gn",
+          "page": 71833
+        },
+        {
+          "id": "c1-news-055",
+          "word": "Zustimmung",
+          "article": "die",
+          "zh": "赞同",
+          "example": "Die Zustimmung zum Vorhaben fiel auf dem Land geringer aus.",
+          "meaning": "在农村地区，这项计划获得的支持较少。",
+          "source": "gn",
+          "page": 100511
+        },
+        {
+          "id": "c1-news-056",
+          "word": "Resonanz",
+          "article": "die",
+          "zh": "社会反响",
+          "example": "Die Resonanz auf den Spendenaufruf übertraf alle Erwartungen.",
+          "meaning": "募捐呼吁引发的反响超出了所有预期。",
+          "source": "gn",
+          "page": 71983
+        },
+        {
+          "id": "c1-news-057",
+          "word": "Empörung",
+          "article": "die",
+          "zh": "愤慨",
+          "example": "Die Empörung richtete sich vor allem gegen die Bildauswahl.",
+          "meaning": "公众主要对报道所选用的图片感到愤慨。",
+          "source": "gn",
+          "page": 22502
+        },
+        {
+          "id": "c1-news-058",
+          "word": "Leserbrief",
+          "article": "der",
+          "zh": "读者来信",
+          "example": "Der Leserbrief widersprach der Darstellung des Unfalls.",
+          "meaning": "这封读者来信对报道中事故经过的描述提出了异议。",
+          "source": "gn",
+          "page": 52058
+        },
+        {
+          "id": "c1-news-059",
+          "word": "Kontroverse",
+          "article": "die",
+          "zh": "争议",
+          "example": "Die Kontroverse um das Interview hielt wochenlang an.",
+          "meaning": "围绕这次访谈的争议持续了数周。",
+          "source": "gn",
+          "page": 47510
+        },
+        {
+          "id": "c1-news-060",
+          "word": "Wahrnehmung",
+          "article": "die",
+          "zh": "认知",
+          "example": "Die öffentliche Wahrnehmung wich erheblich von den Messdaten ab.",
+          "meaning": "公众的认知与测得的数据相差甚远。",
+          "source": "gn",
+          "page": 94813
+        }
+      ]
+    },
+    {
+      "title": "新闻自由与报道责任",
+      "words": [
+        {
+          "id": "c1-news-061",
+          "word": "Pressefreiheit",
+          "article": "die",
+          "zh": "新闻自由",
+          "example": "Die Pressefreiheit gerät durch die Schließung unabhängiger Redaktionen unter Druck.",
+          "meaning": "独立编辑部接连关闭，新闻自由面临压力。",
+          "source": "gn",
+          "page": 67976
+        },
+        {
+          "id": "c1-news-062",
+          "word": "Quellenschutz",
+          "article": "der",
+          "zh": "消息来源保护",
+          "example": "Der Quellenschutz stand bei der internen Beratung im Mittelpunkt.",
+          "meaning": "内部讨论的重点是保护消息来源。",
+          "source": "gn",
+          "page": 69596
+        },
+        {
+          "id": "c1-news-063",
+          "word": "Zensur",
+          "article": "die",
+          "zh": "审查制度",
+          "example": "Die staatliche Zensur verhinderte den Abdruck des Interviews.",
+          "meaning": "政府审查使这次访谈未能刊登。",
+          "source": "gn",
+          "page": 99454
+        },
+        {
+          "id": "c1-news-064",
+          "word": "Persönlichkeitsrecht",
+          "article": "das",
+          "zh": "人格权",
+          "example": "Das Persönlichkeitsrecht der Betroffenen spielte bei der Bildauswahl eine wichtige Rolle.",
+          "meaning": "选择照片时，当事人的人格权是重要考量。",
+          "source": "gn",
+          "page": 65571
+        },
+        {
+          "id": "c1-news-065",
+          "word": "Vorverurteilung",
+          "article": "die",
+          "zh": "未审先判",
+          "example": "Die Redaktion warnte vor einer öffentlichen Vorverurteilung des Verdächtigen.",
+          "meaning": "编辑部提醒公众不要对嫌疑人未审先判。",
+          "source": "gn",
+          "page": 94289
+        },
+        {
+          "id": "c1-news-066",
+          "word": "Objektivität",
+          "article": "die",
+          "zh": "客观性",
+          "example": "Die enge Verbindung zum Veranstalter ließ Zweifel an der Objektivität aufkommen.",
+          "meaning": "与主办方的密切关系让人对报道的客观性产生疑虑。",
+          "source": "gn",
+          "page": 62518
+        },
+        {
+          "id": "c1-news-067",
+          "word": "Einflussnahme",
+          "article": "die",
+          "zh": "施加影响",
+          "example": "Die politische Einflussnahme auf den Sender wurde erst Jahre später bekannt.",
+          "meaning": "多年以后，外界才得知这家电视台曾受政治干预。",
+          "source": "gn",
+          "page": 21337
+        },
+        {
+          "id": "c1-news-068",
+          "word": "Verzerrung",
+          "article": "die",
+          "zh": "歪曲失真",
+          "example": "Die einseitige Auswahl der Zitate führte zu einer Verzerrung des Gesamtbildes.",
+          "meaning": "片面选取引语导致整体情况失真。",
+          "source": "gn",
+          "page": 93140
+        },
+        {
+          "id": "c1-news-069",
+          "word": "Desinformation",
+          "article": "die",
+          "zh": "蓄意散布的虚假信息",
+          "example": "Die gezielte Desinformation erschwerte die Suche nach verlässlichen Angaben.",
+          "meaning": "有人蓄意散布虚假信息，让寻找可靠资料变得更困难。",
+          "source": "gn",
+          "page": 18104
+        },
+        {
+          "id": "c1-news-070",
+          "word": "Unschuldsvermutung",
+          "article": "die",
+          "zh": "无罪推定",
+          "example": "Die Moderatorin erinnerte in der Diskussion an die Unschuldsvermutung.",
+          "meaning": "主持人在讨论中提醒大家注意无罪推定原则。",
+          "source": "gn",
+          "page": 90999
+        }
+      ]
+    }
+  ]
+}

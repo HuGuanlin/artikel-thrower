@@ -1,0 +1,4004 @@
+{
+  "park": [
+    {
+      "title": "听证与请愿",
+      "words": [
+        {
+          "id": "c2-park-001",
+          "word": "Anhörung",
+          "article": "die",
+          "zh": "听证会",
+          "example": "Bei der Anhörung kam erstmals der Platzwart zu Wort.",
+          "meaning": "场地管理员在听证会上首次获得了发言机会。",
+          "source": "gn",
+          "page": 4392
+        },
+        {
+          "id": "c2-park-002",
+          "word": "Bürgerinitiative",
+          "article": "die",
+          "zh": "市民自发团体",
+          "example": "Eine Bürgerinitiative setzt sich für den Erhalt der Laube ein.",
+          "meaning": "一个市民自发团体正争取保留那座凉亭。",
+          "source": "gn",
+          "page": 15275
+        },
+        {
+          "id": "c2-park-003",
+          "word": "Petition",
+          "article": "die",
+          "zh": "请愿书",
+          "example": "Die Petition richtet sich gegen die nächtliche Schließung des Parks.",
+          "meaning": "这份请愿书反对夜间关闭公园。",
+          "source": "gn",
+          "page": 65662
+        },
+        {
+          "id": "c2-park-004",
+          "word": "Eingabe",
+          "article": "die",
+          "zh": "书面陈情",
+          "example": "Der Bezirksrat verwies die Eingabe an den Bauausschuss.",
+          "meaning": "区议会将这份书面陈情转交给了建设委员会。",
+          "source": "gn",
+          "page": 21351
+        },
+        {
+          "id": "c2-park-005",
+          "word": "Fürsprecher",
+          "article": "der",
+          "zh": "支持者",
+          "example": "Im Bürgermeister fand der Jugendtreff einen einflussreichen Fürsprecher.",
+          "meaning": "青少年活动中心在市长身上找到了一位有影响力的支持者。",
+          "source": "gn",
+          "page": 29745
+        },
+        {
+          "id": "c2-park-006",
+          "word": "Einwendung",
+          "article": "die",
+          "zh": "正式异议",
+          "example": "Gegen die geplante Zufahrt erhob die Schule eine schriftliche Einwendung.",
+          "meaning": "学校就拟建的出入口提出了书面异议。",
+          "source": "gn",
+          "page": 21667
+        },
+        {
+          "id": "c2-park-007",
+          "word": "Wortmeldung",
+          "article": "die",
+          "zh": "发言请求",
+          "example": "Die Moderatorin nahm noch eine letzte Wortmeldung aus dem Publikum an.",
+          "meaning": "主持人又接受了现场观众的最后一次发言请求。",
+          "source": "gn",
+          "page": 98095
+        },
+        {
+          "id": "c2-park-008",
+          "word": "Öffentlichkeit",
+          "article": "die",
+          "zh": "公众",
+          "example": "Der Entwurf ist der Öffentlichkeit bislang nur in Auszügen zugänglich.",
+          "meaning": "公众目前只能查阅这份草案的部分内容。",
+          "source": "gn",
+          "page": 102015
+        },
+        {
+          "id": "c2-park-009",
+          "word": "Interessenvertretung",
+          "article": "die",
+          "zh": "利益代表组织",
+          "example": "Als Interessenvertretung der Pächter fordert der Verein einen Sitz im Beirat.",
+          "meaning": "该协会代表承租人的利益，要求在咨询委员会中拥有一席之地。",
+          "source": "gn",
+          "page": 41346
+        },
+        {
+          "id": "c2-park-010",
+          "word": "Vertrauensperson",
+          "article": "die",
+          "zh": "受信任的代表",
+          "example": "Die Anlieger bestimmten eine Vertrauensperson für die Gespräche mit der Stadt.",
+          "meaning": "沿街业主推选了一位信任的代表与市政府协商。",
+          "source": "gn",
+          "page": 93011
+        }
+      ]
+    },
+    {
+      "title": "改造与保护",
+      "words": [
+        {
+          "id": "c2-park-011",
+          "word": "Umgestaltung",
+          "article": "die",
+          "zh": "重新规划改造",
+          "example": "Für die Umgestaltung des Platzes liegen drei konkurrierende Entwürfe vor.",
+          "meaning": "广场改造现有三份相互竞争的方案。",
+          "source": "gn",
+          "page": 90493
+        },
+        {
+          "id": "c2-park-012",
+          "word": "Areal",
+          "article": "das",
+          "zh": "地块",
+          "example": "Das Areal hinter der Orangerie soll der Stadt zufallen.",
+          "meaning": "暖房后面的地块拟划归市政府所有。",
+          "source": "gn",
+          "page": 5621
+        },
+        {
+          "id": "c2-park-013",
+          "word": "Bauvorhaben",
+          "article": "das",
+          "zh": "建设项目",
+          "example": "Das Bauvorhaben steht und fällt mit der Finanzierung der Zufahrt.",
+          "meaning": "出入口的建设资金能否落实，决定着整个建设项目的成败。",
+          "source": "gn",
+          "page": 9591
+        },
+        {
+          "id": "c2-park-014",
+          "word": "Parzelle",
+          "article": "die",
+          "zh": "划分出的小块土地",
+          "example": "Eine schmale Parzelle trennt die Liegewiese vom Ufer.",
+          "meaning": "一小条划分出来的地块隔开了休憩草坪和岸边。",
+          "source": "gn",
+          "page": 64866
+        },
+        {
+          "id": "c2-park-015",
+          "word": "Bausubstanz",
+          "article": "die",
+          "zh": "建筑现存结构",
+          "example": "Die Bausubstanz des Pavillons ist besser erhalten als vermutet.",
+          "meaning": "亭子的现存结构保存得比预想中好。",
+          "source": "gn",
+          "page": 9578
+        },
+        {
+          "id": "c2-park-016",
+          "word": "Baudenkmal",
+          "article": "das",
+          "zh": "受保护的历史建筑",
+          "example": "Die alte Trinkhalle gilt als Baudenkmal von überregionaler Bedeutung.",
+          "meaning": "这座老饮泉厅被视为具有跨地区影响的历史建筑。",
+          "source": "gn",
+          "page": 9351
+        },
+        {
+          "id": "c2-park-017",
+          "word": "Denkmalschutz",
+          "article": "der",
+          "zh": "文物古迹保护",
+          "example": "Selbst die schmiedeeiserne Einfassung steht unter Denkmalschutz.",
+          "meaning": "连这圈锻铁围栏也被列入了文物保护范围。",
+          "source": "gn",
+          "page": 17967
+        },
+        {
+          "id": "c2-park-018",
+          "word": "Einfriedung",
+          "article": "die",
+          "zh": "围挡设施",
+          "example": "Anstelle der Mauer ist eine niedrige Einfriedung aus Weidengeflecht vorgesehen.",
+          "meaning": "方案拟用低矮的柳编围栏取代围墙。",
+          "source": "gn",
+          "page": 21339
+        },
+        {
+          "id": "c2-park-019",
+          "word": "Trägerschaft",
+          "article": "die",
+          "zh": "主办管理责任",
+          "example": "Die Trägerschaft für den Gemeinschaftsgarten übernimmt ein gemeinnütziger Verein.",
+          "meaning": "一家公益协会将接管社区花园的运营。",
+          "source": "gn",
+          "page": 89687
+        },
+        {
+          "id": "c2-park-020",
+          "word": "Satzung",
+          "article": "die",
+          "zh": "地方规章",
+          "example": "Die Stadt regelt die Nutzung der Grillplätze durch eine eigene Satzung.",
+          "meaning": "市政府专门制定了一项地方规章，规范烧烤区的使用。",
+          "source": "gn",
+          "page": 74695
+        }
+      ]
+    },
+    {
+      "title": "空间归谁使用",
+      "words": [
+        {
+          "id": "c2-park-021",
+          "word": "Anlieger",
+          "article": "der",
+          "zh": "毗邻地块的业主或住户",
+          "example": "Als unmittelbarer Anlieger beansprucht der Verein eine eigene Zufahrt.",
+          "meaning": "该协会的用地紧邻公园，因此要求设置专用出入口。",
+          "source": "gn",
+          "page": 4488
+        },
+        {
+          "id": "c2-park-022",
+          "word": "Durchlässigkeit",
+          "article": "die",
+          "zh": "通行的连贯性",
+          "example": "Die Durchlässigkeit des Viertels für Fußgänger bliebe trotz der Einfriedung gewahrt.",
+          "meaning": "即使围起栅栏，行人仍能顺畅穿行这一街区。",
+          "source": "gn",
+          "page": 20189
+        },
+        {
+          "id": "c2-park-023",
+          "word": "Belang",
+          "article": "der",
+          "zh": "须顾及的利益",
+          "example": "Das Ruhebedürfnis der Nachbarn ist ein berechtigter Belang.",
+          "meaning": "邻居安静休息的需求是一项应当顾及的正当利益。",
+          "source": "gn",
+          "page": 10161
+        },
+        {
+          "id": "c2-park-024",
+          "word": "Entwertung",
+          "article": "die",
+          "zh": "价值贬损",
+          "example": "Die befürchtete Entwertung der Grundstücke ist bislang durch keine Erhebung belegt.",
+          "meaning": "目前尚无任何调查证实人们担忧的地块贬值。",
+          "source": "gn",
+          "page": 22971
+        },
+        {
+          "id": "c2-park-025",
+          "word": "Gemeinsinn",
+          "article": "der",
+          "zh": "公共精神",
+          "example": "Den Platz auch anderen zu überlassen, sei eine Frage des Gemeinsinns, hieß es im Rat.",
+          "meaning": "议会里有人说，愿意把场地也让给他人使用，体现的是公共精神。",
+          "source": "gn",
+          "page": 31382
+        },
+        {
+          "id": "c2-park-026",
+          "word": "Lärmemission",
+          "article": "die",
+          "zh": "噪声排放",
+          "example": "Die Lärmemission der Bühne ließ sich durch eine veränderte Ausrichtung spürbar senken.",
+          "meaning": "调整舞台朝向明显降低了向外传播的噪声。",
+          "source": "gn",
+          "page": 53673
+        },
+        {
+          "id": "c2-park-027",
+          "word": "Aneignung",
+          "article": "die",
+          "zh": "占为己用",
+          "example": "Die dauerhafte Belegung der Bänke kommt einer privaten Aneignung öffentlichen Raums gleich.",
+          "meaning": "长期占据这些长椅，等同于将公共空间据为己有。",
+          "source": "gn",
+          "page": 4158
+        },
+        {
+          "id": "c2-park-028",
+          "word": "Ausgrenzung",
+          "article": "die",
+          "zh": "排斥",
+          "example": "Der Jugendrat warnt vor einer schleichenden Ausgrenzung der Skater.",
+          "meaning": "青年议会警告说，滑板爱好者正逐渐受到排斥。",
+          "source": "gn",
+          "page": 7046
+        },
+        {
+          "id": "c2-park-029",
+          "word": "Gentrifizierung",
+          "article": "die",
+          "zh": "街区绅士化",
+          "example": "Die Initiative warnt davor, dass die Aufwertung des Parks der Gentrifizierung Vorschub leisten könnte.",
+          "meaning": "居民团体警告说，公园升级可能加速街区绅士化。",
+          "source": "gn",
+          "page": 31610
+        },
+        {
+          "id": "c2-park-030",
+          "word": "Teilhabe",
+          "article": "die",
+          "zh": "参与并共享权益",
+          "example": "Freier Eintritt erleichtert die kulturelle Teilhabe von Familien mit wenig Geld.",
+          "meaning": "免费入场让经济拮据的家庭更容易参与文化活动。",
+          "source": "gn",
+          "page": 86984
+        }
+      ]
+    },
+    {
+      "title": "交锋与反驳",
+      "words": [
+        {
+          "id": "c2-park-031",
+          "word": "Polemik",
+          "article": "die",
+          "zh": "尖锐抨击",
+          "example": "Mit seiner Polemik gegen den Verein überging der Stadtrat die eigentliche Kostenfrage.",
+          "meaning": "那位市议员一味猛烈抨击该协会，绕开了真正的费用问题。",
+          "source": "gn",
+          "page": 67185
+        },
+        {
+          "id": "c2-park-032",
+          "word": "Anmaßung",
+          "article": "die",
+          "zh": "僭越",
+          "example": "Die Anwohner empfanden es als Anmaßung, dass man in ihrem Namen Zustimmung signalisiert hatte.",
+          "meaning": "有人以居民的名义表示赞同，居民认为这是僭越。",
+          "source": "gn",
+          "page": 4493
+        },
+        {
+          "id": "c2-park-033",
+          "word": "Replik",
+          "article": "die",
+          "zh": "回驳",
+          "example": "In ihrer Replik legte die Sprecherin den Widerspruch zwischen Anspruch und Umsetzung offen.",
+          "meaning": "发言人在回驳中揭示了愿景与实际执行之间的矛盾。",
+          "source": "gn",
+          "page": 71809
+        },
+        {
+          "id": "c2-park-034",
+          "word": "Entgegnung",
+          "article": "die",
+          "zh": "回应反驳",
+          "example": "In ihrer Entgegnung berief sich die Architektin auf frühere Ratsbeschlüsse.",
+          "meaning": "建筑师在回应反驳时援引了市议会先前的决议。",
+          "source": "gn",
+          "page": 22812
+        },
+        {
+          "id": "c2-park-035",
+          "word": "Widerlegung",
+          "article": "die",
+          "zh": "驳倒论点",
+          "example": "Zur Widerlegung der Behauptung genügte ein Blick in die alten Pachtverträge.",
+          "meaning": "只要翻看一下旧租约，就能驳倒这一说法。",
+          "source": "gn",
+          "page": 96958
+        },
+        {
+          "id": "c2-park-036",
+          "word": "Trugschluss",
+          "article": "der",
+          "zh": "错误推论",
+          "example": "Es wäre ein Trugschluss, aus leeren Bänken auf mangelnden Bedarf zu schließen.",
+          "meaning": "看到长椅空着就断定需求不足，这种推论站不住脚。",
+          "source": "gn",
+          "page": 89634
+        },
+        {
+          "id": "c2-park-037",
+          "word": "Scheinargument",
+          "article": "das",
+          "zh": "貌似有理的论据",
+          "example": "Die angebliche Zeitnot entpuppte sich als Scheinargument.",
+          "meaning": "所谓的时间紧迫，竟只是个貌似有理的借口。",
+          "source": "gn",
+          "page": 75312
+        },
+        {
+          "id": "c2-park-038",
+          "word": "Dilemma",
+          "article": "das",
+          "zh": "两难处境",
+          "example": "Der Rat steckt in einem Dilemma zwischen freiem Zugang und nächtlicher Sicherheit.",
+          "meaning": "市议会在自由出入和夜间安全之间陷入了两难。",
+          "source": "gn",
+          "page": 18667
+        },
+        {
+          "id": "c2-park-039",
+          "word": "Interessenlage",
+          "article": "die",
+          "zh": "利益诉求格局",
+          "example": "Die Interessenlage der Vereine hat sich seit der Fusion grundlegend gewandelt.",
+          "meaning": "合并以来，各协会的利益诉求格局有了根本变化。",
+          "source": "gn",
+          "page": 41334
+        },
+        {
+          "id": "c2-park-040",
+          "word": "Fehlschluss",
+          "article": "der",
+          "zh": "逻辑谬误",
+          "example": "Der Fehlschluss liegt darin, Schweigen mit Zustimmung gleichzusetzen.",
+          "meaning": "这一逻辑谬误在于把沉默等同于赞同。",
+          "source": "gn",
+          "page": 25635
+        }
+      ]
+    },
+    {
+      "title": "决策的正当性",
+      "words": [
+        {
+          "id": "c2-park-041",
+          "word": "Präzedenzfall",
+          "article": "der",
+          "zh": "可供援引的先例",
+          "example": "Mit der Ausnahme für das Café würde die Stadt einen Präzedenzfall schaffen.",
+          "meaning": "若给咖啡馆开这个特例，市政府就会立下先例。",
+          "source": "gn",
+          "page": 68848
+        },
+        {
+          "id": "c2-park-042",
+          "word": "Willkür",
+          "article": "die",
+          "zh": "恣意行事",
+          "example": "Ohne nachvollziehbare Kriterien gerät die Platzvergabe in den Verdacht der Willkür.",
+          "meaning": "缺少有理可循的标准，场地分配就会有随意之嫌。",
+          "source": "gn",
+          "page": 97236
+        },
+        {
+          "id": "c2-park-043",
+          "word": "Legitimation",
+          "article": "die",
+          "zh": "正当性依据",
+          "example": "Dem privaten Betreiber fehlt die demokratische Legitimation für einen solchen Eingriff.",
+          "meaning": "私人运营方采取这种干预措施缺乏民主授权。",
+          "source": "gn",
+          "page": 51495
+        },
+        {
+          "id": "c2-park-044",
+          "word": "Interessenkonflikt",
+          "article": "der",
+          "zh": "利益冲突",
+          "example": "Der Doppelrolle als Gutachter und Pächter wohnt ein Interessenkonflikt inne.",
+          "meaning": "兼任评估人和承租人，本身就存在利益冲突。",
+          "source": "gn",
+          "page": 41333
+        },
+        {
+          "id": "c2-park-045",
+          "word": "Verteilungsgerechtigkeit",
+          "article": "die",
+          "zh": "分配公平",
+          "example": "Bei der Vergabe der Standplätze geht es auch um Verteilungsgerechtigkeit.",
+          "meaning": "摊位分配也涉及公平问题。",
+          "source": "gn",
+          "page": 92970
+        },
+        {
+          "id": "c2-park-046",
+          "word": "Allgemeinheit",
+          "article": "die",
+          "zh": "社会公众",
+          "example": "Der Nutzen für die Allgemeinheit muss die Kosten rechtfertigen.",
+          "meaning": "项目给社会公众带来的益处必须与支出相称。",
+          "source": "gn",
+          "page": 3120
+        },
+        {
+          "id": "c2-park-047",
+          "word": "Sonderrecht",
+          "article": "das",
+          "zh": "特权",
+          "example": "Der Ruderclub pocht auf ein historisch gewachsenes Sonderrecht.",
+          "meaning": "划船俱乐部坚持主张一项历史沿革形成的特权。",
+          "source": "gn",
+          "page": 80729
+        },
+        {
+          "id": "c2-park-048",
+          "word": "Akzeptanz",
+          "article": "die",
+          "zh": "接受程度",
+          "example": "Die Akzeptanz der Gebühren hängt davon ab, wofür die Stadt sie einsetzt.",
+          "meaning": "市民对收费的接受程度取决于市政府把钱用在哪里。",
+          "source": "gn",
+          "page": 2702
+        },
+        {
+          "id": "c2-park-049",
+          "word": "Transparenz",
+          "article": "die",
+          "zh": "公开透明",
+          "example": "Die Offenlegung der Auswahlkriterien soll für mehr Transparenz sorgen.",
+          "meaning": "公布遴选标准是为了让决策过程更加透明。",
+          "source": "gn",
+          "page": 88944
+        },
+        {
+          "id": "c2-park-050",
+          "word": "Politikverdrossenheit",
+          "article": "die",
+          "zh": "对政治的厌倦",
+          "example": "Die geringe Beteiligung pauschal als Politikverdrossenheit abzutun, greift zu kurz.",
+          "meaning": "笼统地把低参与率归结为厌倦政治，解释得过于简单了。",
+          "source": "gn",
+          "page": 67222
+        }
+      ]
+    },
+    {
+      "title": "调解与让步",
+      "words": [
+        {
+          "id": "c2-park-051",
+          "word": "Anstoß",
+          "article": "der",
+          "zh": "争议的缘由",
+          "example": "Stein des Anstoßes war weniger der Neubau als der Wegfall der letzten freien Spielfläche.",
+          "meaning": "争议的症结与其说是新建筑，不如说是最后一块自由活动场地的消失。",
+          "source": "gn",
+          "page": 4695
+        },
+        {
+          "id": "c2-park-052",
+          "word": "Schlichtung",
+          "article": "die",
+          "zh": "争端调解",
+          "example": "Beide Seiten erklärten sich zu einer außergerichtlichen Schlichtung bereit.",
+          "meaning": "双方都愿意接受庭外调解。",
+          "source": "gn",
+          "page": 76096
+        },
+        {
+          "id": "c2-park-053",
+          "word": "Annäherung",
+          "article": "die",
+          "zh": "立场趋近",
+          "example": "Bei den Öffnungszeiten zeichnet sich eine vorsichtige Annäherung ab.",
+          "meaning": "在开放时间问题上，双方立场开始略有接近。",
+          "source": "gn",
+          "page": 4549
+        },
+        {
+          "id": "c2-park-054",
+          "word": "Konsens",
+          "article": "der",
+          "zh": "共识",
+          "example": "Über den Erhalt der Linden herrscht inzwischen breiter Konsens.",
+          "meaning": "对于保留这些椴树，各方如今已有广泛共识。",
+          "source": "gn",
+          "page": 47300
+        },
+        {
+          "id": "c2-park-055",
+          "word": "Vorbedingung",
+          "article": "die",
+          "zh": "先决条件",
+          "example": "Die Initiative macht den Verzicht auf Eintrittsgeld zur Vorbedingung für weitere Gespräche.",
+          "meaning": "市民团体把不收入场费作为继续协商的先决条件。",
+          "source": "gn",
+          "page": 93959
+        },
+        {
+          "id": "c2-park-056",
+          "word": "Aufschub",
+          "article": "der",
+          "zh": "延期",
+          "example": "Der Verein erwirkte einen Aufschub der Räumung bis zum Frühjahr.",
+          "meaning": "协会争取到把腾退日期推迟至春季。",
+          "source": "gn",
+          "page": 6706
+        },
+        {
+          "id": "c2-park-057",
+          "word": "Abstrich",
+          "article": "der",
+          "zh": "让步或削减",
+          "example": "Der einzige Abstrich am Entwurf betrifft die Größe der Bühne.",
+          "meaning": "设计方案中唯一缩水的是舞台的面积。",
+          "source": "gn",
+          "page": 1302
+        },
+        {
+          "id": "c2-park-058",
+          "word": "Befriedung",
+          "article": "die",
+          "zh": "平息纷争",
+          "example": "Zur Befriedung des Viertels trug die offene Aussprache mehr bei als jede Auflage.",
+          "meaning": "与任何附加规定相比，坦诚交流更有助于平息街区纷争。",
+          "source": "gn",
+          "page": 9837
+        },
+        {
+          "id": "c2-park-059",
+          "word": "Teilerfolg",
+          "article": "der",
+          "zh": "阶段性成果",
+          "example": "Den vorläufigen Baustopp wertet die Gruppe als Teilerfolg.",
+          "meaning": "这个团体将暂时停工视为阶段性成果。",
+          "source": "gn",
+          "page": 86982
+        },
+        {
+          "id": "c2-park-060",
+          "word": "Schulterschluss",
+          "article": "der",
+          "zh": "团结协作",
+          "example": "Der Schulterschluss zwischen Sportvereinen und Anwohnern überraschte den Rat.",
+          "meaning": "体育协会和周边居民联手，让市议会感到意外。",
+          "source": "gn",
+          "page": 77386
+        }
+      ]
+    }
+  ],
+  "office": [
+    {
+      "title": "议事权限",
+      "words": [
+        {
+          "id": "c2-office-001",
+          "word": "Präsidium",
+          "article": "das",
+          "zh": "主席团",
+          "example": "Das Präsidium berief eine Sondersitzung ein.",
+          "meaning": "主席团召集了一次特别会议。",
+          "source": "gn",
+          "page": 68819
+        },
+        {
+          "id": "c2-office-002",
+          "word": "Vorsitz",
+          "article": "der",
+          "zh": "会议主持权",
+          "example": "Für diesen Tagesordnungspunkt übernahm die Stellvertreterin den Vorsitz.",
+          "meaning": "这一议题由副主席主持审议。",
+          "source": "gn",
+          "page": 94215
+        },
+        {
+          "id": "c2-office-003",
+          "word": "Geschäftsordnung",
+          "article": "die",
+          "zh": "议事规则",
+          "example": "Die Geschäftsordnung sieht für diesen Fall eine geheime Wahl vor.",
+          "meaning": "议事规则规定，这种情况下须进行无记名选举。",
+          "source": "gn",
+          "page": 32270
+        },
+        {
+          "id": "c2-office-004",
+          "word": "Befugnis",
+          "article": "die",
+          "zh": "职权",
+          "example": "Der Beirat hat keine Befugnis, Verträge zu schließen.",
+          "meaning": "咨询委员会无权签订合同。",
+          "source": "gn",
+          "page": 9840
+        },
+        {
+          "id": "c2-office-005",
+          "word": "Mandat",
+          "article": "das",
+          "zh": "授权",
+          "example": "Die Unterhändlerin handelte im Rahmen ihres Mandats.",
+          "meaning": "谈判代表在授权范围内行事。",
+          "source": "gn",
+          "page": 54607
+        },
+        {
+          "id": "c2-office-006",
+          "word": "Delegation",
+          "article": "die",
+          "zh": "代表团",
+          "example": "Die Delegation bat um eine Unterredung unter vier Augen.",
+          "meaning": "代表团请求安排一次一对一的私下会谈。",
+          "source": "gn",
+          "page": 17821
+        },
+        {
+          "id": "c2-office-007",
+          "word": "Plenum",
+          "article": "das",
+          "zh": "全体会议",
+          "example": "Der Ausschuss legt seinen Bericht morgen dem Plenum vor.",
+          "meaning": "委员会明天将向全体会议提交报告。",
+          "source": "gn",
+          "page": 66956
+        },
+        {
+          "id": "c2-office-008",
+          "word": "Ältestenrat",
+          "article": "der",
+          "zh": "议会元老委员会",
+          "example": "Der Ältestenrat verständigte sich auf die Reihenfolge der Debatten.",
+          "meaning": "议会元老委员会商定了各场辩论的顺序。",
+          "source": "gn",
+          "page": 101877
+        },
+        {
+          "id": "c2-office-009",
+          "word": "Ausschuss",
+          "article": "der",
+          "zh": "专门委员会",
+          "example": "Das Plenum überwies die Vorlage an den zuständigen Ausschuss.",
+          "meaning": "全体会议把议案交给了主管此事的专门委员会。",
+          "source": "gn",
+          "page": 7207
+        },
+        {
+          "id": "c2-office-010",
+          "word": "Tagesordnungspunkt",
+          "article": "der",
+          "zh": "议程项目",
+          "example": "Der strittige Tagesordnungspunkt wurde ans Ende der Sitzung verlegt.",
+          "meaning": "有争议的那项议程被挪到了会议最后。",
+          "source": "gn",
+          "page": 86205
+        }
+      ]
+    },
+    {
+      "title": "提案与修订",
+      "words": [
+        {
+          "id": "c2-office-011",
+          "word": "Geschäftsordnungsantrag",
+          "article": "der",
+          "zh": "程序动议",
+          "example": "Mit einem Geschäftsordnungsantrag erwirkte die Fraktion eine Unterbrechung der Sitzung.",
+          "meaning": "该党团提出程序动议，促成了会议暂停。",
+          "source": "gn",
+          "page": 32271
+        },
+        {
+          "id": "c2-office-012",
+          "word": "Gegenantrag",
+          "article": "der",
+          "zh": "反提案",
+          "example": "Der Gegenantrag lässt die bisherige Regelung unangetastet.",
+          "meaning": "反提案保留了原有规定，没有做任何改动。",
+          "source": "gn",
+          "page": 30760
+        },
+        {
+          "id": "c2-office-013",
+          "word": "Antragsteller",
+          "article": "der",
+          "zh": "动议提出人",
+          "example": "Der Antragsteller bestand auf einer getrennten Abstimmung über beide Absätze.",
+          "meaning": "动议提出人坚持要求对两段内容分别表决。",
+          "source": "gn",
+          "page": 4908
+        },
+        {
+          "id": "c2-office-014",
+          "word": "Dringlichkeit",
+          "article": "die",
+          "zh": "紧迫性",
+          "example": "Der Rat erkannte die Dringlichkeit der Angelegenheit einstimmig an.",
+          "meaning": "理事会一致认可此事的紧迫性。",
+          "source": "gn",
+          "page": 19787
+        },
+        {
+          "id": "c2-office-015",
+          "word": "Vorlage",
+          "article": "die",
+          "zh": "待审议案",
+          "example": "Die überarbeitete Vorlage fand im Ausschuss keine Mehrheit.",
+          "meaning": "修改后的议案没有在委员会获得多数支持。",
+          "source": "gn",
+          "page": 94104
+        },
+        {
+          "id": "c2-office-016",
+          "word": "Entschließungsantrag",
+          "article": "der",
+          "zh": "决议提案",
+          "example": "Der Entschließungsantrag fand erst nach Streichung der Präambel eine Mehrheit.",
+          "meaning": "这项决议提案直到删去序言才获得多数支持。",
+          "source": "gn",
+          "page": 22932
+        },
+        {
+          "id": "c2-office-017",
+          "word": "Präambel",
+          "article": "die",
+          "zh": "序言",
+          "example": "Die Präambel verweist auf die gemeinsame Verantwortung der Unterzeichner.",
+          "meaning": "序言提及各签署方共同承担的责任。",
+          "source": "gn",
+          "page": 68711
+        },
+        {
+          "id": "c2-office-018",
+          "word": "Zusatz",
+          "article": "der",
+          "zh": "增补条文",
+          "example": "Ein kurzer Zusatz schränkt die neue Befugnis zeitlich ein.",
+          "meaning": "一项简短的增补条文限定了新职权的有效期。",
+          "source": "gn",
+          "page": 100464
+        },
+        {
+          "id": "c2-office-019",
+          "word": "Nachtrag",
+          "article": "der",
+          "zh": "补充文件",
+          "example": "Die Geschäftsstelle verschickte einen Nachtrag zur Tagesordnung.",
+          "meaning": "秘书处发出了一份议程补充文件。",
+          "source": "gn",
+          "page": 59785
+        },
+        {
+          "id": "c2-office-020",
+          "word": "Richtigstellung",
+          "article": "die",
+          "zh": "澄清更正",
+          "example": "Auf eine Richtigstellung im Wortlaut des Beschlusses bestand selbst die Minderheit.",
+          "meaning": "就连少数派也坚持要在决议原文中作出更正。",
+          "source": "gn",
+          "page": 72346
+        }
+      ]
+    },
+    {
+      "title": "发言与交锋",
+      "words": [
+        {
+          "id": "c2-office-021",
+          "word": "Wortgefecht",
+          "article": "das",
+          "zh": "唇枪舌剑",
+          "example": "Aus dem angekündigten Gedankenaustausch wurde binnen Minuten ein erbittertes Wortgefecht.",
+          "meaning": "原定的意见交流几分钟内就变成了激烈的唇枪舌剑。",
+          "source": "gn",
+          "page": 98066
+        },
+        {
+          "id": "c2-office-022",
+          "word": "Rederecht",
+          "article": "das",
+          "zh": "发言权",
+          "example": "Die Gäste haben Rederecht, dürfen aber nicht mitentscheiden.",
+          "meaning": "来宾有发言权，但无权参与决策。",
+          "source": "gn",
+          "page": 70847
+        },
+        {
+          "id": "c2-office-023",
+          "word": "Zwischenruf",
+          "article": "der",
+          "zh": "插话",
+          "example": "Ein spöttischer Zwischenruf brachte die Rednerin kurz aus dem Konzept.",
+          "meaning": "一句挖苦的插话让发言人一时乱了思路。",
+          "source": "gn",
+          "page": 100900
+        },
+        {
+          "id": "c2-office-024",
+          "word": "Einwurf",
+          "article": "der",
+          "zh": "插入的意见",
+          "example": "Auf den Einwurf aus der letzten Reihe ging der Minister nicht ein.",
+          "meaning": "部长没有回应后排临时提出的意见。",
+          "source": "gn",
+          "page": 21682
+        },
+        {
+          "id": "c2-office-025",
+          "word": "Rüge",
+          "article": "die",
+          "zh": "正式申斥",
+          "example": "Wegen der persönlichen Angriffe erteilte die Vorsitzende dem Redner eine Rüge.",
+          "meaning": "由于发言人进行了人身攻击，主席对他予以申斥。",
+          "source": "gn",
+          "page": 73743
+        },
+        {
+          "id": "c2-office-026",
+          "word": "Klarstellung",
+          "article": "die",
+          "zh": "澄清",
+          "example": "Zur Klarstellung verlas der Vorsitzende die betreffende Passage erneut.",
+          "meaning": "为作澄清，主席再次宣读了相关段落。",
+          "source": "gn",
+          "page": 45723
+        },
+        {
+          "id": "c2-office-027",
+          "word": "Erwiderung",
+          "article": "die",
+          "zh": "答辩",
+          "example": "In ihrer Erwiderung griff die Ministerin einen Punkt der Kritik auf.",
+          "meaning": "部长在答辩时回应了其中一条批评意见。",
+          "source": "gn",
+          "page": 23839
+        },
+        {
+          "id": "c2-office-028",
+          "word": "Gegenrede",
+          "article": "die",
+          "zh": "反方发言",
+          "example": "Nach der Gegenrede ließ der Vorsitzende sofort abstimmen.",
+          "meaning": "反方发言结束后，主席立即提请表决。",
+          "source": "gn",
+          "page": 30824
+        },
+        {
+          "id": "c2-office-029",
+          "word": "Wortwechsel",
+          "article": "der",
+          "zh": "言语交锋",
+          "example": "Ein heftiger Wortwechsel zwang das Präsidium zu einer kurzen Pause.",
+          "meaning": "一场激烈的言语交锋迫使主席团暂时休会。",
+          "source": "gn",
+          "page": 98130
+        },
+        {
+          "id": "c2-office-030",
+          "word": "Appell",
+          "article": "der",
+          "zh": "呼吁",
+          "example": "Der Appell zur Mäßigung verhallte weitgehend ungehört.",
+          "meaning": "呼吁各方保持克制的声音基本无人理会。",
+          "source": "gn",
+          "page": 5209
+        }
+      ]
+    },
+    {
+      "title": "投票与多数",
+      "words": [
+        {
+          "id": "c2-office-031",
+          "word": "Stimmrecht",
+          "article": "das",
+          "zh": "表决权",
+          "example": "Während der Prüfung seiner eigenen Abrechnung ruht sein Stimmrecht.",
+          "meaning": "审查他本人报账的情况期间，他的表决权暂停行使。",
+          "source": "gn",
+          "page": 83993
+        },
+        {
+          "id": "c2-office-032",
+          "word": "Stimmabgabe",
+          "article": "die",
+          "zh": "投票行为",
+          "example": "Für die persönliche Stimmabgabe steht eine Kabine bereit.",
+          "meaning": "现场设有供本人投票使用的隔间。",
+          "source": "gn",
+          "page": 83981
+        },
+        {
+          "id": "c2-office-033",
+          "word": "Wahlgang",
+          "article": "der",
+          "zh": "一轮选举",
+          "example": "Erst im dritten Wahlgang setzte sich eine Kandidatin durch.",
+          "meaning": "直到第三轮投票才有一位女候选人胜出。",
+          "source": "gn",
+          "page": 94720
+        },
+        {
+          "id": "c2-office-034",
+          "word": "Stimmzettel",
+          "article": "der",
+          "zh": "选票",
+          "example": "Ein nicht eindeutig markierter Stimmzettel wurde für ungültig erklärt.",
+          "meaning": "有一张选票因标记不明确被判为无效。",
+          "source": "gn",
+          "page": 84003
+        },
+        {
+          "id": "c2-office-035",
+          "word": "Wahlurne",
+          "article": "die",
+          "zh": "投票箱",
+          "example": "Die versiegelte Wahlurne blieb bis zur Auszählung im Sitzungssaal.",
+          "meaning": "封好的投票箱一直放在会议厅里，直到开始计票。",
+          "source": "gn",
+          "page": 94781
+        },
+        {
+          "id": "c2-office-036",
+          "word": "Zweidrittelmehrheit",
+          "article": "die",
+          "zh": "三分之二多数",
+          "example": "Der Entwurf verfehlte die erforderliche Zweidrittelmehrheit um zwei Stimmen.",
+          "meaning": "草案距离获得所需的三分之二多数还差两票。",
+          "source": "gn",
+          "page": 100635
+        },
+        {
+          "id": "c2-office-037",
+          "word": "Sperrminorität",
+          "article": "die",
+          "zh": "足以否决提案的少数票",
+          "example": "Erst im Bündnis mit den Unabhängigen verfügte die Fraktion über eine Sperrminorität.",
+          "meaning": "这个党团直到与无党派议员结盟，才掌握了足以阻止提案通过的少数票。",
+          "source": "gn",
+          "page": 81423
+        },
+        {
+          "id": "c2-office-038",
+          "word": "Stichwahl",
+          "article": "die",
+          "zh": "决选",
+          "example": "In der Stichwahl traten die beiden Stimmenstärksten gegeneinander an.",
+          "meaning": "得票最多的两人在决选中展开角逐。",
+          "source": "gn",
+          "page": 83859
+        },
+        {
+          "id": "c2-office-039",
+          "word": "Gegenstimme",
+          "article": "die",
+          "zh": "反对票",
+          "example": "Der Haushaltsplan wurde mit nur einer Gegenstimme angenommen.",
+          "meaning": "预算案以仅一票反对获得通过。",
+          "source": "gn",
+          "page": 30849
+        },
+        {
+          "id": "c2-office-040",
+          "word": "Veto",
+          "article": "das",
+          "zh": "否决",
+          "example": "Mit ihrem Veto verhinderte die Regierung eine gemeinsame Erklärung.",
+          "meaning": "该国政府行使否决权，阻止了联合声明的发表。",
+          "source": "gn",
+          "page": 93179
+        }
+      ]
+    },
+    {
+      "title": "决议与生效",
+      "words": [
+        {
+          "id": "c2-office-041",
+          "word": "Beschlussfassung",
+          "article": "die",
+          "zh": "作出决议",
+          "example": "Vor der Beschlussfassung wurde der Saal für Besucher gesperrt.",
+          "meaning": "正式作出决议前，会议厅停止对访客开放。",
+          "source": "gn",
+          "page": 10752
+        },
+        {
+          "id": "c2-office-042",
+          "word": "Niederschrift",
+          "article": "die",
+          "zh": "书面记录",
+          "example": "Die Niederschrift gibt den Verlauf der Sitzung nur in groben Zügen wieder.",
+          "meaning": "这份书面记录只概述了会议经过。",
+          "source": "gn",
+          "page": 61291
+        },
+        {
+          "id": "c2-office-043",
+          "word": "Resolution",
+          "article": "die",
+          "zh": "决议文",
+          "example": "Die Resolution ruft beide Seiten zur Wiederaufnahme der Gespräche auf.",
+          "meaning": "决议文呼吁双方恢复会谈。",
+          "source": "gn",
+          "page": 71981
+        },
+        {
+          "id": "c2-office-044",
+          "word": "Ermächtigung",
+          "article": "die",
+          "zh": "授权",
+          "example": "Die Ermächtigung zur Unterzeichnung erstreckt sich keineswegs auf spätere Vertragsänderungen.",
+          "meaning": "签署文件的授权绝不涵盖其后的合同变更。",
+          "source": "gn",
+          "page": 23595
+        },
+        {
+          "id": "c2-office-045",
+          "word": "Ausfertigung",
+          "article": "die",
+          "zh": "正式文本",
+          "example": "Jede Vertragspartei erhielt eine beglaubigte Ausfertigung.",
+          "meaning": "每个缔约方都收到了一份经过认证的正式文本。",
+          "source": "gn",
+          "page": 6998
+        },
+        {
+          "id": "c2-office-046",
+          "word": "Unterzeichnung",
+          "article": "die",
+          "zh": "签署",
+          "example": "Die Unterzeichnung wurde auf Wunsch beider Seiten vorgezogen.",
+          "meaning": "应双方要求，签署仪式提前举行。",
+          "source": "gn",
+          "page": 91284
+        },
+        {
+          "id": "c2-office-047",
+          "word": "Ratifizierung",
+          "article": "die",
+          "zh": "正式批准条约",
+          "example": "Das Parlament vertagte die Ratifizierung des Abkommens auf den Herbst.",
+          "meaning": "议会将协定的批准事宜推迟到了秋季。",
+          "source": "gn",
+          "page": 70252
+        },
+        {
+          "id": "c2-office-048",
+          "word": "Abkommen",
+          "article": "das",
+          "zh": "协定",
+          "example": "Das Abkommen räumt beiden Staaten ein Kündigungsrecht ein.",
+          "meaning": "协定赋予两国终止协定的权利。",
+          "source": "gn",
+          "page": 933
+        },
+        {
+          "id": "c2-office-049",
+          "word": "Bekanntmachung",
+          "article": "die",
+          "zh": "正式公告",
+          "example": "Die amtliche Bekanntmachung erfolgte erst nach der Sommerpause.",
+          "meaning": "直到夏季休会结束后才发布正式公告。",
+          "source": "gn",
+          "page": 10128
+        },
+        {
+          "id": "c2-office-050",
+          "word": "Inkrafttreten",
+          "article": "das",
+          "zh": "生效",
+          "example": "Mit dem Inkrafttreten der Neuregelung entfällt die bisherige Meldepflicht.",
+          "meaning": "新规定生效后，原有的申报义务随之取消。",
+          "source": "gn",
+          "page": 41021
+        }
+      ]
+    },
+    {
+      "title": "外交措辞",
+      "words": [
+        {
+          "id": "c2-office-051",
+          "word": "Unterredung",
+          "article": "die",
+          "zh": "正式会谈",
+          "example": "Über den Inhalt der vertraulichen Unterredung wurde Stillschweigen vereinbart.",
+          "meaning": "双方约定对这次秘密会谈的内容守口如瓶。",
+          "source": "gn",
+          "page": 91175
+        },
+        {
+          "id": "c2-office-052",
+          "word": "Sprachregelung",
+          "article": "die",
+          "zh": "统一对外口径",
+          "example": "Für Rückfragen einigten sich die Delegationen auf eine gemeinsame Sprachregelung.",
+          "meaning": "各代表团就如何回答追问统一了口径。",
+          "source": "gn",
+          "page": 82281
+        },
+        {
+          "id": "c2-office-053",
+          "word": "Verlautbarung",
+          "article": "die",
+          "zh": "官方声明",
+          "example": "In der gemeinsamen Verlautbarung fehlt jeder Hinweis auf Sanktionen.",
+          "meaning": "联合声明中完全没有提及制裁。",
+          "source": "gn",
+          "page": 92549
+        },
+        {
+          "id": "c2-office-054",
+          "word": "Absichtserklärung",
+          "article": "die",
+          "zh": "意向声明",
+          "example": "Über eine unverbindliche Absichtserklärung kamen die Gespräche nicht hinaus.",
+          "meaning": "会谈成果止于一份没有约束力的意向声明。",
+          "source": "gn",
+          "page": 1224
+        },
+        {
+          "id": "c2-office-055",
+          "word": "Distanzierung",
+          "article": "die",
+          "zh": "公开划清界限",
+          "example": "Die Botschaft verlangte eine unmissverständliche Distanzierung von der Äußerung.",
+          "meaning": "大使馆要求对方明确表态，与该言论划清界限。",
+          "source": "gn",
+          "page": 18902
+        },
+        {
+          "id": "c2-office-056",
+          "word": "Diskretion",
+          "article": "die",
+          "zh": "审慎保密",
+          "example": "Auf die Diskretion der Vermittlerin war selbst in heiklen Personalfragen Verlass.",
+          "meaning": "即使涉及敏感的人事问题，也尽可信赖调解人的谨慎守密。",
+          "source": "gn",
+          "page": 18838
+        },
+        {
+          "id": "c2-office-057",
+          "word": "Affront",
+          "article": "der",
+          "zh": "公然冒犯",
+          "example": "Die demonstrative Abreise wurde als diplomatischer Affront gewertet.",
+          "meaning": "这一示威性的离席被视为外交上的公然冒犯。",
+          "source": "gn",
+          "page": 2157
+        },
+        {
+          "id": "c2-office-058",
+          "word": "Fauxpas",
+          "article": "der",
+          "zh": "失礼之举",
+          "example": "Mit der falschen Anrede unterlief dem Gesandten ein peinlicher Fauxpas.",
+          "meaning": "使节用错了称谓，犯了个令人尴尬的礼仪错误。",
+          "source": "gn",
+          "page": 25471
+        },
+        {
+          "id": "c2-office-059",
+          "word": "Eklat",
+          "article": "der",
+          "zh": "公开冲突",
+          "example": "Nur eine rasche Entschuldigung verhinderte einen Eklat.",
+          "meaning": "多亏及时道歉，才避免了一场公开冲突。",
+          "source": "gn",
+          "page": 22036
+        },
+        {
+          "id": "c2-office-060",
+          "word": "Diplomatie",
+          "article": "die",
+          "zh": "外交手腕",
+          "example": "Es bedurfte einiger Diplomatie, um beide Seiten wieder an einen Tisch zu bringen.",
+          "meaning": "让双方重回谈判桌颇费了一番外交功夫。",
+          "source": "gn",
+          "page": 18759
+        }
+      ]
+    }
+  ],
+  "hotel": [
+    {
+      "title": "预订合意",
+      "words": [
+        {
+          "id": "c2-hotel-001",
+          "word": "Vertragspartei",
+          "article": "die",
+          "zh": "合同一方",
+          "example": "Als zweite Vertragspartei ist im Entwurf der Reiseverein genannt.",
+          "meaning": "草案把旅行协会列为合同的另一方。",
+          "source": "gn",
+          "page": 92992
+        },
+        {
+          "id": "c2-hotel-002",
+          "word": "Vorvertrag",
+          "article": "der",
+          "zh": "预约合同",
+          "example": "Der Vorvertrag verpflichtet das Hotel, den Saal bis Juni freizuhalten.",
+          "meaning": "预约合同要求酒店把礼堂保留到六月。",
+          "source": "gn",
+          "page": 94288
+        },
+        {
+          "id": "c2-hotel-003",
+          "word": "Willenserklärung",
+          "article": "die",
+          "zh": "意思表示",
+          "example": "In der Zusage per E-Mail sieht der Anwalt eine eindeutige Willenserklärung.",
+          "meaning": "律师认为，电子邮件中的承诺构成明确的意思表示。",
+          "source": "gn",
+          "page": 97214
+        },
+        {
+          "id": "c2-hotel-004",
+          "word": "Annahme",
+          "article": "die",
+          "zh": "接受要约",
+          "example": "Das Hotel bestätigte die Annahme des Angebots noch am selben Abend.",
+          "meaning": "酒店当晚就确认接受了这一要约。",
+          "source": "gn",
+          "page": 4512
+        },
+        {
+          "id": "c2-hotel-005",
+          "word": "Einwilligung",
+          "article": "die",
+          "zh": "事先同意",
+          "example": "Die Weitergabe der Gästeliste setzt laut Vertrag eine gesonderte Einwilligung voraus.",
+          "meaning": "依合同约定，向外提供宾客名单须另行征得同意。",
+          "source": "gn",
+          "page": 21670
+        },
+        {
+          "id": "c2-hotel-006",
+          "word": "Schriftform",
+          "article": "die",
+          "zh": "书面形式",
+          "example": "Für Änderungen der Zimmerzahl vereinbarten die Parteien die Schriftform.",
+          "meaning": "双方约定以书面形式变更房间数量。",
+          "source": "gn",
+          "page": 77057
+        },
+        {
+          "id": "c2-hotel-007",
+          "word": "Abrede",
+          "article": "die",
+          "zh": "双方约定",
+          "example": "Die mündliche Abrede über den Sektempfang fehlt im Vertrag.",
+          "meaning": "关于香槟酒会的口头约定没有写入合同。",
+          "source": "gn",
+          "page": 1081
+        },
+        {
+          "id": "c2-hotel-008",
+          "word": "Einbeziehung",
+          "article": "die",
+          "zh": "纳入合同",
+          "example": "Über die wirksame Einbeziehung der Hausordnung in den Vertrag herrscht Streit.",
+          "meaning": "酒店管理规定是否已有效纳入合同，双方仍有争议。",
+          "source": "gn",
+          "page": 21272
+        },
+        {
+          "id": "c2-hotel-009",
+          "word": "Auslegung",
+          "article": "die",
+          "zh": "解释条文",
+          "example": "Bei enger Auslegung erfasst die Klausel nur Übernachtungen.",
+          "meaning": "按狭义解释，该条款只涵盖住宿。",
+          "source": "gn",
+          "page": 7107
+        },
+        {
+          "id": "c2-hotel-010",
+          "word": "Wirksamkeit",
+          "article": "die",
+          "zh": "法律效力",
+          "example": "Die Kanzlei prüft die Wirksamkeit des vereinbarten Haftungsausschlusses.",
+          "meaning": "律师事务所正在审查双方约定的免责条款是否有效。",
+          "source": "gn",
+          "page": 97493
+        }
+      ]
+    },
+    {
+      "title": "解除与撤销",
+      "words": [
+        {
+          "id": "c2-hotel-011",
+          "word": "Rücktritt",
+          "article": "der",
+          "zh": "解除合同",
+          "example": "Der Veranstalter erklärte den Rücktritt vom Vertrag, als der Saal gesperrt wurde.",
+          "meaning": "礼堂被封闭后，主办方宣布解除合同。",
+          "source": "gn",
+          "page": 73714
+        },
+        {
+          "id": "c2-hotel-012",
+          "word": "Widerruf",
+          "article": "der",
+          "zh": "撤回或撤销",
+          "example": "Der Widerruf der Einwilligung ging vor dem Versand der Fotos ein.",
+          "meaning": "在照片发出前，酒店收到了撤回同意的通知。",
+          "source": "gn",
+          "page": 96965
+        },
+        {
+          "id": "c2-hotel-013",
+          "word": "Kündigung",
+          "article": "die",
+          "zh": "终止持续性合同",
+          "example": "Die Kündigung des Rahmenvertrags lässt bestehende Buchungen unberührt.",
+          "meaning": "终止框架合同不影响已有预订。",
+          "source": "gn",
+          "page": 50075
+        },
+        {
+          "id": "c2-hotel-014",
+          "word": "Anfechtung",
+          "article": "die",
+          "zh": "以法定事由撤销",
+          "example": "Die Agentur begründete die Anfechtung mit einem Zahlendreher im Angebot.",
+          "meaning": "代理机构以报价中两个数字写反为由提出撤销。",
+          "source": "gn",
+          "page": 4202
+        },
+        {
+          "id": "c2-hotel-015",
+          "word": "Nichtigkeit",
+          "article": "die",
+          "zh": "自始无效",
+          "example": "Der Gast beruft sich auf die Nichtigkeit der gesamten Vereinbarung.",
+          "meaning": "客人主张整份协议自始无效。",
+          "source": "gn",
+          "page": 61178
+        },
+        {
+          "id": "c2-hotel-016",
+          "word": "Irrtum",
+          "article": "der",
+          "zh": "意思表示错误",
+          "example": "Der Irrtum betraf die Anzahl der Nächte, nicht den Preis.",
+          "meaning": "弄错的是住宿晚数，价格没有错。",
+          "source": "gn",
+          "page": 41743
+        },
+        {
+          "id": "c2-hotel-017",
+          "word": "Täuschung",
+          "article": "die",
+          "zh": "欺诈",
+          "example": "Der Kläger wirft dem Vermieter arglistige Täuschung über die Größe des Saals vor.",
+          "meaning": "原告指控出租方就礼堂面积蓄意欺诈。",
+          "source": "gn",
+          "page": 90121
+        },
+        {
+          "id": "c2-hotel-018",
+          "word": "Vertragsbruch",
+          "article": "der",
+          "zh": "违约行为",
+          "example": "Das Hotel wertete die Untervermietung der Zimmer als Vertragsbruch.",
+          "meaning": "酒店认定转租客房构成违约。",
+          "source": "gn",
+          "page": 92987
+        },
+        {
+          "id": "c2-hotel-019",
+          "word": "Nichterfüllung",
+          "article": "die",
+          "zh": "未履行",
+          "example": "Wegen Nichterfüllung der Lieferpflicht verlangt das Hotel Ersatz für die Mehrkosten.",
+          "meaning": "因供货方未履行交付义务，酒店要求赔偿额外开支。",
+          "source": "gn",
+          "page": 61176
+        },
+        {
+          "id": "c2-hotel-020",
+          "word": "Verjährung",
+          "article": "die",
+          "zh": "诉讼时效届满",
+          "example": "Die Gegenseite erhob die Einrede der Verjährung.",
+          "meaning": "对方提出了诉讼时效届满的抗辩。",
+          "source": "gn",
+          "page": 92370
+        }
+      ]
+    },
+    {
+      "title": "财物与责任",
+      "words": [
+        {
+          "id": "c2-hotel-021",
+          "word": "Obhut",
+          "article": "die",
+          "zh": "照管责任",
+          "example": "Der Portier nahm das Instrument persönlich in seine Obhut.",
+          "meaning": "门房亲自接手照管这件乐器。",
+          "source": "gn",
+          "page": 62511
+        },
+        {
+          "id": "c2-hotel-022",
+          "word": "Verwahrung",
+          "article": "die",
+          "zh": "保管",
+          "example": "Für die Verwahrung der Geige stellte das Hotel eine Quittung aus.",
+          "meaning": "酒店为代管小提琴一事开具了收据。",
+          "source": "gn",
+          "page": 93053
+        },
+        {
+          "id": "c2-hotel-023",
+          "word": "Haftung",
+          "article": "die",
+          "zh": "法律赔偿责任",
+          "example": "Die Haftung für den Verlust des Instruments ist noch ungeklärt.",
+          "meaning": "这件乐器的遗失由谁承担赔偿责任仍未明确。",
+          "source": "gn",
+          "page": 35451
+        },
+        {
+          "id": "c2-hotel-024",
+          "word": "Sorgfalt",
+          "article": "die",
+          "zh": "应有的注意",
+          "example": "Beim Transport der Leihgaben ist besondere Sorgfalt geboten.",
+          "meaning": "运送借来的展品时须格外谨慎。",
+          "source": "gn",
+          "page": 80949
+        },
+        {
+          "id": "c2-hotel-025",
+          "word": "Fahrlässigkeit",
+          "article": "die",
+          "zh": "过失",
+          "example": "Das Gericht stufte das Offenlassen des Tresors als grobe Fahrlässigkeit ein.",
+          "meaning": "法院认定没有关上保险柜构成重大过失。",
+          "source": "gn",
+          "page": 24902
+        },
+        {
+          "id": "c2-hotel-026",
+          "word": "Pflichtverletzung",
+          "article": "die",
+          "zh": "违反义务",
+          "example": "Als Pflichtverletzung rügt der Gast die Herausgabe seines Schlüssels an Dritte.",
+          "meaning": "客人指责酒店把他的钥匙交给他人，违反了应尽的义务。",
+          "source": "gn",
+          "page": 66035
+        },
+        {
+          "id": "c2-hotel-027",
+          "word": "Unterlassung",
+          "article": "die",
+          "zh": "停止侵害",
+          "example": "Der Fotograf klagt auf Unterlassung der unerlaubten Bildnutzung.",
+          "meaning": "摄影师提起诉讼，要求停止未经授权使用图片的行为。",
+          "source": "gn",
+          "page": 91113
+        },
+        {
+          "id": "c2-hotel-028",
+          "word": "Kausalität",
+          "article": "die",
+          "zh": "因果关系",
+          "example": "Umstritten ist die Kausalität zwischen dem Stromausfall und dem Datenverlust.",
+          "meaning": "停电与数据丢失之间是否存在因果关系仍有争议。",
+          "source": "gn",
+          "page": 44609
+        },
+        {
+          "id": "c2-hotel-029",
+          "word": "Obliegenheit",
+          "article": "die",
+          "zh": "为维护自身权益应尽的义务",
+          "example": "Die Versicherung verweist auf die Obliegenheit zur unverzüglichen Schadensmeldung.",
+          "meaning": "保险公司提醒投保人应当立即报损，以维护自身权益。",
+          "source": "gn",
+          "page": 62528
+        },
+        {
+          "id": "c2-hotel-030",
+          "word": "Schadensersatz",
+          "article": "der",
+          "zh": "损害赔偿",
+          "example": "Der Geiger fordert vom Hotel Schadensersatz für den ausgefallenen Auftritt.",
+          "meaning": "小提琴家因演出泡汤向酒店索赔。",
+          "source": "gn",
+          "page": 74922
+        }
+      ]
+    },
+    {
+      "title": "价款与抵销",
+      "words": [
+        {
+          "id": "c2-hotel-031",
+          "word": "Anspruch",
+          "article": "der",
+          "zh": "请求权",
+          "example": "Die Agentur macht einen vertraglichen Anspruch auf Provision geltend.",
+          "meaning": "代理机构依据合同主张佣金请求权。",
+          "source": "gn",
+          "page": 4662
+        },
+        {
+          "id": "c2-hotel-032",
+          "word": "Gegenleistung",
+          "article": "die",
+          "zh": "作为回报的给付",
+          "example": "Als Gegenleistung für den Preisnachlass garantiert die Agentur eine Mindestbelegung.",
+          "meaning": "作为获得折扣的回报，代理机构保证最低入住量。",
+          "source": "gn",
+          "page": 30812
+        },
+        {
+          "id": "c2-hotel-033",
+          "word": "Fälligkeit",
+          "article": "die",
+          "zh": "到期应付",
+          "example": "Die Fälligkeit der Restzahlung richtet sich nach dem Anreisetag.",
+          "meaning": "尾款的到期日取决于入住日期。",
+          "source": "gn",
+          "page": 29514
+        },
+        {
+          "id": "c2-hotel-034",
+          "word": "Bedingung",
+          "article": "die",
+          "zh": "附加条件",
+          "example": "Der Preisnachlass steht unter der Bedingung, dass alle Zimmer belegt werden.",
+          "meaning": "享受折扣的条件是所有客房均有人入住。",
+          "source": "gn",
+          "page": 9753
+        },
+        {
+          "id": "c2-hotel-035",
+          "word": "Erfüllung",
+          "article": "die",
+          "zh": "履行债务",
+          "example": "Der Verein besteht auf der Erfüllung der ursprünglichen Vereinbarung.",
+          "meaning": "协会坚持要求履行原协议。",
+          "source": "gn",
+          "page": 23426
+        },
+        {
+          "id": "c2-hotel-036",
+          "word": "Minderung",
+          "article": "die",
+          "zh": "价款减让",
+          "example": "Der Veranstalter verlangt eine Minderung des Mietpreises für den nur teilweise nutzbaren Saal.",
+          "meaning": "礼堂只有部分区域可用，主办方因此要求减租。",
+          "source": "gn",
+          "page": 57015
+        },
+        {
+          "id": "c2-hotel-037",
+          "word": "Aufrechnung",
+          "article": "die",
+          "zh": "债务抵销",
+          "example": "Die Agentur erklärte die Aufrechnung mit einer offenen Provisionsforderung.",
+          "meaning": "代理机构声明要用尚未收取的佣金债权抵销债务。",
+          "source": "gn",
+          "page": 6679
+        },
+        {
+          "id": "c2-hotel-038",
+          "word": "Verrechnung",
+          "article": "die",
+          "zh": "冲抵结算",
+          "example": "Nach Verrechnung der Anzahlung blieben noch 420 Euro offen.",
+          "meaning": "抵扣预付款后，仍有420欧元未付。",
+          "source": "gn",
+          "page": 92704
+        },
+        {
+          "id": "c2-hotel-039",
+          "word": "Aufwendung",
+          "article": "die",
+          "zh": "实际支出",
+          "example": "Jede zusätzliche Aufwendung für Ersatzräume ist einzeln zu belegen.",
+          "meaning": "为另找场地增加的每笔开支都要逐项提供凭证。",
+          "source": "gn",
+          "page": 6776
+        },
+        {
+          "id": "c2-hotel-040",
+          "word": "Verfall",
+          "article": "der",
+          "zh": "逾期失效",
+          "example": "Über den vorzeitigen Verfall des Gutscheins streiten die Parteien noch.",
+          "meaning": "双方仍在争论代金券能否提前失效。",
+          "source": "gn",
+          "page": 92197
+        }
+      ]
+    },
+    {
+      "title": "举证与事实",
+      "words": [
+        {
+          "id": "c2-hotel-041",
+          "word": "Kläger",
+          "article": "der",
+          "zh": "原告",
+          "example": "Der Kläger legte die ursprüngliche Buchungsbestätigung vor.",
+          "meaning": "原告提交了最初的预订确认函。",
+          "source": "gn",
+          "page": 46215
+        },
+        {
+          "id": "c2-hotel-042",
+          "word": "Klage",
+          "article": "die",
+          "zh": "诉讼",
+          "example": "Die Klage richtet sich gegen die Betreibergesellschaft des Hotels.",
+          "meaning": "这起诉讼针对的是酒店的运营公司。",
+          "source": "gn",
+          "page": 45643
+        },
+        {
+          "id": "c2-hotel-043",
+          "word": "Sachverhalt",
+          "article": "der",
+          "zh": "案情事实",
+          "example": "Zur Klärung des Sachverhalts zog das Gericht den Schriftwechsel heran.",
+          "meaning": "为查明案情，法院调阅了往来函件。",
+          "source": "gn",
+          "page": 73957
+        },
+        {
+          "id": "c2-hotel-044",
+          "word": "Tatbestand",
+          "article": "der",
+          "zh": "法定构成要件",
+          "example": "Die Richterin prüft, ob die falsche Abrechnung den Tatbestand des Betrugs erfüllt.",
+          "meaning": "法官正在审查错误结算是否符合诈骗的构成要件。",
+          "source": "gn",
+          "page": 86618
+        },
+        {
+          "id": "c2-hotel-045",
+          "word": "Beweislast",
+          "article": "die",
+          "zh": "举证责任",
+          "example": "Wer trägt die Beweislast für den Zugang der Stornierung?",
+          "meaning": "取消预订的通知是否送达，应由谁举证？",
+          "source": "gn",
+          "page": 11251
+        },
+        {
+          "id": "c2-hotel-046",
+          "word": "Beweismittel",
+          "article": "das",
+          "zh": "证据材料",
+          "example": "Als Beweismittel diente eine datierte Aufnahme des leeren Saals.",
+          "meaning": "一张标有日期的空礼堂照片被用作证据。",
+          "source": "gn",
+          "page": 11253
+        },
+        {
+          "id": "c2-hotel-047",
+          "word": "Indizienbeweis",
+          "article": "der",
+          "zh": "间接证据证明",
+          "example": "Für den Indizienbeweis war das Zusammenspiel der Buchungsdaten mit den Schlüsselprotokollen ausschlaggebend.",
+          "meaning": "通过间接证据认定事实时，关键在于预订数据和钥匙记录能相互印证。",
+          "source": "gn",
+          "page": 40683
+        },
+        {
+          "id": "c2-hotel-048",
+          "word": "Zeugenaussage",
+          "article": "die",
+          "zh": "证人证言",
+          "example": "Die Zeugenaussage deckt sich mit dem Eintrag im Schichtbuch.",
+          "meaning": "证人的说法与交接班记录一致。",
+          "source": "gn",
+          "page": 99599
+        },
+        {
+          "id": "c2-hotel-049",
+          "word": "Beweisführung",
+          "article": "die",
+          "zh": "举证论证",
+          "example": "Die Beweisführung der Gegenseite weist an entscheidender Stelle eine Lücke auf.",
+          "meaning": "对方的举证在关键环节存在漏洞。",
+          "source": "gn",
+          "page": 11248
+        },
+        {
+          "id": "c2-hotel-050",
+          "word": "Beweiskraft",
+          "article": "die",
+          "zh": "证明力",
+          "example": "Die Beweiskraft des Ausdrucks hängt davon ab, ob sich sein Ursprung lückenlos belegen lässt.",
+          "meaning": "打印件的证明力取决于其来源能否得到完整证实。",
+          "source": "gn",
+          "page": 11249
+        }
+      ]
+    },
+    {
+      "title": "仲裁与救济",
+      "words": [
+        {
+          "id": "c2-hotel-051",
+          "word": "Zuständigkeit",
+          "article": "die",
+          "zh": "管辖权",
+          "example": "Das angerufene Gericht verneinte seine örtliche Zuständigkeit.",
+          "meaning": "受理案件的法院认定自己没有地域管辖权。",
+          "source": "gn",
+          "page": 100517
+        },
+        {
+          "id": "c2-hotel-052",
+          "word": "Rechtsweg",
+          "article": "der",
+          "zh": "司法救济途径",
+          "example": "Nach dem Scheitern der Verhandlungen beschritt der Verein den Rechtsweg.",
+          "meaning": "谈判破裂后，协会诉诸司法途径。",
+          "source": "gn",
+          "page": 70802
+        },
+        {
+          "id": "c2-hotel-053",
+          "word": "Schlichter",
+          "article": "der",
+          "zh": "调解人",
+          "example": "Der Schlichter schlug eine hälftige Teilung der Mehrkosten vor.",
+          "meaning": "调解人建议双方均摊额外费用。",
+          "source": "gn",
+          "page": 76092
+        },
+        {
+          "id": "c2-hotel-054",
+          "word": "Vergleich",
+          "article": "der",
+          "zh": "和解协议",
+          "example": "Mit dem gerichtlichen Vergleich legten beide Seiten den Streit bei.",
+          "meaning": "双方通过法院和解解决了争端。",
+          "source": "gn",
+          "page": 92282
+        },
+        {
+          "id": "c2-hotel-055",
+          "word": "Schiedsrichterin",
+          "article": "die",
+          "zh": "女仲裁员",
+          "example": "Die Schiedsrichterin legte von sich aus offen, dass sie den Hotelier einst beraten hatte.",
+          "meaning": "女仲裁员主动披露自己曾为酒店经营者提供咨询。",
+          "source": "gn",
+          "page": 75516
+        },
+        {
+          "id": "c2-hotel-056",
+          "word": "Schiedsspruch",
+          "article": "der",
+          "zh": "仲裁裁决",
+          "example": "Der Schiedsspruch sprach dem Hotel nur einen Teil der geforderten Summe zu.",
+          "meaning": "仲裁裁决只支持了酒店所要求金额的一部分。",
+          "source": "gn",
+          "page": 75520
+        },
+        {
+          "id": "c2-hotel-057",
+          "word": "Rechtsmittel",
+          "article": "das",
+          "zh": "法律救济手段",
+          "example": "Die Anwältin legte fristgerecht ein Rechtsmittel gegen das Urteil ein.",
+          "meaning": "律师在规定期限内对判决提起了法律救济。",
+          "source": "gn",
+          "page": 70757
+        },
+        {
+          "id": "c2-hotel-058",
+          "word": "Berufung",
+          "article": "die",
+          "zh": "上诉",
+          "example": "In der Berufung griff die Klägerin die Beweiswürdigung des Gerichts an.",
+          "meaning": "原告在上诉中对法院的证据评判提出了质疑。",
+          "source": "gn",
+          "page": 10681
+        },
+        {
+          "id": "c2-hotel-059",
+          "word": "Rechtskraft",
+          "article": "die",
+          "zh": "判决的确定力",
+          "example": "Beide Seiten warteten den Eintritt der Rechtskraft des Urteils ab.",
+          "meaning": "双方都等到判决发生确定效力。",
+          "source": "gn",
+          "page": 70748
+        },
+        {
+          "id": "c2-hotel-060",
+          "word": "Vollstreckung",
+          "article": "die",
+          "zh": "强制执行",
+          "example": "Die Zahlung in letzter Minute verhinderte die Vollstreckung.",
+          "meaning": "最后关头的付款使强制执行得以避免。",
+          "source": "gn",
+          "page": 93877
+        }
+      ]
+    }
+  ],
+  "restaurant": [
+    {
+      "title": "宴席礼数",
+      "words": [
+        {
+          "id": "c2-restaurant-001",
+          "word": "Zeremoniell",
+          "article": "das",
+          "zh": "礼仪程序",
+          "example": "Das Zeremoniell sieht vor, dass der Ehrengast zuerst Platz nimmt.",
+          "meaning": "按礼仪程序应由贵宾先入座。",
+          "source": "gn",
+          "page": 99539
+        },
+        {
+          "id": "c2-restaurant-002",
+          "word": "Festtafel",
+          "article": "die",
+          "zh": "宴会长桌",
+          "example": "An der prächtig gedeckten Festtafel blieb der Platz des Jubilars frei.",
+          "meaning": "布置隆重的宴会长桌旁，寿星的座位一直空着。",
+          "source": "gn",
+          "page": 26169
+        },
+        {
+          "id": "c2-restaurant-003",
+          "word": "Ehrenplatz",
+          "article": "der",
+          "zh": "上座",
+          "example": "Den Ehrenplatz zur Rechten der Gastgeberin schlug die Geehrte mit einer höflichen Geste aus.",
+          "meaning": "受表彰者礼貌地摆手谢绝了女主人右侧的上座。",
+          "source": "gn",
+          "page": 20973
+        },
+        {
+          "id": "c2-restaurant-004",
+          "word": "Platzkarte",
+          "article": "die",
+          "zh": "席位名卡",
+          "example": "Eine handgeschriebene Platzkarte wies mir den Platz neben der Gastgeberin zu.",
+          "meaning": "手写的席位名卡显示我坐在女主人旁边。",
+          "source": "gn",
+          "page": 66895
+        },
+        {
+          "id": "c2-restaurant-005",
+          "word": "Ehrengast",
+          "article": "der",
+          "zh": "贵宾",
+          "example": "Für den Ehrengast ließ die Küche ein altes Familiengericht aufleben.",
+          "meaning": "后厨为贵宾重现了一道家传老菜。",
+          "source": "gn",
+          "page": 20962
+        },
+        {
+          "id": "c2-restaurant-006",
+          "word": "Tischherr",
+          "article": "der",
+          "zh": "宴席上陪伴女宾的男士",
+          "example": "Beim Galadiner bot der Tischherr seiner Nachbarin den Arm an.",
+          "meaning": "在盛宴上，陪席的男士伸出手臂请身旁的女宾挽着。",
+          "source": "gn",
+          "page": 88122
+        },
+        {
+          "id": "c2-restaurant-007",
+          "word": "Tischgesellschaft",
+          "article": "die",
+          "zh": "同席宾客",
+          "example": "Eine Anekdote des Botschafters brachte die ganze Tischgesellschaft zum Lachen.",
+          "meaning": "大使讲的趣闻逗得满桌宾客开怀大笑。",
+          "source": "gn",
+          "page": 88119
+        },
+        {
+          "id": "c2-restaurant-008",
+          "word": "Tafelsilber",
+          "article": "das",
+          "zh": "银制餐具",
+          "example": "Das geerbte Tafelsilber kommt nur bei hohen Festen zum Einsatz.",
+          "meaning": "这套祖传银餐具只在重大节庆时才会使用。",
+          "source": "gn",
+          "page": 86127
+        },
+        {
+          "id": "c2-restaurant-009",
+          "word": "Tafelrunde",
+          "article": "die",
+          "zh": "围桌而坐的一群人",
+          "example": "Erst beim Nachtisch lockerte sich die Stimmung in der Tafelrunde.",
+          "meaning": "直到上甜点时，同桌众人的气氛才轻松起来。",
+          "source": "gn",
+          "page": 86126
+        },
+        {
+          "id": "c2-restaurant-010",
+          "word": "Gelage",
+          "article": "das",
+          "zh": "豪饮盛宴",
+          "example": "Das bescheidene Abendessen artete in ein nächtliches Gelage aus.",
+          "meaning": "原本简单的晚餐演变成了一场深夜狂饮。",
+          "source": "gn",
+          "page": 31143
+        }
+      ]
+    },
+    {
+      "title": "上菜的节奏",
+      "words": [
+        {
+          "id": "c2-restaurant-011",
+          "word": "Aperitif",
+          "article": "der",
+          "zh": "开胃酒",
+          "example": "Als Aperitif reichte man einen herben Wermut auf Eis.",
+          "meaning": "席前端上的是加冰、略带苦味的味美思酒。",
+          "source": "gn",
+          "page": 5033
+        },
+        {
+          "id": "c2-restaurant-012",
+          "word": "Amuse-Gueule",
+          "article": "das",
+          "zh": "餐前一口小点",
+          "example": "Ein Amuse-Gueule aus Räucherforelle stimmte auf das Fischmenü ein.",
+          "meaning": "一口烟熏鳟鱼小点拉开了全鱼宴的序幕。",
+          "source": "gn",
+          "page": 3953
+        },
+        {
+          "id": "c2-restaurant-013",
+          "word": "Menüfolge",
+          "article": "die",
+          "zh": "上菜顺序",
+          "example": "Die Menüfolge steigert sich von feinen Kräuternoten zu kräftigen Röstaromen.",
+          "meaning": "整套餐点从清雅的草本气息逐步过渡到浓郁的烘烤香。",
+          "source": "gn",
+          "page": 56226
+        },
+        {
+          "id": "c2-restaurant-014",
+          "word": "Terrine",
+          "article": "die",
+          "zh": "法式陶模冷盘",
+          "example": "Die fein marmorierte Terrine ließ sich in hauchdünne Scheiben schneiden.",
+          "meaning": "这道纹理细密的法式陶模冷盘能切成薄如蝉翼的片。",
+          "source": "gn",
+          "page": 87330
+        },
+        {
+          "id": "c2-restaurant-015",
+          "word": "Häppchen",
+          "article": "das",
+          "zh": "一口大小的小食",
+          "example": "Zu jedem Glas gab es ein eigens darauf abgestimmtes Häppchen.",
+          "meaning": "每一杯酒都配有一口专门搭配的小食。",
+          "source": "gn",
+          "page": 39851
+        },
+        {
+          "id": "c2-restaurant-016",
+          "word": "Entrée",
+          "article": "das",
+          "zh": "宴席头道菜",
+          "example": "Das warme Entrée aus gebratenen Wachteln fiel überraschend üppig aus.",
+          "meaning": "热头盘是煎鹌鹑，分量大得出人意料。",
+          "source": "gn",
+          "page": 22907
+        },
+        {
+          "id": "c2-restaurant-017",
+          "word": "Sorbet",
+          "article": "das",
+          "zh": "果味冰沙",
+          "example": "Zwischen Fisch und Wild erfrischte ein Sorbet aus grünen Äpfeln den Gaumen.",
+          "meaning": "鱼和野味之间上了一道青苹果冰沙，清爽解腻。",
+          "source": "gn",
+          "page": 80934
+        },
+        {
+          "id": "c2-restaurant-018",
+          "word": "Krönung",
+          "article": "die",
+          "zh": "点睛之作",
+          "example": "Die Krönung des Menüs war ausgerechnet der unscheinbarste Gang, ein klarer Pilzsud.",
+          "meaning": "整套菜的点睛之作恰是最不起眼的一道清菌汤。",
+          "source": "gn",
+          "page": 48887
+        },
+        {
+          "id": "c2-restaurant-019",
+          "word": "Parfait",
+          "article": "das",
+          "zh": "半冻甜点",
+          "example": "Im halb gefrorenen Parfait griff die Köchin die Rosmarinnote der Vorspeise wieder auf.",
+          "meaning": "厨师在半冻甜点中再次融入了前菜里的迷迭香风味。",
+          "source": "gn",
+          "page": 64623
+        },
+        {
+          "id": "c2-restaurant-020",
+          "word": "Digestif",
+          "article": "der",
+          "zh": "餐后助消化酒",
+          "example": "Ein milder Birnenbrand wurde als Digestif ausgeschenkt.",
+          "meaning": "餐后斟上了口感柔和的梨白兰地。",
+          "source": "gn",
+          "page": 18628
+        }
+      ]
+    },
+    {
+      "title": "酒款与陈酿",
+      "words": [
+        {
+          "id": "c2-restaurant-021",
+          "word": "Weinprobe",
+          "article": "die",
+          "zh": "品酒活动",
+          "example": "Zum Auftakt der Weinprobe schenkten wir zwei Jahrgänge desselben Weins aus.",
+          "meaning": "品酒活动一开始，我们就给大家斟了同一款酒的两个不同年份。",
+          "source": "gn",
+          "page": 96055
+        },
+        {
+          "id": "c2-restaurant-022",
+          "word": "Jahrgang",
+          "article": "der",
+          "zh": "葡萄酒年份",
+          "example": "Der kühlere Jahrgang zeigt selbst nach zehn Jahren erstaunliche Frische.",
+          "meaning": "气候偏凉那一年的酒，十年后依旧清新得出奇。",
+          "source": "gn",
+          "page": 42108
+        },
+        {
+          "id": "c2-restaurant-023",
+          "word": "Rebsorte",
+          "article": "die",
+          "zh": "酿酒葡萄品种",
+          "example": "Die würzige Rebsorte verleiht dem Verschnitt sein unverwechselbares Profil.",
+          "meaning": "这种带有辛香的葡萄赋予混酿酒鲜明的个性。",
+          "source": "gn",
+          "page": 70627
+        },
+        {
+          "id": "c2-restaurant-024",
+          "word": "Lese",
+          "article": "die",
+          "zh": "葡萄采收",
+          "example": "Der Winzer schob die Lese hinaus, bis die Trauben voll ausgereift waren.",
+          "meaning": "酒农将采收推迟到葡萄完全成熟时。",
+          "source": "gn",
+          "page": 52036
+        },
+        {
+          "id": "c2-restaurant-025",
+          "word": "Maische",
+          "article": "die",
+          "zh": "带皮果浆",
+          "example": "Wie lange der Most auf der Maische bleibt, prägt Farbe und Gerbstoffgehalt des Weins.",
+          "meaning": "葡萄汁与带皮果浆浸渍的时长影响酒的色泽和单宁含量。",
+          "source": "gn",
+          "page": 54360
+        },
+        {
+          "id": "c2-restaurant-026",
+          "word": "Barrique",
+          "article": "das",
+          "zh": "小型橡木酒桶",
+          "example": "Im neuen Barrique nahm der Wein kräftige Holznoten an.",
+          "meaning": "这款酒在新橡木小桶中染上了浓郁的木香。",
+          "source": "gn",
+          "page": 9097
+        },
+        {
+          "id": "c2-restaurant-027",
+          "word": "Tannin",
+          "article": "das",
+          "zh": "单宁",
+          "example": "Das noch raue Tannin zieht den Mund leicht zusammen.",
+          "meaning": "尚显粗涩的单宁让口腔有轻微收敛感。",
+          "source": "gn",
+          "page": 86443
+        },
+        {
+          "id": "c2-restaurant-028",
+          "word": "Säure",
+          "article": "die",
+          "zh": "酸度",
+          "example": "Die lebhafte Säure hält die Restsüße in Schach.",
+          "meaning": "活泼的酸度平衡了残糖带来的甜味。",
+          "source": "gn",
+          "page": 85769
+        },
+        {
+          "id": "c2-restaurant-029",
+          "word": "Fülle",
+          "article": "die",
+          "zh": "酒体的丰厚感",
+          "example": "Trotz seiner Fülle wirkt der Wein am Gaumen erstaunlich leichtfüßig.",
+          "meaning": "这款酒虽酒体丰厚，入口却出奇地轻盈。",
+          "source": "gn",
+          "page": 29637
+        },
+        {
+          "id": "c2-restaurant-030",
+          "word": "Reife",
+          "article": "die",
+          "zh": "适饮成熟度",
+          "example": "Die volle Reife dürfte dieser Riesling erst in einigen Jahren erreichen.",
+          "meaning": "这款雷司令恐怕还要过几年才会完全成熟。",
+          "source": "gn",
+          "page": 71306
+        }
+      ]
+    },
+    {
+      "title": "层次与余韵",
+      "words": [
+        {
+          "id": "c2-restaurant-031",
+          "word": "Gaumen",
+          "article": "der",
+          "zh": "味觉感受",
+          "example": "Am Gaumen wirkt der Käse milder, als sein Geruch vermuten lässt.",
+          "meaning": "这款奶酪入口比闻起来温和。",
+          "source": "gn",
+          "page": 30341
+        },
+        {
+          "id": "c2-restaurant-032",
+          "word": "Würze",
+          "article": "die",
+          "zh": "辛香风味",
+          "example": "Der Kümmel verleiht dem Brot eine erdige Würze.",
+          "meaning": "葛缕子给面包带来了带泥土气息的辛香。",
+          "source": "gn",
+          "page": 98469
+        },
+        {
+          "id": "c2-restaurant-033",
+          "word": "Bitterkeit",
+          "article": "die",
+          "zh": "苦味",
+          "example": "Die feine Bitterkeit der Orangenschale durchbricht die Süße der Creme.",
+          "meaning": "橙皮的微苦打破了奶油馅的甜腻。",
+          "source": "gn",
+          "page": 12256
+        },
+        {
+          "id": "c2-restaurant-034",
+          "word": "Schärfe",
+          "article": "die",
+          "zh": "辛辣感",
+          "example": "Die Schärfe des Meerrettichs steigt sofort in die Nase.",
+          "meaning": "辣根的辛辣味一下子直冲鼻腔。",
+          "source": "gn",
+          "page": 78150
+        },
+        {
+          "id": "c2-restaurant-035",
+          "word": "Frische",
+          "article": "die",
+          "zh": "清新感",
+          "example": "Etwas Limettenabrieb verleiht dem schweren Gericht überraschende Frische.",
+          "meaning": "少许青柠皮屑让这道厚重的菜意外地清爽。",
+          "source": "gn",
+          "page": 28781
+        },
+        {
+          "id": "c2-restaurant-036",
+          "word": "Hauch",
+          "article": "der",
+          "zh": "一丝淡味",
+          "example": "Ein Hauch von Rauch bleibt auf der Zunge zurück.",
+          "meaning": "舌尖留有一丝烟熏味。",
+          "source": "gn",
+          "page": 36355
+        },
+        {
+          "id": "c2-restaurant-037",
+          "word": "Anklang",
+          "article": "der",
+          "zh": "隐约相似的气息",
+          "example": "Im Duft der Brühe findet sich ein Anklang von Anis.",
+          "meaning": "汤的香气里隐约有些茴香的味道。",
+          "source": "gn",
+          "page": 4441
+        },
+        {
+          "id": "c2-restaurant-038",
+          "word": "Schwere",
+          "article": "die",
+          "zh": "厚重感",
+          "example": "Der Essig nimmt der buttrigen Sauce etwas von ihrer Schwere.",
+          "meaning": "醋减轻了黄油酱汁的厚重感。",
+          "source": "gn",
+          "page": 77902
+        },
+        {
+          "id": "c2-restaurant-039",
+          "word": "Intensität",
+          "article": "die",
+          "zh": "浓烈程度",
+          "example": "Beim Abkühlen verliert das Trüffelaroma deutlich an Intensität.",
+          "meaning": "冷却后，松露香气明显变淡。",
+          "source": "gn",
+          "page": 41297
+        },
+        {
+          "id": "c2-restaurant-040",
+          "word": "Nachhall",
+          "article": "der",
+          "zh": "悠长余韵",
+          "example": "Der nussige Nachhall überdauert selbst den letzten Schluck Kaffee.",
+          "meaning": "连最后一口咖啡喝完，坚果的余韵仍未散去。",
+          "source": "gn",
+          "page": 59611
+        }
+      ]
+    },
+    {
+      "title": "烹调与质地",
+      "words": [
+        {
+          "id": "c2-restaurant-041",
+          "word": "Fond",
+          "article": "der",
+          "zh": "浓缩高汤",
+          "example": "Ein kräftiger Fond aus gerösteten Knochen bildet die Grundlage der Sauce.",
+          "meaning": "用烤骨熬出的浓高汤是这道酱汁的底味。",
+          "source": "gn",
+          "page": 27809
+        },
+        {
+          "id": "c2-restaurant-042",
+          "word": "Sud",
+          "article": "der",
+          "zh": "烹煮用汤汁",
+          "example": "Der Zander zog in einem Sud aus Weißwein und Fenchel gar.",
+          "meaning": "梭鲈在白葡萄酒和茴香调成的汤汁中慢慢浸熟。",
+          "source": "gn",
+          "page": 85206
+        },
+        {
+          "id": "c2-restaurant-043",
+          "word": "Reduktion",
+          "article": "die",
+          "zh": "收浓的酱汁",
+          "example": "Eine glänzende Reduktion aus Portwein umrahmt das Filet.",
+          "meaning": "浓缩波特酒酱汁泛着光泽，围绕在里脊肉旁。",
+          "source": "gn",
+          "page": 70875
+        },
+        {
+          "id": "c2-restaurant-044",
+          "word": "Emulsion",
+          "article": "die",
+          "zh": "乳化酱汁",
+          "example": "Schon ein Grad zu viel genügt, damit sich die eben noch seidige Emulsion trennt.",
+          "meaning": "温度只要高一度，刚才还丝滑的乳化酱汁就会油水分离。",
+          "source": "gn",
+          "page": 22515
+        },
+        {
+          "id": "c2-restaurant-045",
+          "word": "Panade",
+          "article": "die",
+          "zh": "油炸裹衣",
+          "example": "Die lockere Panade hob sich in Wellen vom Schnitzel ab.",
+          "meaning": "酥松的裹衣从炸肉排表面呈波浪状鼓起。",
+          "source": "gn",
+          "page": 64210
+        },
+        {
+          "id": "c2-restaurant-046",
+          "word": "Farce",
+          "article": "die",
+          "zh": "细腻肉馅",
+          "example": "Eine luftige Farce aus Geflügel hält die Pilze in der Pastete zusammen.",
+          "meaning": "轻盈的禽肉泥把肉派里的蘑菇黏合在一起。",
+          "source": "gn",
+          "page": 25340
+        },
+        {
+          "id": "c2-restaurant-047",
+          "word": "Glasur",
+          "article": "die",
+          "zh": "亮面涂层",
+          "example": "Die dünne Glasur knackte beim ersten Bissen.",
+          "meaning": "薄薄的亮面糖衣一咬就脆裂了。",
+          "source": "gn",
+          "page": 33065
+        },
+        {
+          "id": "c2-restaurant-048",
+          "word": "Bindung",
+          "article": "die",
+          "zh": "酱汁的稠合度",
+          "example": "Der Sauce fehlt es trotz der Sahne an Bindung.",
+          "meaning": "尽管加了奶油，酱汁还是不够稠滑。",
+          "source": "gn",
+          "page": 11906
+        },
+        {
+          "id": "c2-restaurant-049",
+          "word": "Biss",
+          "article": "der",
+          "zh": "有嚼劲的口感",
+          "example": "Selbst nach langem Schmoren behielten die Linsen ihren Biss.",
+          "meaning": "即使长时间炖煮，扁豆依然有嚼劲。",
+          "source": "gn",
+          "page": 12225
+        },
+        {
+          "id": "c2-restaurant-050",
+          "word": "Textur",
+          "article": "die",
+          "zh": "食物质地",
+          "example": "Die samtige Textur des Pürees kontrastiert mit den knusprigen Kernen.",
+          "meaning": "泥蓉的丝滑质地与酥脆的果仁形成对比。",
+          "source": "gn",
+          "page": 87574
+        }
+      ]
+    },
+    {
+      "title": "饮食评论",
+      "words": [
+        {
+          "id": "c2-restaurant-051",
+          "word": "Feinschmecker",
+          "article": "der",
+          "zh": "美食鉴赏家",
+          "example": "Selbst ein verwöhnter Feinschmecker dürfte an dieser Brühe wenig auszusetzen haben.",
+          "meaning": "即使是口味挑剔的美食鉴赏家，大概也很难给这碗汤挑出什么毛病。",
+          "source": "gn",
+          "page": 25700
+        },
+        {
+          "id": "c2-restaurant-052",
+          "word": "Delikatesse",
+          "article": "die",
+          "zh": "珍馐",
+          "example": "Was früher als einfache Fischerkost galt, wird heute als Delikatesse gehandelt.",
+          "meaning": "昔日渔家的粗茶淡饭，如今被当作珍馐售卖。",
+          "source": "gn",
+          "page": 17835
+        },
+        {
+          "id": "c2-restaurant-053",
+          "word": "Raffinesse",
+          "article": "die",
+          "zh": "精妙巧思",
+          "example": "Die Raffinesse des Gerichts liegt im Wechsel der Temperaturen.",
+          "meaning": "这道菜的巧思在于冷热交替。",
+          "source": "gn",
+          "page": 69985
+        },
+        {
+          "id": "c2-restaurant-054",
+          "word": "Schlichtheit",
+          "article": "die",
+          "zh": "简朴之美",
+          "example": "Die scheinbare Schlichtheit der Suppe täuscht über den Aufwand hinweg.",
+          "meaning": "这道汤看似简单，背后却费了不少工夫。",
+          "source": "gn",
+          "page": 76095
+        },
+        {
+          "id": "c2-restaurant-055",
+          "word": "Opulenz",
+          "article": "die",
+          "zh": "奢华丰盛",
+          "example": "Die Opulenz des Buffets ging zulasten der handwerklichen Sorgfalt.",
+          "meaning": "自助餐一味追求丰盛，牺牲了制作的精细度。",
+          "source": "gn",
+          "page": 63235
+        },
+        {
+          "id": "c2-restaurant-056",
+          "word": "Garnitur",
+          "article": "die",
+          "zh": "配饰菜",
+          "example": "Die essbare Garnitur erfüllt hier mehr als einen dekorativen Zweck.",
+          "meaning": "这里的可食用配饰菜除了装点菜肴还有别的作用。",
+          "source": "gn",
+          "page": 30111
+        },
+        {
+          "id": "c2-restaurant-057",
+          "word": "Harmonie",
+          "article": "die",
+          "zh": "风味协调",
+          "example": "Ein zu süßer Wein stört die Harmonie von Fisch und Kräutern.",
+          "meaning": "过甜的酒会破坏鱼和香草之间的风味协调。",
+          "source": "gn",
+          "page": 36188
+        },
+        {
+          "id": "c2-restaurant-058",
+          "word": "Kontrast",
+          "article": "der",
+          "zh": "鲜明反差",
+          "example": "Den reizvollsten Kontrast bietet das kalte Eis zum heißen Kompott.",
+          "meaning": "最妙的反差来自冰凉的冰激凌和热腾腾的糖煮水果。",
+          "source": "gn",
+          "page": 47478
+        },
+        {
+          "id": "c2-restaurant-059",
+          "word": "Balance",
+          "article": "die",
+          "zh": "风味平衡",
+          "example": "Mit der letzten Prise Salz geriet die Balance der Aromen ins Wanken.",
+          "meaning": "最后那撮盐打乱了各种风味间的平衡。",
+          "source": "gn",
+          "page": 8595
+        },
+        {
+          "id": "c2-restaurant-060",
+          "word": "Kochkunst",
+          "article": "die",
+          "zh": "烹饪艺术",
+          "example": "Die hohe Kochkunst zeigt sich hier im bewussten Verzicht auf Effekte.",
+          "meaning": "这里的高超厨艺体现在有意舍弃花哨的效果上。",
+          "source": "gn",
+          "page": 46498
+        }
+      ]
+    }
+  ],
+  "library": [
+    {
+      "title": "沙龙与版本",
+      "words": [
+        {
+          "id": "c2-library-001",
+          "word": "Salon",
+          "article": "der",
+          "zh": "文艺沙龙",
+          "example": "Im literarischen Salon der Gräfin verkehrten auch verarmte Dichter.",
+          "meaning": "落魄诗人也是伯爵夫人文学沙龙的常客。",
+          "source": "gn",
+          "page": 74140
+        },
+        {
+          "id": "c2-library-002",
+          "word": "Lesung",
+          "article": "die",
+          "zh": "作品朗读会",
+          "example": "Die Autorin beschloss ihre Lesung mit einer unveröffentlichten Skizze.",
+          "meaning": "作者以一篇未发表的短文结束了朗读会。",
+          "source": "gn",
+          "page": 52091
+        },
+        {
+          "id": "c2-library-003",
+          "word": "Lektüre",
+          "article": "die",
+          "zh": "阅读",
+          "example": "Erst bei erneuter Lektüre erschließt sich der Doppelsinn des Titels.",
+          "meaning": "重读时才看得出标题的双重含义。",
+          "source": "gn",
+          "page": 51910
+        },
+        {
+          "id": "c2-library-004",
+          "word": "Debüt",
+          "article": "das",
+          "zh": "处女作",
+          "example": "Mit ihrem schmalen Debüt sorgte die Lyrikerin für Aufsehen.",
+          "meaning": "这位女诗人凭一本薄薄的处女作引起了轰动。",
+          "source": "gn",
+          "page": 17632
+        },
+        {
+          "id": "c2-library-005",
+          "word": "Erstausgabe",
+          "article": "die",
+          "zh": "初版本",
+          "example": "Die Erstausgabe enthält noch ein später gestrichenes Vorwort.",
+          "meaning": "初版本里还有一篇后来删去的序言。",
+          "source": "gn",
+          "page": 23747
+        },
+        {
+          "id": "c2-library-006",
+          "word": "Fassung",
+          "article": "die",
+          "zh": "作品版本",
+          "example": "In der letzten Fassung spart der Autor den Abschied ganz aus.",
+          "meaning": "在最终版本里，作者把道别的情节整个略去了。",
+          "source": "gn",
+          "page": 25400
+        },
+        {
+          "id": "c2-library-007",
+          "word": "Anthologie",
+          "article": "die",
+          "zh": "选集",
+          "example": "Die Anthologie vereint Stimmen aus drei Jahrhunderten.",
+          "meaning": "这本选集汇聚了横跨三个世纪的作家之声。",
+          "source": "gn",
+          "page": 4734
+        },
+        {
+          "id": "c2-library-008",
+          "word": "Nachlass",
+          "article": "der",
+          "zh": "身后遗稿",
+          "example": "Im Nachlass der Dichterin fand sich ein unvollendetes Drama.",
+          "meaning": "人们在女诗人的遗稿中发现了一部未完成的剧作。",
+          "source": "gn",
+          "page": 59662
+        },
+        {
+          "id": "c2-library-009",
+          "word": "Manuskript",
+          "article": "das",
+          "zh": "手稿",
+          "example": "Am Rand des Manuskripts wechseln sich zwei Handschriften ab.",
+          "meaning": "手稿页边交替出现两个人的笔迹。",
+          "source": "gn",
+          "page": 54771
+        },
+        {
+          "id": "c2-library-010",
+          "word": "Literaturkritik",
+          "article": "die",
+          "zh": "文学批评界",
+          "example": "Die zeitgenössische Literaturkritik nahm den Roman kühl auf.",
+          "meaning": "当时的文学批评界对这部小说反应冷淡。",
+          "source": "gn",
+          "page": 52805
+        }
+      ]
+    },
+    {
+      "title": "修辞辨析",
+      "words": [
+        {
+          "id": "c2-library-011",
+          "word": "Metapher",
+          "article": "die",
+          "zh": "隐喻",
+          "example": "Das brüchige Eis dient als Metapher für das schwindende Vertrauen.",
+          "meaning": "脆弱的冰面隐喻着日渐消退的信任。",
+          "source": "gn",
+          "page": 56474
+        },
+        {
+          "id": "c2-library-012",
+          "word": "Metonymie",
+          "article": "die",
+          "zh": "借代",
+          "example": "Mit der Metonymie „die Krone“ bezeichnet der Erzähler die königliche Macht.",
+          "meaning": "叙述者用“王冠”这一借代来指王权。",
+          "source": "gn",
+          "page": 56535
+        },
+        {
+          "id": "c2-library-013",
+          "word": "Allegorie",
+          "article": "die",
+          "zh": "寓意形象",
+          "example": "Die blinde Frau mit der Waage erscheint als Allegorie der Gerechtigkeit.",
+          "meaning": "手持天平的盲女作为正义的寓意形象出现。",
+          "source": "gn",
+          "page": 3049
+        },
+        {
+          "id": "c2-library-014",
+          "word": "Hyperbel",
+          "article": "die",
+          "zh": "夸张法",
+          "example": "Die Hyperbel „ein Meer von Tränen“ wirkt hier bewusst komisch.",
+          "meaning": "“泪流成海”这句夸张在这里有意制造了喜剧效果。",
+          "source": "gn",
+          "page": 39667
+        },
+        {
+          "id": "c2-library-015",
+          "word": "Euphemismus",
+          "article": "der",
+          "zh": "委婉语",
+          "example": "„Freisetzung“ dient dem Direktor als Euphemismus für Entlassung.",
+          "meaning": "经理用“释放人力”来委婉地表示解雇。",
+          "source": "gn",
+          "page": 24208
+        },
+        {
+          "id": "c2-library-016",
+          "word": "Anapher",
+          "article": "die",
+          "zh": "首语重复",
+          "example": "Die Anapher „Wir warten“ verbindet die ersten drei Verse.",
+          "meaning": "“我们等待”在每行开头反复出现，将前三行诗连在一起。",
+          "source": "gn",
+          "page": 4038
+        },
+        {
+          "id": "c2-library-017",
+          "word": "Antithese",
+          "article": "die",
+          "zh": "对举",
+          "example": "Die Antithese von äußerem Glanz und innerer Leere prägt die Rede.",
+          "meaning": "外在光鲜与内心空虚的对举贯穿这篇演说。",
+          "source": "gn",
+          "page": 4885
+        },
+        {
+          "id": "c2-library-018",
+          "word": "Oxymoron",
+          "article": "das",
+          "zh": "矛盾修辞",
+          "example": "Das Oxymoron „beredtes Schweigen“ bringt die Szene auf den Punkt.",
+          "meaning": "“雄辩的沉默”这一矛盾修辞点出了场景的精髓。",
+          "source": "gn",
+          "page": 63915
+        },
+        {
+          "id": "c2-library-019",
+          "word": "Chiasmus",
+          "article": "der",
+          "zh": "交错配列",
+          "example": "Im Chiasmus „Groß ist die Kunst, das Leben ist kurz“ kehrt sich die Wortstellung um.",
+          "meaning": "在“伟大的是艺术，生命却短暂”这一交错结构中，语序前后颠倒。",
+          "source": "gn",
+          "page": 16029
+        },
+        {
+          "id": "c2-library-020",
+          "word": "Litotes",
+          "article": "die",
+          "zh": "否定反说",
+          "example": "Mit der Litotes „nicht unbegabt“ spart der Kritiker am Lob.",
+          "meaning": "批评家用“并非没有才华”这一否定反说，赞得十分克制。",
+          "source": "gn",
+          "page": 52846
+        }
+      ]
+    },
+    {
+      "title": "讽刺与语气",
+      "words": [
+        {
+          "id": "c2-library-021",
+          "word": "Ironie",
+          "article": "die",
+          "zh": "反讽",
+          "example": "Die Ironie des Lobes entgeht allein dem Gelobten.",
+          "meaning": "只有受夸奖的人自己没听出赞美中的反讽。",
+          "source": "gn",
+          "page": 41699
+        },
+        {
+          "id": "c2-library-022",
+          "word": "Sarkasmus",
+          "article": "der",
+          "zh": "尖刻讥讽",
+          "example": "Sein beißender Sarkasmus richtet sich gegen die Sieger.",
+          "meaning": "他把尖刻的讥讽对准了胜利者。",
+          "source": "gn",
+          "page": 74547
+        },
+        {
+          "id": "c2-library-023",
+          "word": "Satire",
+          "article": "die",
+          "zh": "讽刺作品",
+          "example": "Die Satire entlarvt die Eitelkeit der vermeintlichen Wohltäter.",
+          "meaning": "这部讽刺作品揭穿了那些所谓慈善家的虚荣心。",
+          "source": "gn",
+          "page": 74603
+        },
+        {
+          "id": "c2-library-024",
+          "word": "Persiflage",
+          "article": "die",
+          "zh": "戏仿嘲弄",
+          "example": "Der Text liest sich wie eine Persiflage auf amtliche Rundschreiben.",
+          "meaning": "这篇文章读来像是在戏仿公文通告。",
+          "source": "gn",
+          "page": 65474
+        },
+        {
+          "id": "c2-library-025",
+          "word": "Parodie",
+          "article": "die",
+          "zh": "滑稽模仿",
+          "example": "Für ihre Parodie übernimmt sie sogar das Versmaß des Originals.",
+          "meaning": "为写这首戏仿诗，她连原作的格律也沿用了。",
+          "source": "gn",
+          "page": 64715
+        },
+        {
+          "id": "c2-library-026",
+          "word": "Groteske",
+          "article": "die",
+          "zh": "怪诞之作",
+          "example": "Was als Familienidylle beginnt, kippt in eine düstere Groteske.",
+          "meaning": "开头温馨的家庭故事逐渐变成了一出阴暗的怪诞剧。",
+          "source": "gn",
+          "page": 34243
+        },
+        {
+          "id": "c2-library-027",
+          "word": "Zynismus",
+          "article": "der",
+          "zh": "冷酷嘲讽",
+          "example": "Angesichts der Not grenzt sein Rat an Zynismus.",
+          "meaning": "面对这样的苦难，他的建议近乎冷酷的嘲弄。",
+          "source": "gn",
+          "page": 100991
+        },
+        {
+          "id": "c2-library-028",
+          "word": "Pathos",
+          "article": "das",
+          "zh": "激昂的语调",
+          "example": "Ein trockener Nebensatz bricht das feierliche Pathos der Rede.",
+          "meaning": "一句平淡冷峻的从句打破了演说庄严激昂的语调。",
+          "source": "gn",
+          "page": 65022
+        },
+        {
+          "id": "c2-library-029",
+          "word": "Understatement",
+          "article": "das",
+          "zh": "刻意轻描淡写",
+          "example": "Die Niederlage eine kleine Panne zu nennen, ist meisterhaftes Understatement.",
+          "meaning": "把惨败说成一点小差错，堪称轻描淡写的典范。",
+          "source": "gn",
+          "page": 90707
+        },
+        {
+          "id": "c2-library-030",
+          "word": "Hintersinn",
+          "article": "der",
+          "zh": "言外深意",
+          "example": "Der Hintersinn dieser scheinbar harmlosen Bemerkung erschließt sich erst beim zweiten Lesen.",
+          "meaning": "这句貌似无害的话，读第二遍才品得出弦外之音。",
+          "source": "gn",
+          "page": 38107
+        }
+      ]
+    },
+    {
+      "title": "叙事的结构",
+      "words": [
+        {
+          "id": "c2-library-031",
+          "word": "Erzähler",
+          "article": "der",
+          "zh": "叙述者",
+          "example": "Der unzuverlässige Erzähler verwickelt sich zunehmend in Widersprüche.",
+          "meaning": "这位不可靠的叙述者越来越自相矛盾。",
+          "source": "gn",
+          "page": 23902
+        },
+        {
+          "id": "c2-library-032",
+          "word": "Perspektivwechsel",
+          "article": "der",
+          "zh": "叙述视角转换",
+          "example": "Ein jäher Perspektivwechsel macht aus dem Beobachter einen Verdächtigen.",
+          "meaning": "叙述视角骤然一转，旁观者成了嫌疑人。",
+          "source": "gn",
+          "page": 65562
+        },
+        {
+          "id": "c2-library-033",
+          "word": "Rahmenhandlung",
+          "article": "die",
+          "zh": "框架故事",
+          "example": "Die Rahmenhandlung führt die Reisenden in einem Gasthaus zusammen.",
+          "meaning": "框架故事让旅人们在一家客栈相聚。",
+          "source": "gn",
+          "page": 70005
+        },
+        {
+          "id": "c2-library-034",
+          "word": "Rückblende",
+          "article": "die",
+          "zh": "倒叙片段",
+          "example": "Eine kurze Rückblende erklärt die Furcht der Mutter vor dem Meer.",
+          "meaning": "一小段倒叙交代了母亲为何害怕大海。",
+          "source": "gn",
+          "page": 73629
+        },
+        {
+          "id": "c2-library-035",
+          "word": "Wendepunkt",
+          "article": "der",
+          "zh": "情节转折点",
+          "example": "Die Entdeckung des zweiten Briefes markiert den Wendepunkt der Handlung.",
+          "meaning": "第二封信的发现标志着情节的转折。",
+          "source": "gn",
+          "page": 96498
+        },
+        {
+          "id": "c2-library-036",
+          "word": "Prolog",
+          "article": "der",
+          "zh": "序幕",
+          "example": "Schon im Prolog nimmt der Chor das Ende des Dramas vorweg.",
+          "meaning": "合唱队在序幕中便预示了全剧的结局。",
+          "source": "gn",
+          "page": 68413
+        },
+        {
+          "id": "c2-library-037",
+          "word": "Epilog",
+          "article": "der",
+          "zh": "尾声",
+          "example": "Im Epilog meldet sich erstmals der verschollene Bruder zu Wort.",
+          "meaning": "直到尾声，失踪的兄弟才第一次开口讲述。",
+          "source": "gn",
+          "page": 23089
+        },
+        {
+          "id": "c2-library-038",
+          "word": "Monolog",
+          "article": "der",
+          "zh": "独白",
+          "example": "Der innere Monolog lässt die Grenzen zwischen Traum und Erinnerung verschwimmen.",
+          "meaning": "内心独白模糊了梦境与回忆的界限。",
+          "source": "gn",
+          "page": 58015
+        },
+        {
+          "id": "c2-library-039",
+          "word": "Dialog",
+          "article": "der",
+          "zh": "对白",
+          "example": "Der knappe Dialog lebt von dem, was beide verschweigen.",
+          "meaning": "简短对白的妙处在于双方都避而不谈的内容。",
+          "source": "gn",
+          "page": 18369
+        },
+        {
+          "id": "c2-library-040",
+          "word": "Ellipse",
+          "article": "die",
+          "zh": "叙事省略",
+          "example": "Eine zeitliche Ellipse überspringt die Jahre im Exil.",
+          "meaning": "一处时间上的叙事省略跳过了流亡岁月。",
+          "source": "gn",
+          "page": 22310
+        }
+      ]
+    },
+    {
+      "title": "人物与母题",
+      "words": [
+        {
+          "id": "c2-library-041",
+          "word": "Protagonist",
+          "article": "der",
+          "zh": "主角",
+          "example": "Der Protagonist verweigert sich der ihm zugedachten Heldenrolle.",
+          "meaning": "主角拒绝扮演为他安排好的英雄角色。",
+          "source": "gn",
+          "page": 68549
+        },
+        {
+          "id": "c2-library-042",
+          "word": "Antagonist",
+          "article": "der",
+          "zh": "对立角色",
+          "example": "Der Antagonist teilt ausgerechnet das Ideal seines Gegners.",
+          "meaning": "这位对立角色偏偏与对手怀有相同的理想。",
+          "source": "gn",
+          "page": 4706
+        },
+        {
+          "id": "c2-library-043",
+          "word": "Charakterisierung",
+          "article": "die",
+          "zh": "人物刻画",
+          "example": "Zur Charakterisierung der Tante genügen der Autorin zwei beiläufige Gesten.",
+          "meaning": "作者只用两个不经意的动作就刻画出了姑妈的形象。",
+          "source": "gn",
+          "page": 15852
+        },
+        {
+          "id": "c2-library-044",
+          "word": "Leitmotiv",
+          "article": "das",
+          "zh": "反复出现的主导母题",
+          "example": "Das Ticken der Uhr zieht sich als Leitmotiv durch alle Kapitel.",
+          "meaning": "钟表的滴答声作为主导母题贯穿各章。",
+          "source": "gn",
+          "page": 51874
+        },
+        {
+          "id": "c2-library-045",
+          "word": "Zwiespalt",
+          "article": "der",
+          "zh": "内心矛盾",
+          "example": "Der Zwiespalt zwischen Treue und Ehrgeiz lähmt den jungen Offizier.",
+          "meaning": "忠诚与野心的冲突让年轻军官无法行动。",
+          "source": "gn",
+          "page": 100834
+        },
+        {
+          "id": "c2-library-046",
+          "word": "Zerrissenheit",
+          "article": "die",
+          "zh": "内心的撕裂感",
+          "example": "Die abgehackten Sätze spiegeln die innere Zerrissenheit der Figur.",
+          "meaning": "断断续续的句子映照出人物内心的撕裂感。",
+          "source": "gn",
+          "page": 99553
+        },
+        {
+          "id": "c2-library-047",
+          "word": "Schicksal",
+          "article": "das",
+          "zh": "命运",
+          "example": "Der Held glaubt, seinem Schicksal durch Flucht entgehen zu können.",
+          "meaning": "主人公相信逃走就能摆脱自己的命运。",
+          "source": "gn",
+          "page": 75477
+        },
+        {
+          "id": "c2-library-048",
+          "word": "Läuterung",
+          "article": "die",
+          "zh": "心灵净化",
+          "example": "Die vermeintliche Läuterung des Täters erweist sich als Täuschung.",
+          "meaning": "犯人看似洗心革面，结果只是假象。",
+          "source": "gn",
+          "page": 53698
+        },
+        {
+          "id": "c2-library-049",
+          "word": "Identifikation",
+          "article": "die",
+          "zh": "读者的代入认同",
+          "example": "Der kühle Ton erschwert die Identifikation mit der Hauptfigur.",
+          "meaning": "冷峻的语调使读者难以代入主人公。",
+          "source": "gn",
+          "page": 40242
+        },
+        {
+          "id": "c2-library-050",
+          "word": "Bezugnahme",
+          "article": "die",
+          "zh": "援引与呼应",
+          "example": "Die beiläufige Bezugnahme auf den Prolog verleiht dem Schluss eine ironische Wendung.",
+          "meaning": "对序言看似随意的呼应使结尾出现了讽刺性的转折。",
+          "source": "gn",
+          "page": 11340
+        }
+      ]
+    },
+    {
+      "title": "认识与存在",
+      "words": [
+        {
+          "id": "c2-library-051",
+          "word": "Erkenntnistheorie",
+          "article": "die",
+          "zh": "认识论",
+          "example": "Die Frage nach den Grenzen des Wissens gehört zur Erkenntnistheorie.",
+          "meaning": "有关知识界限的问题属于认识论范畴。",
+          "source": "gn",
+          "page": 23519
+        },
+        {
+          "id": "c2-library-052",
+          "word": "Ontologie",
+          "article": "die",
+          "zh": "本体论",
+          "example": "Die Ontologie dieses Romans kennt keinen festen Unterschied zwischen Mensch und Ding.",
+          "meaning": "在这部小说的本体论中，人与物之间并没有固定的界限。",
+          "source": "gn",
+          "page": 63078
+        },
+        {
+          "id": "c2-library-053",
+          "word": "Metaphysik",
+          "article": "die",
+          "zh": "形而上学",
+          "example": "Seine Kritik an der Metaphysik beginnt mit dem Begriff der Zeit.",
+          "meaning": "他对形而上学的批判从时间概念开始。",
+          "source": "gn",
+          "page": 56477
+        },
+        {
+          "id": "c2-library-054",
+          "word": "Bewusstsein",
+          "article": "das",
+          "zh": "意识",
+          "example": "Lässt sich das Bewusstsein des Erzählers von seiner Sprache trennen?",
+          "meaning": "叙述者的意识可以和他的语言分开吗？",
+          "source": "gn",
+          "page": 11279
+        },
+        {
+          "id": "c2-library-055",
+          "word": "Anschauung",
+          "article": "die",
+          "zh": "直观认识",
+          "example": "Die Autorin spielt die sinnliche Anschauung gegen das abstrakte Urteil aus.",
+          "meaning": "作者刻意使感官直观与抽象判断形成对立。",
+          "source": "gn",
+          "page": 4616
+        },
+        {
+          "id": "c2-library-056",
+          "word": "Vernunft",
+          "article": "die",
+          "zh": "理性",
+          "example": "Die Philosophin erhebt die Vernunft zum Maßstab des Handelns.",
+          "meaning": "这位哲学家把理性奉为行为的准绳。",
+          "source": "gn",
+          "page": 92670
+        },
+        {
+          "id": "c2-library-057",
+          "word": "Erscheinung",
+          "article": "die",
+          "zh": "现象或表象",
+          "example": "Der Dialog kreist um den Unterschied zwischen Wesen und Erscheinung.",
+          "meaning": "这段对话围绕本质与现象的区别展开。",
+          "source": "gn",
+          "page": 23712
+        },
+        {
+          "id": "c2-library-058",
+          "word": "Wesen",
+          "article": "das",
+          "zh": "本质",
+          "example": "Im Wandel der Dinge sucht der Denker nach ihrem bleibenden Wesen.",
+          "meaning": "思想家在事物的变化中探寻其恒久的本质。",
+          "source": "gn",
+          "page": 96674
+        },
+        {
+          "id": "c2-library-059",
+          "word": "Gewissheit",
+          "article": "die",
+          "zh": "确凿的把握",
+          "example": "Die Gewissheit der eigenen Existenz bildet den Ausgangspunkt des Essays.",
+          "meaning": "对自身存在的确信构成了这篇随笔的出发点。",
+          "source": "gn",
+          "page": 32687
+        },
+        {
+          "id": "c2-library-060",
+          "word": "Skepsis",
+          "article": "die",
+          "zh": "怀疑态度",
+          "example": "Die radikale Skepsis des Autors macht selbst vor der Sprache nicht halt.",
+          "meaning": "作者彻底的怀疑态度连语言本身也不放过。",
+          "source": "gn",
+          "page": 80129
+        }
+      ]
+    },
+    {
+      "title": "自由与道德",
+      "words": [
+        {
+          "id": "c2-library-061",
+          "word": "Ethik",
+          "article": "die",
+          "zh": "伦理学",
+          "example": "Die Autorin entwirft eine Ethik der Fürsorge.",
+          "meaning": "作者勾勒出一套关怀伦理学。",
+          "source": "gn",
+          "page": 24125
+        },
+        {
+          "id": "c2-library-062",
+          "word": "Gewissen",
+          "article": "das",
+          "zh": "良知",
+          "example": "Der Erzähler beruft sich auf sein Gewissen, wo er sich der Verantwortung entziehen will.",
+          "meaning": "叙述者每逢想逃避责任，便拿自己的良知当借口。",
+          "source": "gn",
+          "page": 32680
+        },
+        {
+          "id": "c2-library-063",
+          "word": "Willensfreiheit",
+          "article": "die",
+          "zh": "意志自由",
+          "example": "Setzt persönliche Schuld zwingend Willensfreiheit voraus?",
+          "meaning": "个人有过错就必然以意志自由为前提吗？",
+          "source": "gn",
+          "page": 97215
+        },
+        {
+          "id": "c2-library-064",
+          "word": "Determinismus",
+          "article": "der",
+          "zh": "决定论",
+          "example": "Ein strenger Determinismus lässt im Weltbild der Figur keinen Raum für Zufall.",
+          "meaning": "在这个人物的世界观中，严格的决定论不给偶然性留下余地。",
+          "source": "gn",
+          "page": 18174
+        },
+        {
+          "id": "c2-library-065",
+          "word": "Autonomie",
+          "article": "die",
+          "zh": "自主性",
+          "example": "Der Philosoph versteht Autonomie als die Fähigkeit, sich selbst Gesetze zu geben.",
+          "meaning": "这位哲学家把自主性理解为给自己立法的能力。",
+          "source": "gn",
+          "page": 7586
+        },
+        {
+          "id": "c2-library-066",
+          "word": "Tugend",
+          "article": "die",
+          "zh": "美德",
+          "example": "Was der Vater für eine Tugend hält, nennt die Tochter blinden Gehorsam.",
+          "meaning": "父亲奉为美德的品质，女儿却称之为盲从。",
+          "source": "gn",
+          "page": 89842
+        },
+        {
+          "id": "c2-library-067",
+          "word": "Utilitarismus",
+          "article": "der",
+          "zh": "功利主义",
+          "example": "Die Debatte um den Utilitarismus entzündet sich an der Frage nach dem Glück der Mehrheit.",
+          "meaning": "关于功利主义的辩论因多数人的幸福问题而起。",
+          "source": "gn",
+          "page": 91609
+        },
+        {
+          "id": "c2-library-068",
+          "word": "Altruismus",
+          "article": "der",
+          "zh": "利他主义",
+          "example": "Hinter dem scheinbaren Altruismus vermutet die Erzählerin ein Bedürfnis nach Anerkennung.",
+          "meaning": "叙述者怀疑，表面上的利他行为背后隐藏着对认可的渴望。",
+          "source": "gn",
+          "page": 3527
+        },
+        {
+          "id": "c2-library-069",
+          "word": "Gewissenskonflikt",
+          "article": "der",
+          "zh": "良心上的两难",
+          "example": "Das Versprechen an die Schwester stürzt ihn in einen Gewissenskonflikt.",
+          "meaning": "对姐姐的承诺让他陷入道德两难。",
+          "source": "gn",
+          "page": 32686
+        },
+        {
+          "id": "c2-library-070",
+          "word": "Maxime",
+          "article": "die",
+          "zh": "行为准则",
+          "example": "Die Maxime seines Handelns lautet, niemanden zum bloßen Mittel zu machen.",
+          "meaning": "他的行为准则是绝不把任何人仅仅当作手段。",
+          "source": "gn",
+          "page": 55568
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "title": "展厅与馆藏",
+      "words": [
+        {
+          "id": "c2-gallery-001",
+          "word": "Kurator",
+          "article": "der",
+          "zh": "策展人",
+          "example": "Der Kurator stellt den frühen Skizzen die späten Gemälde gegenüber.",
+          "meaning": "策展人把早期草图与晚期画作并置对照。",
+          "source": "gn",
+          "page": 49477
+        },
+        {
+          "id": "c2-gallery-002",
+          "word": "Vernissage",
+          "article": "die",
+          "zh": "画展开幕酒会",
+          "example": "Zur Vernissage erschien die Künstlerin mit ihrem ersten Modell.",
+          "meaning": "艺术家带着她的第一位模特出席了画展开幕酒会。",
+          "source": "gn",
+          "page": 92669
+        },
+        {
+          "id": "c2-gallery-003",
+          "word": "Retrospektive",
+          "article": "die",
+          "zh": "回顾展",
+          "example": "Die Retrospektive widmet der kaum bekannten Frühphase einen ganzen Saal.",
+          "meaning": "这次回顾展用整整一个展厅呈现鲜为人知的创作早期。",
+          "source": "gn",
+          "page": 72079
+        },
+        {
+          "id": "c2-gallery-004",
+          "word": "Exponat",
+          "article": "das",
+          "zh": "展品",
+          "example": "Das unscheinbarste Exponat entpuppt sich als Schlüssel zum Verständnis der Schau.",
+          "meaning": "最不起眼的展品竟是理解整个展览的关键。",
+          "source": "gn",
+          "page": 24541
+        },
+        {
+          "id": "c2-gallery-005",
+          "word": "Vitrine",
+          "article": "die",
+          "zh": "玻璃展柜",
+          "example": "In der abgedunkelten Vitrine ist die Tinte kaum zu erkennen.",
+          "meaning": "在光线调暗的玻璃展柜里，几乎辨不出墨迹。",
+          "source": "gn",
+          "page": 93565
+        },
+        {
+          "id": "c2-gallery-006",
+          "word": "Fundus",
+          "article": "der",
+          "zh": "馆藏储备",
+          "example": "Aus dem Fundus des Hauses kamen lange verschollene Bühnenentwürfe zum Vorschein.",
+          "meaning": "从馆藏储备中发现了失踪已久的舞台设计稿。",
+          "source": "gn",
+          "page": 29158
+        },
+        {
+          "id": "c2-gallery-007",
+          "word": "Dauerleihgabe",
+          "article": "die",
+          "zh": "长期出借的展品",
+          "example": "Das Triptychon hängt als Dauerleihgabe einer Stiftung im Hauptsaal.",
+          "meaning": "这幅三联画由一家基金会长期出借，悬挂在主厅。",
+          "source": "gn",
+          "page": 17544
+        },
+        {
+          "id": "c2-gallery-008",
+          "word": "Schenkung",
+          "article": "die",
+          "zh": "无偿捐赠",
+          "example": "Durch eine private Schenkung gelangten die Zeichnungen ins Museum.",
+          "meaning": "这批素描通过私人捐赠进入博物馆。",
+          "source": "gn",
+          "page": 75407
+        },
+        {
+          "id": "c2-gallery-009",
+          "word": "Sammlung",
+          "article": "die",
+          "zh": "馆藏系列",
+          "example": "Der Ankauf schließt eine empfindliche Lücke in der grafischen Sammlung.",
+          "meaning": "此次购藏填补了版画馆藏中的一项重要空白。",
+          "source": "gn",
+          "page": 74301
+        },
+        {
+          "id": "c2-gallery-010",
+          "word": "Katalog",
+          "article": "der",
+          "zh": "展览图录",
+          "example": "Der wissenschaftliche Katalog verzeichnet auch die verschollenen Werke.",
+          "meaning": "这本学术图录还收录了下落不明的作品。",
+          "source": "gn",
+          "page": 44385
+        }
+      ]
+    },
+    {
+      "title": "来源与真伪",
+      "words": [
+        {
+          "id": "c2-gallery-011",
+          "word": "Provenienz",
+          "article": "die",
+          "zh": "藏品流传来源",
+          "example": "Die Provenienz des Gemäldes lässt sich nur bis 1946 zurückverfolgen.",
+          "meaning": "这幅画的流传史只能追溯到1946年。",
+          "source": "gn",
+          "page": 68631
+        },
+        {
+          "id": "c2-gallery-012",
+          "word": "Raubkunst",
+          "article": "die",
+          "zh": "遭劫掠的艺术品",
+          "example": "Die Forscherin prüft, ob es sich bei dem Bild um Raubkunst handelt.",
+          "meaning": "研究人员正在查明这幅画是否属于遭劫掠的艺术品。",
+          "source": "gn",
+          "page": 70308
+        },
+        {
+          "id": "c2-gallery-013",
+          "word": "Restitution",
+          "article": "die",
+          "zh": "向原权利人返还文物",
+          "example": "Die Erben beantragten die Restitution der Bronzen.",
+          "meaning": "继承人提出了返还这批青铜器的申请。",
+          "source": "gn",
+          "page": 72032
+        },
+        {
+          "id": "c2-gallery-014",
+          "word": "Fundort",
+          "article": "der",
+          "zh": "出土地点",
+          "example": "Der genaue Fundort des Schmuckstücks ist auf einer alten Karte vermerkt.",
+          "meaning": "一张旧地图标明了这件首饰的确切出土地点。",
+          "source": "gn",
+          "page": 29153
+        },
+        {
+          "id": "c2-gallery-015",
+          "word": "Inschrift",
+          "article": "die",
+          "zh": "铭文",
+          "example": "Eine kaum lesbare Inschrift nennt den Namen des Stifters.",
+          "meaning": "一段几乎无法辨认的铭文记载了捐献者的名字。",
+          "source": "gn",
+          "page": 41121
+        },
+        {
+          "id": "c2-gallery-016",
+          "word": "Datierung",
+          "article": "die",
+          "zh": "断代",
+          "example": "Die Datierung der Tafel stützt sich auf die Jahresringe des Holzes.",
+          "meaning": "这幅木板画的断代依据是木材的年轮。",
+          "source": "gn",
+          "page": 17498
+        },
+        {
+          "id": "c2-gallery-017",
+          "word": "Zuschreibung",
+          "article": "die",
+          "zh": "作品归属判定",
+          "example": "Neue Archivfunde stellen die Zuschreibung an einen flämischen Meister infrage.",
+          "meaning": "新发现的档案对该作出自一位佛兰德大师的说法提出了质疑。",
+          "source": "gn",
+          "page": 100487
+        },
+        {
+          "id": "c2-gallery-018",
+          "word": "Urheberschaft",
+          "article": "die",
+          "zh": "创作归属",
+          "example": "Die Signatur allein reicht kaum aus, um die Urheberschaft zweifelsfrei zu klären.",
+          "meaning": "仅凭签名很难确凿判定作品出自谁手。",
+          "source": "gn",
+          "page": 91455
+        },
+        {
+          "id": "c2-gallery-019",
+          "word": "Plagiat",
+          "article": "das",
+          "zh": "剽窃之作",
+          "example": "Was die einen als Hommage würdigten, verwarfen die anderen als unverhohlenes Plagiat.",
+          "meaning": "有人称赞作品意在致敬，也有人斥其为公然抄袭。",
+          "source": "gn",
+          "page": 66696
+        },
+        {
+          "id": "c2-gallery-020",
+          "word": "Unikat",
+          "article": "das",
+          "zh": "孤品",
+          "example": "Erst als die Gussform zerstört war, ließ sich die Bronze als Unikat ausweisen.",
+          "meaning": "直到铸模被销毁，这件青铜作品才得以被认定为孤品。",
+          "source": "gn",
+          "page": 90861
+        }
+      ]
+    },
+    {
+      "title": "材料与修复",
+      "words": [
+        {
+          "id": "c2-gallery-021",
+          "word": "Erhaltungszustand",
+          "article": "der",
+          "zh": "保存状况",
+          "example": "Der schlechte Erhaltungszustand verbietet einen Transport der Tafel.",
+          "meaning": "这幅木板画保存状况不佳，无法运送。",
+          "source": "gn",
+          "page": 23469
+        },
+        {
+          "id": "c2-gallery-022",
+          "word": "Konservierung",
+          "article": "die",
+          "zh": "保护性处理",
+          "example": "Bei der Konservierung ging es zunächst darum, lose Farbschollen zu sichern.",
+          "meaning": "保护处理的首要任务是固定松动的颜料片。",
+          "source": "gn",
+          "page": 47316
+        },
+        {
+          "id": "c2-gallery-023",
+          "word": "Restaurierung",
+          "article": "die",
+          "zh": "修复",
+          "example": "Erst nach der Restaurierung trat das ursprüngliche Blau wieder hervor.",
+          "meaning": "直到修复完成，原有的蓝色才再次显现。",
+          "source": "gn",
+          "page": 72026
+        },
+        {
+          "id": "c2-gallery-024",
+          "word": "Patina",
+          "article": "die",
+          "zh": "表面包浆",
+          "example": "Die grünliche Patina verleiht der Bronze einen matten Glanz.",
+          "meaning": "泛绿的包浆令这件青铜器呈现柔和的光泽。",
+          "source": "gn",
+          "page": 65038
+        },
+        {
+          "id": "c2-gallery-025",
+          "word": "Firnis",
+          "article": "der",
+          "zh": "绘画表层清漆",
+          "example": "Der vergilbte Firnis ließ den Himmel bräunlich erscheinen.",
+          "meaning": "泛黄的清漆让画中的天空显得有些发褐。",
+          "source": "gn",
+          "page": 26712
+        },
+        {
+          "id": "c2-gallery-026",
+          "word": "Pigment",
+          "article": "das",
+          "zh": "颜料色粉",
+          "example": "Das kostbare blaue Pigment blieb dem Mantel der Madonna vorbehalten.",
+          "meaning": "这种珍贵的蓝色颜料只用在圣母的斗篷上。",
+          "source": "gn",
+          "page": 66440
+        },
+        {
+          "id": "c2-gallery-027",
+          "word": "Bindemittel",
+          "article": "das",
+          "zh": "颜料黏合剂",
+          "example": "Als Bindemittel für die Farben diente hier Eigelb.",
+          "meaning": "这幅画用蛋黄作为颜料的黏合剂。",
+          "source": "gn",
+          "page": 11893
+        },
+        {
+          "id": "c2-gallery-028",
+          "word": "Grundierung",
+          "article": "die",
+          "zh": "画面底层涂料",
+          "example": "An den ausgesparten Stellen scheint die rötliche Grundierung durch.",
+          "meaning": "留白处透出了泛红的底层涂料。",
+          "source": "gn",
+          "page": 34489
+        },
+        {
+          "id": "c2-gallery-029",
+          "word": "Leinwand",
+          "article": "die",
+          "zh": "画布",
+          "example": "Ein feiner Riss durchzieht die Leinwand vom Rand bis zur Bildmitte.",
+          "meaning": "一道细裂口从画布边缘一直延伸到画面中央。",
+          "source": "gn",
+          "page": 51798
+        },
+        {
+          "id": "c2-gallery-030",
+          "word": "Retusche",
+          "article": "die",
+          "zh": "局部修补着色",
+          "example": "Unter UV-Licht hebt sich die spätere Retusche deutlich vom Original ab.",
+          "meaning": "紫外光下，后期补色的部分与原作清楚地区分开来。",
+          "source": "gn",
+          "page": 72115
+        }
+      ]
+    },
+    {
+      "title": "画面的秩序",
+      "words": [
+        {
+          "id": "c2-gallery-031",
+          "word": "Komposition",
+          "article": "die",
+          "zh": "构图",
+          "example": "Die streng gegliederte Komposition lenkt den Blick auf die leere Mitte.",
+          "meaning": "严整的构图把视线引向空旷的画面中心。",
+          "source": "gn",
+          "page": 47072
+        },
+        {
+          "id": "c2-gallery-032",
+          "word": "Bildfläche",
+          "article": "die",
+          "zh": "画面平面",
+          "example": "Die dunkle Wand nimmt fast die gesamte Bildfläche ein.",
+          "meaning": "深色墙壁几乎占满了整个画面。",
+          "source": "gn",
+          "page": 11727
+        },
+        {
+          "id": "c2-gallery-033",
+          "word": "Vordergrund",
+          "article": "der",
+          "zh": "前景",
+          "example": "Im Vordergrund versperrt ein umgestürzter Wagen den Blick ins Tal.",
+          "meaning": "前景中翻倒的车辆挡住了望向山谷的视线。",
+          "source": "gn",
+          "page": 93993
+        },
+        {
+          "id": "c2-gallery-034",
+          "word": "Hintergrund",
+          "article": "der",
+          "zh": "背景",
+          "example": "Die kleine Prozession im Hintergrund erschließt sich erst aus der Nähe.",
+          "meaning": "只有靠近看，才能辨出背景中那支小小的行列。",
+          "source": "gn",
+          "page": 38078
+        },
+        {
+          "id": "c2-gallery-035",
+          "word": "Fluchtpunkt",
+          "article": "der",
+          "zh": "透视消失点",
+          "example": "Die Linien der Pflastersteine laufen auf einen gemeinsamen Fluchtpunkt zu.",
+          "meaning": "铺路石的线条汇向同一个消失点。",
+          "source": "gn",
+          "page": 27298
+        },
+        {
+          "id": "c2-gallery-036",
+          "word": "Horizont",
+          "article": "der",
+          "zh": "地平线",
+          "example": "Der hoch angesetzte Horizont lässt dem Himmel nur einen schmalen Streifen.",
+          "meaning": "高置的地平线只给天空留下一条窄带。",
+          "source": "gn",
+          "page": 39072
+        },
+        {
+          "id": "c2-gallery-037",
+          "word": "Bildausschnitt",
+          "article": "der",
+          "zh": "取景范围",
+          "example": "Der enge Bildausschnitt schneidet beide Figuren an den Schultern an.",
+          "meaning": "狭窄的取景范围在肩部截去了两个人物的部分形象。",
+          "source": "gn",
+          "page": 11687
+        },
+        {
+          "id": "c2-gallery-038",
+          "word": "Symmetrie",
+          "article": "die",
+          "zh": "对称布局",
+          "example": "Eine leicht versetzte Tür durchbricht die strenge Symmetrie der Fassade.",
+          "meaning": "一扇略微偏移的门打破了建筑立面严格的对称布局。",
+          "source": "gn",
+          "page": 85536
+        },
+        {
+          "id": "c2-gallery-039",
+          "word": "Diagonale",
+          "article": "die",
+          "zh": "构图对角线",
+          "example": "Die ausgestreckten Arme bilden eine Diagonale quer durch das Bild.",
+          "meaning": "伸展的双臂构成了一条斜贯画面的对角线。",
+          "source": "gn",
+          "page": 18329
+        },
+        {
+          "id": "c2-gallery-040",
+          "word": "Silhouette",
+          "article": "die",
+          "zh": "剪影轮廓",
+          "example": "Vor dem hellen Fenster zeichnet sich die Silhouette eines Kindes ab.",
+          "meaning": "明亮的窗前映出一个孩子的剪影。",
+          "source": "gn",
+          "page": 79813
+        }
+      ]
+    },
+    {
+      "title": "色彩与笔触",
+      "words": [
+        {
+          "id": "c2-gallery-041",
+          "word": "Farbton",
+          "article": "der",
+          "zh": "色调",
+          "example": "Ein kühler Farbton verbindet die beiden Bildhälften.",
+          "meaning": "一种冷色调把画面的左右两半连为一体。",
+          "source": "gn",
+          "page": 25334
+        },
+        {
+          "id": "c2-gallery-042",
+          "word": "Palette",
+          "article": "die",
+          "zh": "画家选用的色系",
+          "example": "Die Malerin beschränkt ihre Palette auf Ocker, Weiß und Schwarz.",
+          "meaning": "这位画家只选用赭色、白色和黑色。",
+          "source": "gn",
+          "page": 64116
+        },
+        {
+          "id": "c2-gallery-043",
+          "word": "Farbigkeit",
+          "article": "die",
+          "zh": "色彩表现",
+          "example": "Die gedämpfte Farbigkeit der späten Bilder überrascht nach dem leuchtenden Frühwerk.",
+          "meaning": "看过明艳的早期作品后，晚期画作的低调色彩令人意外。",
+          "source": "gn",
+          "page": 25318
+        },
+        {
+          "id": "c2-gallery-044",
+          "word": "Pinselstrich",
+          "article": "der",
+          "zh": "笔触",
+          "example": "Mit einem einzigen Pinselstrich deutet er die Krümmung des Rückens an.",
+          "meaning": "他仅用一笔便勾出了背部的弧度。",
+          "source": "gn",
+          "page": 66572
+        },
+        {
+          "id": "c2-gallery-045",
+          "word": "Duktus",
+          "article": "der",
+          "zh": "运笔风格",
+          "example": "Der nervöse Duktus der Zeichnung überträgt sich auf die ganze Szene.",
+          "meaning": "素描中急促不安的运笔给整个场景都染上了紧张感。",
+          "source": "gn",
+          "page": 20068
+        },
+        {
+          "id": "c2-gallery-046",
+          "word": "Schraffur",
+          "article": "die",
+          "zh": "排线",
+          "example": "Eine dichte Schraffur verdunkelt die rechte Gesichtshälfte.",
+          "meaning": "密集的排线把右半边脸压暗了。",
+          "source": "gn",
+          "page": 76897
+        },
+        {
+          "id": "c2-gallery-047",
+          "word": "Schattierung",
+          "article": "die",
+          "zh": "明暗层次",
+          "example": "Die feine Schattierung verleiht den Stofffalten Volumen.",
+          "meaning": "细腻的明暗层次让衣褶有了立体感。",
+          "source": "gn",
+          "page": 75167
+        },
+        {
+          "id": "c2-gallery-048",
+          "word": "Lichtspiel",
+          "article": "das",
+          "zh": "光影变化",
+          "example": "Das flüchtige Lichtspiel auf dem Wasser ist mit wenigen Tupfern eingefangen.",
+          "meaning": "寥寥几个色点就捕捉到了水面上转瞬即逝的光影。",
+          "source": "gn",
+          "page": 52298
+        },
+        {
+          "id": "c2-gallery-049",
+          "word": "Reflex",
+          "article": "der",
+          "zh": "反射光",
+          "example": "Ein rötlicher Reflex auf der Klinge verrät das Feuer außerhalb des Bildes.",
+          "meaning": "刀刃上的一抹红色反光透露出画外有火光。",
+          "source": "gn",
+          "page": 70928
+        },
+        {
+          "id": "c2-gallery-050",
+          "word": "Proportion",
+          "article": "die",
+          "zh": "比例关系",
+          "example": "Die Größe der Hände steht in auffälliger Proportion zum winzigen Kopf.",
+          "meaning": "硕大的双手与小小的脑袋形成了引人注目的比例关系。",
+          "source": "gn",
+          "page": 68485
+        }
+      ]
+    },
+    {
+      "title": "雕塑与铸造",
+      "words": [
+        {
+          "id": "c2-gallery-051",
+          "word": "Skulptur",
+          "article": "die",
+          "zh": "雕塑",
+          "example": "Die Skulptur erschließt sich erst beim Umschreiten vollständig.",
+          "meaning": "绕着这件雕塑走一圈，才能完整领略它。",
+          "source": "gn",
+          "page": 80245
+        },
+        {
+          "id": "c2-gallery-052",
+          "word": "Relief",
+          "article": "das",
+          "zh": "浮雕",
+          "example": "Seitliches Licht lässt das flache Relief überraschend plastisch wirken.",
+          "meaning": "侧光让这件浅浮雕显得格外立体。",
+          "source": "gn",
+          "page": 71642
+        },
+        {
+          "id": "c2-gallery-053",
+          "word": "Büste",
+          "article": "die",
+          "zh": "半身像",
+          "example": "Die Büste zeigt den Herrscher ohne die üblichen Insignien.",
+          "meaning": "半身像中的统治者没有佩戴常见的权力标志。",
+          "source": "gn",
+          "page": 15351
+        },
+        {
+          "id": "c2-gallery-054",
+          "word": "Torso",
+          "article": "der",
+          "zh": "残缺的躯干雕像",
+          "example": "Der Torso lässt die ursprüngliche Haltung der Arme nur erahnen.",
+          "meaning": "从这尊残躯雕像只能隐约推测双臂原本的姿态。",
+          "source": "gn",
+          "page": 88574
+        },
+        {
+          "id": "c2-gallery-055",
+          "word": "Sockel",
+          "article": "der",
+          "zh": "雕像底座",
+          "example": "Der niedrige Sockel bringt die Figur auf Augenhöhe mit den Besuchern.",
+          "meaning": "低矮的底座使雕像与观众视线齐平。",
+          "source": "gn",
+          "page": 80372
+        },
+        {
+          "id": "c2-gallery-056",
+          "word": "Bronze",
+          "article": "die",
+          "zh": "青铜雕像",
+          "example": "Die lebensgroße Bronze entstand nach einem Modell aus Wachs.",
+          "meaning": "这尊等身青铜雕像由蜡模制成。",
+          "source": "gn",
+          "page": 14069
+        },
+        {
+          "id": "c2-gallery-057",
+          "word": "Guss",
+          "article": "der",
+          "zh": "铸造件",
+          "example": "Der erste Guss weist am linken Fuß eine offene Naht auf.",
+          "meaning": "首件铸品的左脚处有一道未闭合的接缝。",
+          "source": "gn",
+          "page": 34943
+        },
+        {
+          "id": "c2-gallery-058",
+          "word": "Marmor",
+          "article": "der",
+          "zh": "大理石",
+          "example": "Im unbehandelten Marmor sind die Spuren des Werkzeugs noch sichtbar.",
+          "meaning": "未经打磨的大理石上仍能看到工具的痕迹。",
+          "source": "gn",
+          "page": 55024
+        },
+        {
+          "id": "c2-gallery-059",
+          "word": "Meißel",
+          "article": "der",
+          "zh": "雕刻凿",
+          "example": "Der breite Meißel hinterließ tiefe Kerben im Gewand.",
+          "meaning": "宽凿在雕像的衣袍上留下了深深的刻痕。",
+          "source": "gn",
+          "page": 55956
+        },
+        {
+          "id": "c2-gallery-060",
+          "word": "Statuette",
+          "article": "die",
+          "zh": "小型雕像",
+          "example": "Die Statuette war für einen privaten Hausaltar bestimmt.",
+          "meaning": "这尊小雕像原本是为私人家用祭坛制作的。",
+          "source": "gn",
+          "page": 83284
+        }
+      ]
+    },
+    {
+      "title": "画种与表现",
+      "words": [
+        {
+          "id": "c2-gallery-061",
+          "word": "Stillleben",
+          "article": "das",
+          "zh": "静物画",
+          "example": "Im Stillleben verweist die angefaulte Frucht auf die Vergänglichkeit.",
+          "meaning": "静物画中微微腐烂的果实暗示着万物易逝。",
+          "source": "gn",
+          "page": 83969
+        },
+        {
+          "id": "c2-gallery-062",
+          "word": "Selbstporträt",
+          "article": "das",
+          "zh": "自画像",
+          "example": "Im späten Selbstporträt meidet der Maler den Blick des Betrachters.",
+          "meaning": "在晚年的自画像中，画家避开了观众的视线。",
+          "source": "gn",
+          "page": 78880
+        },
+        {
+          "id": "c2-gallery-063",
+          "word": "Genremalerei",
+          "article": "die",
+          "zh": "风俗画",
+          "example": "Die niederländische Genremalerei machte den bürgerlichen Alltag bildwürdig.",
+          "meaning": "尼德兰风俗画让市民日常生活成为值得入画的题材。",
+          "source": "gn",
+          "page": 31596
+        },
+        {
+          "id": "c2-gallery-064",
+          "word": "Fresko",
+          "article": "das",
+          "zh": "湿壁画",
+          "example": "Das Fresko folgt der Wölbung der Kapellendecke.",
+          "meaning": "这幅湿壁画顺着小教堂顶棚的弧度展开。",
+          "source": "gn",
+          "page": 28603
+        },
+        {
+          "id": "c2-gallery-065",
+          "word": "Triptychon",
+          "article": "das",
+          "zh": "三联画",
+          "example": "Bei geschlossenem Triptychon ist nur eine schlichte Verkündigungsszene zu sehen.",
+          "meaning": "三联画合拢时，只能看到一幅朴素的圣母领报图。",
+          "source": "gn",
+          "page": 89442
+        },
+        {
+          "id": "c2-gallery-066",
+          "word": "Holzschnitt",
+          "article": "der",
+          "zh": "木刻版画",
+          "example": "Der Holzschnitt lebt vom harten Wechsel zwischen Schwarz und Weiß.",
+          "meaning": "这幅木刻版画的表现力来自黑与白的强烈交替。",
+          "source": "gn",
+          "page": 38876
+        },
+        {
+          "id": "c2-gallery-067",
+          "word": "Aquarell",
+          "article": "das",
+          "zh": "水彩画",
+          "example": "Im Aquarell übernimmt das unbemalte Papier die Rolle des Lichts.",
+          "meaning": "在这幅水彩画中，未着色的纸面承担了表现光线的作用。",
+          "source": "gn",
+          "page": 5288
+        },
+        {
+          "id": "c2-gallery-068",
+          "word": "Collage",
+          "article": "die",
+          "zh": "拼贴画",
+          "example": "Die Collage setzt sich aus Fahrkarten und zerrissenen Stadtplänen zusammen.",
+          "meaning": "这幅拼贴画由车票和撕碎的城市地图组成。",
+          "source": "gn",
+          "page": 16519
+        },
+        {
+          "id": "c2-gallery-069",
+          "word": "Installation",
+          "article": "die",
+          "zh": "装置艺术作品",
+          "example": "Die begehbare Installation verändert sich mit jedem Schritt des Besuchers.",
+          "meaning": "这件可步入的装置作品随着观众的每一步而变化。",
+          "source": "gn",
+          "page": 41205
+        },
+        {
+          "id": "c2-gallery-070",
+          "word": "Abstraktion",
+          "article": "die",
+          "zh": "抽象化",
+          "example": "Der Weg zur Abstraktion lässt sich an der Auflösung der Landschaftsformen ablesen.",
+          "meaning": "从风景形态的逐步消解中，可以看出画家走向抽象的过程。",
+          "source": "gn",
+          "page": 1297
+        }
+      ]
+    }
+  ]
+}

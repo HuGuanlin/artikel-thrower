@@ -1,0 +1,107 @@
+[
+  {
+    "title": "走进教室",
+    "words": [
+      {"id":"a1-school-001","word":"Schule","article":"die","zh":"学校","example":"Die Schule ist nicht weit von hier.","meaning":"学校离这里不远。","source":"gn","page":77291},
+      {"id":"a1-school-002","word":"Lehrer","article":"der","zh":"男教师","example":"Der Lehrer schreibt an die Tafel.","meaning":"男老师在黑板上写字。","source":"gn","page":51562},
+      {"id":"a1-school-003","word":"Klassenzimmer","article":"das","zh":"教室","example":"Das Klassenzimmer ist im ersten Stock.","meaning":"教室在二楼。","source":"gn","page":45761},
+      {"id":"a1-school-004","word":"Schülerin","article":"die","zh":"女学生","example":"Die Schülerin liest laut vor.","meaning":"这名女学生在大声朗读。","source":"gn","page":78225},
+      {"id":"a1-school-005","word":"Unterricht","article":"der","zh":"课程教学","example":"Der Unterricht beginnt um acht Uhr.","meaning":"八点开始上课。","source":"gn","page":91177},
+      {"id":"a1-school-006","word":"Klasse","article":"die","zh":"班级","example":"Die Klasse hat heute Sport.","meaning":"这个班今天有体育课。","source":"gn","page":45726},
+      {"id":"a1-school-007","word":"Schüler","article":"der","zh":"男学生","example":"Der Schüler meldet sich.","meaning":"这名男学生举手了。","source":"gn","page":78219},
+      {"id":"a1-school-008","word":"Tafel","article":"die","zh":"黑板","example":"Die Tafel ist schon voll.","meaning":"黑板已经写满了。","source":"gn","page":86119},
+      {"id":"a1-school-009","word":"Lehrerin","article":"die","zh":"女教师","example":"Die Lehrerin zeigt uns ein Bild.","meaning":"女老师给我们看一张图。","source":"gn","page":51568},
+      {"id":"a1-school-010","word":"Pause","article":"die","zh":"课间休息","example":"Die Pause dauert zehn Minuten.","meaning":"课间休息十分钟。","source":"gn","page":65125}
+    ]
+  },
+  {
+    "title": "打开文具盒",
+    "words": [
+      {"id":"a1-school-011","word":"Mäppchen","article":"das","zh":"文具盒","example":"Das Mäppchen liegt im Rucksack.","meaning":"文具盒在背包里。","source":"gn","page":59162},
+      {"id":"a1-school-012","word":"Bleistift","article":"der","zh":"铅笔","example":"Der Bleistift ist zu kurz.","meaning":"这支铅笔太短了。","source":"gn","page":12549},
+      {"id":"a1-school-013","word":"Schultasche","article":"die","zh":"书包","example":"Die Schultasche ist heute schwer.","meaning":"今天书包很沉。","source":"gn","page":77372},
+      {"id":"a1-school-014","word":"Lineal","article":"das","zh":"直尺","example":"Das Lineal ist dreißig Zentimeter lang.","meaning":"这把直尺长三十厘米。","source":"gn","page":52641},
+      {"id":"a1-school-015","word":"Kugelschreiber","article":"der","zh":"圆珠笔","example":"Der Kugelschreiber schreibt blau.","meaning":"这支圆珠笔写出来是蓝色的。","source":"gn","page":48977},
+      {"id":"a1-school-016","word":"Papier","article":"das","zh":"纸","example":"Das Papier ist auf beiden Seiten weiß.","meaning":"这张纸两面都是白色的。","source":"gn","page":64389},
+      {"id":"a1-school-017","word":"Kreide","article":"die","zh":"粉笔","example":"Die Kreide liegt vor der Tafel.","meaning":"粉笔在黑板前面。","source":"gn","page":48292},
+      {"id":"a1-school-018","word":"Spitzer","article":"der","zh":"卷笔刀","example":"Der Spitzer ist in der Schublade.","meaning":"卷笔刀在抽屉里。","source":"gn","page":81966},
+      {"id":"a1-school-019","word":"Heft","article":"das","zh":"练习本","example":"Das Heft gehört Paul.","meaning":"这个练习本是保罗的。","source":"gn","page":36898},
+      {"id":"a1-school-020","word":"Füller","article":"der","zh":"钢笔","example":"Der Füller schreibt nicht mehr.","meaning":"这支钢笔写不出字了。","source":"gn","page":29640}
+    ]
+  },
+  {
+    "title": "做题和考试",
+    "words": [
+      {"id":"a1-school-021","word":"Aufgabe","article":"die","zh":"题目","example":"Die Aufgabe steht auf Seite zehn.","meaning":"题目在第十页。","source":"gn","page":6593},
+      {"id":"a1-school-022","word":"Test","article":"der","zh":"小测验","example":"Der Test dauert eine halbe Stunde.","meaning":"小测验持续半小时。","source":"gn","page":87380},
+      {"id":"a1-school-023","word":"Frage","article":"die","zh":"问题","example":"Die Frage ist leicht.","meaning":"这个问题很简单。","source":"gn","page":28085},
+      {"id":"a1-school-024","word":"Beispiel","article":"das","zh":"例子","example":"Das Beispiel hilft mir sehr.","meaning":"这个例子对我很有帮助。","source":"gn","page":10083},
+      {"id":"a1-school-025","word":"Antwort","article":"die","zh":"答案","example":"Die Antwort ist richtig.","meaning":"答案是对的。","source":"gn","page":4927},
+      {"id":"a1-school-026","word":"Fehler","article":"der","zh":"错误","example":"Der Fehler ist im zweiten Satz.","meaning":"错误出在第二句。","source":"gn","page":25597},
+      {"id":"a1-school-027","word":"Hausaufgabe","article":"die","zh":"家庭作业","example":"Die Hausaufgabe ist für morgen.","meaning":"这份家庭作业明天交。","source":"gn","page":36547},
+      {"id":"a1-school-028","word":"Prüfung","article":"die","zh":"考试","example":"Die Prüfung findet am Montag statt.","meaning":"考试安排在星期一。","source":"gn","page":68867},
+      {"id":"a1-school-029","word":"Note","article":"die","zh":"成绩","example":"Die Note ist besser als letztes Mal.","meaning":"这次的成绩比上次好。","source":"gn","page":61835},
+      {"id":"a1-school-030","word":"Lösung","article":"die","zh":"解答","example":"Die Lösung steht hinten im Buch.","meaning":"解答在书的后面。","source":"gn","page":53742}
+    ]
+  },
+  {
+    "title": "看看课程表",
+    "words": [
+      {"id":"a1-school-031","word":"Stundenplan","article":"der","zh":"课程表","example":"Der Stundenplan hängt an der Wand.","meaning":"课程表挂在墙上。","source":"gn","page":84917},
+      {"id":"a1-school-032","word":"Fach","article":"das","zh":"学科","example":"Das Fach ist neu für mich.","meaning":"我刚开始学这门课。","source":"gn","page":24720},
+      {"id":"a1-school-033","word":"Mathematik","article":"die","zh":"数学","example":"Die Mathematik ist für mich leicht.","meaning":"数学对我来说很简单。","source":"gn","page":55380},
+      {"id":"a1-school-034","word":"Schulbuch","article":"das","zh":"课本","example":"Das Schulbuch hat viele Bilder.","meaning":"课本里有很多图。","source":"gn","page":77248},
+      {"id":"a1-school-035","word":"Biologie","article":"die","zh":"生物学","example":"Die Biologie ist mein Lieblingsfach.","meaning":"生物是我最喜欢的课。","source":"gn","page":12024},
+      {"id":"a1-school-036","word":"Geschichte","article":"die","zh":"历史","example":"Die Geschichte der Stadt ist spannend.","meaning":"这座城市的历史很有意思。","source":"gn","page":32114},
+      {"id":"a1-school-037","word":"Kunst","article":"die","zh":"艺术","example":"Die Kunst im Museum gefällt mir.","meaning":"我喜欢博物馆里的艺术作品。","source":"gn","page":49197},
+      {"id":"a1-school-038","word":"Physik","article":"die","zh":"物理学","example":"Die Physik erklärt viele Dinge.","meaning":"物理学能解释很多事情。","source":"gn","page":66319},
+      {"id":"a1-school-039","word":"Geografie","article":"die","zh":"地理学","example":"Die Geografie Europas interessiert mich.","meaning":"我对欧洲地理感兴趣。","source":"gn","page":31641},
+      {"id":"a1-school-040","word":"Chemie","article":"die","zh":"化学","example":"Die Chemie spielt beim Kochen eine Rolle.","meaning":"做饭时也会用到化学知识。","source":"gn","page":15967}
+    ]
+  },
+  {
+    "title": "学德语",
+    "words": [
+      {"id":"a1-school-041","word":"Sprache","article":"die","zh":"语言","example":"Die Sprache ist neu für mich.","meaning":"我刚开始学这门语言。","source":"gn","page":82142},
+      {"id":"a1-school-042","word":"Wort","article":"das","zh":"单词","example":"Das Wort „Apfel“ hat fünf Buchstaben.","meaning":"“Apfel”这个单词有五个字母。","source":"gn","page":98023},
+      {"id":"a1-school-043","word":"Satz","article":"der","zh":"句子","example":"Der Satz ist sehr kurz.","meaning":"这个句子很短。","source":"gn","page":74640},
+      {"id":"a1-school-044","word":"Übung","article":"die","zh":"练习","example":"Die Übung macht Spaß.","meaning":"这个练习很有趣。","source":"gn","page":102412},
+      {"id":"a1-school-045","word":"Buchstabe","article":"der","zh":"字母","example":"Der Buchstabe steht am Anfang.","meaning":"这个字母在开头。","source":"gn","page":14410},
+      {"id":"a1-school-046","word":"Wörterbuch","article":"das","zh":"词典","example":"Das Wörterbuch liegt neben dem Heft.","meaning":"词典在练习本旁边。","source":"gn","page":98425},
+      {"id":"a1-school-047","word":"Text","article":"der","zh":"课文","example":"Der Text ist auf Deutsch.","meaning":"这篇课文是德语的。","source":"gn","page":87512},
+      {"id":"a1-school-048","word":"Zahl","article":"die","zh":"数字","example":"Die Zahl steht auf der Karte.","meaning":"卡片上写着这个数字。","source":"gn","page":98777},
+      {"id":"a1-school-049","word":"Artikel","article":"der","zh":"冠词","example":"Der Artikel steht vor dem Nomen.","meaning":"冠词放在名词前面。","source":"gn","page":5900},
+      {"id":"a1-school-050","word":"Silbe","article":"die","zh":"音节","example":"Die Silbe ist lang.","meaning":"这个音节很长。","source":"gn","page":79707}
+    ]
+  },
+  {
+    "title": "聊聊职业",
+    "words": [
+      {"id":"a1-school-051","word":"Beruf","article":"der","zh":"职业","example":"Der Beruf passt gut zu mir.","meaning":"这个职业很适合我。","source":"gn","page":10608},
+      {"id":"a1-school-052","word":"Ausbildung","article":"die","zh":"职业培训","example":"Die Ausbildung dauert drei Jahre.","meaning":"职业培训为期三年。","source":"gn","page":6945},
+      {"id":"a1-school-053","word":"Praktikum","article":"das","zh":"实习","example":"Das Praktikum beginnt im Juli.","meaning":"实习从七月开始。","source":"gn","page":67867},
+      {"id":"a1-school-054","word":"Chef","article":"der","zh":"男上司","example":"Der Chef ist heute nicht da.","meaning":"男上司今天不在。","source":"gn","page":15940},
+      {"id":"a1-school-055","word":"Kollegin","article":"die","zh":"女同事","example":"Die Kollegin zeigt mir das Büro.","meaning":"女同事带我参观办公室。","source":"gn","page":46724},
+      {"id":"a1-school-056","word":"Mechaniker","article":"der","zh":"男机修工","example":"Der Mechaniker repariert mein Auto.","meaning":"男机修工在修我的车。","source":"gn","page":55631},
+      {"id":"a1-school-057","word":"Köchin","article":"die","zh":"女厨师","example":"Die Köchin macht heute Suppe.","meaning":"女厨师今天做汤。","source":"gn","page":49813},
+      {"id":"a1-school-058","word":"Kollege","article":"der","zh":"男同事","example":"Der Kollege hilft mir am Computer.","meaning":"男同事帮我操作电脑。","source":"gn","page":46721},
+      {"id":"a1-school-059","word":"Friseurin","article":"die","zh":"女理发师","example":"Die Friseurin schneidet mir die Haare.","meaning":"女理发师给我剪头发。","source":"gn","page":28800},
+      {"id":"a1-school-060","word":"Arbeit","article":"die","zh":"工作","example":"Die Arbeit macht mir Spaß.","meaning":"我喜欢这份工作。","source":"gn","page":5361}
+    ]
+  },
+  {
+    "title": "留下联系方式",
+    "words": [
+      {"id":"a1-school-061","word":"Name","article":"der","zh":"姓名","example":"Der Name steht auf der Liste.","meaning":"名单上有这个名字。","source":"gn","page":59984},
+      {"id":"a1-school-062","word":"Adresse","article":"die","zh":"地址","example":"Die Adresse ist noch aktuell.","meaning":"这个地址现在还有效。","source":"gn","page":2018},
+      {"id":"a1-school-063","word":"Vorname","article":"der","zh":"名字","example":"Der Vorname meiner Lehrerin ist Anna.","meaning":"我女老师的名字是安娜。","source":"gn","page":94140},
+      {"id":"a1-school-064","word":"Gespräch","article":"das","zh":"交谈","example":"Das Gespräch dauert nur kurz.","meaning":"这次交谈很短。","source":"gn","page":32395},
+      {"id":"a1-school-065","word":"Nachname","article":"der","zh":"姓氏","example":"Der Nachname ist schwer zu schreiben.","meaning":"这个姓不好写。","source":"gn","page":59682},
+      {"id":"a1-school-066","word":"Telefonnummer","article":"die","zh":"电话号码","example":"Die Telefonnummer hat sich geändert.","meaning":"电话号码换了。","source":"gn","page":87067},
+      {"id":"a1-school-067","word":"Brief","article":"der","zh":"信件","example":"Der Brief kommt aus Berlin.","meaning":"这封信来自柏林。","source":"gn","page":13886},
+      {"id":"a1-school-068","word":"Nachricht","article":"die","zh":"消息","example":"Die Nachricht ist für dich.","meaning":"这条消息是给你的。","source":"gn","page":59688},
+      {"id":"a1-school-069","word":"Telefonat","article":"das","zh":"通话","example":"Das Telefonat ist zu Ende.","meaning":"通话结束了。","source":"gn","page":87042},
+      {"id":"a1-school-070","word":"Gruß","article":"der","zh":"问候","example":"Der Gruß kommt von meiner Klasse.","meaning":"这是我们班送来的问候。","source":"gn","page":34614}
+    ]
+  }
+]

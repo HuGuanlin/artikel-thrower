@@ -1,0 +1,26 @@
+{
+  "name": "artikel-thrower",
+  "version": "1.0.0",
+  "description": "German noun gender practice with local progress and spaced review",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "build": "node tools/encode-web-images.cjs && node tools/build.cjs --pages",
+    "build:offline": "node tools/build.cjs",
+    "build:preview": "node tools/preview/build.cjs",
+    "test": "node --test tests/learning.test.mjs tests/player.test.mjs tests/haptics.test.mjs tests/vocabulary.test.mjs",
+    "test:pages": "node tests/pages.cjs",
+    "test:full": "node tests/pages.cjs --full"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

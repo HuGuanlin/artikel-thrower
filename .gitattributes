@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.glb binary
+*.webp binary
+*.png binary
+*.woff2 binary
+/docs/** linguist-generated=true
+/assets/kenney-food-kit/** linguist-vendored=true

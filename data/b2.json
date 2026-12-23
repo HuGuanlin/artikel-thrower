@@ -1,0 +1,584 @@
+{
+  "market": [
+    {
+      "title": "品牌与零售",
+      "words": [
+        {"id":"b2-market-001","word":"Einzelhandel","article":"der","zh":"零售业","example":"Im Einzelhandel bleiben viele Geschäfte sonntags geschlossen.","meaning":"零售业的许多店铺周日不营业。","source":"gn","page":21704},
+        {"id":"b2-market-002","word":"Sortiment","article":"das","zh":"商品种类","example":"Das Sortiment der Filiale umfasst inzwischen auch lose Gewürze.","meaning":"这家分店现在也经营散装香料。","source":"gn","page":80961},
+        {"id":"b2-market-003","word":"Kundschaft","article":"die","zh":"顾客群","example":"Seit dem Umbau zieht der Laden auch jüngere Kundschaft an.","meaning":"重新装修后，这家店也吸引了更年轻的顾客。","source":"gn","page":49187},
+        {"id":"b2-market-004","word":"Hersteller","article":"der","zh":"生产商","example":"Der Hersteller gibt auf den Motor fünf Jahre Garantie.","meaning":"生产商为电机提供五年保修。","source":"gn","page":37609},
+        {"id":"b2-market-005","word":"Warenangebot","article":"das","zh":"在售商品","example":"Das Warenangebot richtet sich nach der Größe des Standorts.","meaning":"门店规模决定了出售哪些商品。","source":"gn","page":95181},
+        {"id":"b2-market-006","word":"Nachfrage","article":"die","zh":"需求","example":"Nach dem ersten Frost steigt die Nachfrage nach Winterreifen.","meaning":"初霜过后，冬季轮胎的需求上升了。","source":"gn","page":59602},
+        {"id":"b2-market-007","word":"Vertrieb","article":"der","zh":"销售渠道","example":"Für den Vertrieb in Deutschland suchen wir noch Partner.","meaning":"我们还在寻找德国的经销合作伙伴。","source":"gn","page":93026},
+        {"id":"b2-market-008","word":"Lieferkette","article":"die","zh":"供应链","example":"Ein fehlendes Bauteil kann die ganze Lieferkette unterbrechen.","meaning":"缺少一个零部件就可能导致整条供应链中断。","source":"gn","page":52520},
+        {"id":"b2-market-009","word":"Markenprodukt","article":"das","zh":"品牌商品","example":"Das Markenprodukt schneidet im Vergleich kaum besser ab als die günstigere Variante.","meaning":"相比便宜款，这件品牌商品的表现好不了多少。","source":"gn","page":54935},
+        {"id":"b2-market-010","word":"Absatz","article":"der","zh":"销量","example":"Der Absatz von Einwegbechern hat sich binnen eines Jahres halbiert.","meaning":"一次性杯子的销量在一年内减半。","source":"gn","page":1117}
+      ]
+    },
+    {
+      "title": "广告与促销",
+      "words": [
+        {"id":"b2-market-011","word":"Werbespot","article":"der","zh":"广告短片","example":"Im Werbespot bleibt selbst ein weißes Hemd fleckenfrei.","meaning":"广告片里，连白衬衫都没沾上一点污渍。","source":"gn","page":96541},
+        {"id":"b2-market-012","word":"Lockangebot","article":"das","zh":"引客特价商品","example":"Das Lockangebot war schon kurz nach Ladenöffnung ausverkauft.","meaning":"这款吸引顾客的特价商品刚开门不久就卖光了。","source":"gn","page":52927},
+        {"id":"b2-market-013","word":"Warenprobe","article":"die","zh":"试用装","example":"Der Bestellung lag eine kostenlose Warenprobe bei.","meaning":"订单里附赠了一份试用装。","source":"gn","page":95193},
+        {"id":"b2-market-014","word":"Werbeslogan","article":"der","zh":"广告语","example":"Den Werbeslogan kennt fast jeder, die Marke dahinter kaum jemand.","meaning":"广告语几乎人人都知道，却很少有人记得对应的品牌。","source":"gn","page":96540},
+        {"id":"b2-market-015","word":"Kaufentscheidung","article":"die","zh":"购买决定","example":"Bei meiner Kaufentscheidung gab die lange Garantie den Ausschlag.","meaning":"促使我下决心购买的是保修期长。","source":"gn","page":44561},
+        {"id":"b2-market-016","word":"Gewinnspiel","article":"das","zh":"有奖活动","example":"Wer am Gewinnspiel teilnimmt, muss eine E-Mail-Adresse angeben.","meaning":"参加有奖活动的人需要提供电子邮箱。","source":"gn","page":32671},
+        {"id":"b2-market-017","word":"Kaufanreiz","article":"der","zh":"购买诱因","example":"Als zusätzlichen Kaufanreiz bietet die Firma kostenlosen Versand an.","meaning":"为了进一步吸引顾客购买，这家公司推出了包邮服务。","source":"gn","page":44557},
+        {"id":"b2-market-018","word":"Werbegeschenk","article":"das","zh":"广告赠品","example":"Als Werbegeschenk gab es einen Stoffbeutel mit Firmenlogo.","meaning":"广告赠品是一只印着公司标志的布袋。","source":"gn","page":96527},
+        {"id":"b2-market-019","word":"Kundenkarte","article":"die","zh":"会员卡","example":"Mit der Kundenkarte sammeln Sie bei jedem Einkauf Punkte.","meaning":"用会员卡每次购物都能积点。","source":"gn","page":49176},
+        {"id":"b2-market-020","word":"Schnäppchen","article":"das","zh":"便宜货","example":"Das Schnäppchen entpuppte sich nach zwei Wochen als Fehlkauf.","meaning":"两周后才发现，那件便宜货买亏了。","source":"gn","page":76752}
+      ]
+    },
+    {
+      "title": "挑选家电",
+      "words": [
+        {"id":"b2-market-021","word":"Stromverbrauch","article":"der","zh":"耗电量","example":"Ein Messgerät zeigt den Stromverbrauch im Standby-Modus an.","meaning":"测量仪可以显示待机状态下的耗电量。","source":"gn","page":84731},
+        {"id":"b2-market-022","word":"Gehäuse","article":"das","zh":"外壳","example":"Das Gehäuse besteht zu einem Drittel aus recyceltem Kunststoff.","meaning":"外壳中有三分之一是再生塑料。","source":"gn","page":31019},
+        {"id":"b2-market-023","word":"Verarbeitung","article":"die","zh":"做工","example":"An den sauberen Nähten erkennt man die gute Verarbeitung.","meaning":"从整齐的缝线可以看出做工精良。","source":"gn","page":91960},
+        {"id":"b2-market-024","word":"Verschleiß","article":"der","zh":"磨损","example":"Regelmäßiges Ölen verringert den Verschleiß der beweglichen Teile.","meaning":"定期上油可减少活动部件的磨损。","source":"gn","page":92769},
+        {"id":"b2-market-025","word":"Auslaufmodell","article":"das","zh":"即将停产的型号","example":"Für dieses Auslaufmodell sind noch passende Akkus erhältlich.","meaning":"这款即将停产的产品还能买到配套电池。","source":"gn","page":7099},
+        {"id":"b2-market-026","word":"Handhabung","article":"die","zh":"操作方式","example":"Die einfache Handhabung überzeugt auch unerfahrene Nutzer.","meaning":"简单的操作方式也赢得了新手用户的认可。","source":"gn","page":35953},
+        {"id":"b2-market-027","word":"Netzteil","article":"das","zh":"电源适配器","example":"Zum Lieferumfang gehört ein zweites Netzteil.","meaning":"随货附有一个备用电源适配器。","source":"gn","page":60837},
+        {"id":"b2-market-028","word":"Lebensdauer","article":"die","zh":"使用寿命","example":"Eine gute Belüftung verlängert die Lebensdauer des Motors.","meaning":"通风良好能延长电机的使用寿命。","source":"gn","page":51222},
+        {"id":"b2-market-029","word":"Qualitätsmerkmal","article":"das","zh":"质量特征","example":"Ein leiser Motor gilt hier als wichtiges Qualitätsmerkmal.","meaning":"在这类产品中，电机噪声小是重要的质量特征。","source":"gn","page":69443},
+        {"id":"b2-market-030","word":"Bestandteil","article":"der","zh":"组成部分","example":"Ein fester Bestandteil des Sets ist der abnehmbare Filter.","meaning":"套装里标配一个可拆卸的滤网。","source":"gn","page":10881}
+      ]
+    },
+    {
+      "title": "网购配送",
+      "words": [
+        {"id":"b2-market-031","word":"Versandhandel","article":"der","zh":"邮购零售","example":"Im Versandhandel entfällt der direkte Kontakt zur Kundschaft.","meaning":"邮购零售省去了与顾客直接接触的环节。","source":"gn","page":92746},
+        {"id":"b2-market-032","word":"Versandhaus","article":"das","zh":"邮购商店","example":"Das Versandhaus liefert große Möbel bis in die Wohnung.","meaning":"这家邮购商店把大件家具送到屋内。","source":"gn","page":92747},
+        {"id":"b2-market-033","word":"Registrierung","article":"die","zh":"注册","example":"Nach der Registrierung können Sie mehrere Lieferadressen speichern.","meaning":"注册后您可以保存多个收货地址。","source":"gn","page":71148},
+        {"id":"b2-market-034","word":"Warenkorb","article":"der","zh":"线上购物车","example":"Erst im Warenkorb erscheint der endgültige Gesamtpreis.","meaning":"最终总价到购物车页面才会显示。","source":"gn","page":95189},
+        {"id":"b2-market-035","word":"Postfach","article":"das","zh":"邮箱","example":"Im elektronischen Postfach lag bereits die Versandbestätigung.","meaning":"电子邮箱里已经有了发货确认函。","source":"gn","page":67692},
+        {"id":"b2-market-036","word":"Lieferzeit","article":"die","zh":"交货周期","example":"Bei Sonderfarben verlängert sich die Lieferzeit um eine Woche.","meaning":"定制颜色的交货周期要多一周。","source":"gn","page":52527},
+        {"id":"b2-market-037","word":"Paketbote","article":"der","zh":"快递员","example":"Der Paketbote hat das Päckchen bei den Nachbarn abgegeben.","meaning":"快递员把包裹交给了邻居。","source":"gn","page":64069},
+        {"id":"b2-market-038","word":"Sendungsverfolgung","article":"die","zh":"物流追踪","example":"Laut Sendungsverfolgung ist die Ware noch im Verteilzentrum.","meaning":"物流追踪显示货物还在分拨中心。","source":"gn","page":79051},
+        {"id":"b2-market-039","word":"Versehen","article":"das","zh":"疏忽","example":"Aus Versehen habe ich dieselbe Lampe zweimal bestellt.","meaning":"我一不小心把同一款灯下单了两次。","source":"gn","page":92815},
+        {"id":"b2-market-040","word":"Retoure","article":"die","zh":"退货包裹","example":"Die Retoure ist gestern beim Händler eingegangen.","meaning":"商家昨天收到了退回的包裹。","source":"gn","page":72073}
+      ]
+    },
+    {
+      "title": "消费选择",
+      "words": [
+        {"id":"b2-market-041","word":"Kaufkraft","article":"die","zh":"购买力","example":"Trotz höherer Löhne hat die Kaufkraft vieler Familien kaum zugenommen.","meaning":"尽管工资提高了，许多家庭的购买力却几乎没有增加。","source":"gn","page":44573},
+        {"id":"b2-market-042","word":"Konsumverhalten","article":"das","zh":"消费行为","example":"Eine Woche ohne Onlinekäufe hat mein Konsumverhalten verändert.","meaning":"一周不网购改变了我的消费习惯。","source":"gn","page":47389},
+        {"id":"b2-market-043","word":"Bedarf","article":"der","zh":"需要量","example":"Wir kaufen Waschmittel nur bei Bedarf nach.","meaning":"我们只在需要时才补买洗衣液。","source":"gn","page":9709},
+        {"id":"b2-market-044","word":"Anschaffung","article":"die","zh":"购置","example":"Die Anschaffung eines Trockners lohnt sich für uns kaum.","meaning":"对我们来说，买台烘干机不太划算。","source":"gn","page":4615},
+        {"id":"b2-market-045","word":"Haushaltsbuch","article":"das","zh":"家庭账本","example":"Ins Haushaltsbuch trage ich auch kleine Beträge ein.","meaning":"很小的开支我也记在家庭账本里。","source":"gn","page":36608},
+        {"id":"b2-market-046","word":"Preisvergleich","article":"der","zh":"比价","example":"Beim Preisvergleich sollten Sie die Versandkosten mitrechnen.","meaning":"比价时应把运费也算进去。","source":"gn","page":67936},
+        {"id":"b2-market-047","word":"Mengenrabatt","article":"der","zh":"批量折扣","example":"Ab zwölf Flaschen gewährt uns der Händler einen Mengenrabatt.","meaning":"买满十二瓶，商家就给我们批量折扣。","source":"gn","page":56107},
+        {"id":"b2-market-048","word":"Statussymbol","article":"das","zh":"身份象征","example":"Für ihn ist das neueste Handy ein Statussymbol.","meaning":"对他来说，最新款手机是身份的象征。","source":"gn","page":83290},
+        {"id":"b2-market-049","word":"Verschwendung","article":"die","zh":"浪费","example":"Die Familie will der Verschwendung von Lebensmitteln ein Ende setzen.","meaning":"这家人决心不再浪费食物。","source":"gn","page":92794},
+        {"id":"b2-market-050","word":"Mindestbestellwert","article":"der","zh":"最低订单金额","example":"Für die kostenlose Lieferung gilt ein Mindestbestellwert von fünfzig Euro.","meaning":"订单满五十欧元才免运费。","source":"gn","page":57023}
+      ]
+    },
+    {
+      "title": "售后维权",
+      "words": [
+        {"id":"b2-market-051","word":"Defekt","article":"der","zh":"故障","example":"Ein Defekt am Schalter verhindert den Start der Maschine.","meaning":"开关故障导致机器无法启动。","source":"gn","page":17686},
+        {"id":"b2-market-052","word":"Reklamation","article":"die","zh":"商品投诉","example":"Für die Reklamation habe ich den Riss im Stoff fotografiert.","meaning":"为了向商家投诉，我拍下了布料上的裂口。","source":"gn","page":71574},
+        {"id":"b2-market-053","word":"Original","article":"das","zh":"原件","example":"Bitte behalten Sie das Original und schicken Sie uns eine Kopie.","meaning":"请保留原件，寄一份复印件给我们。","source":"gn","page":63416},
+        {"id":"b2-market-054","word":"Kundendienst","article":"der","zh":"售后服务部门","example":"Beim Kundendienst erreichte ich zunächst nur den Anrufbeantworter.","meaning":"我打给售后部门，起初只有语音信箱接听。","source":"gn","page":49173},
+        {"id":"b2-market-055","word":"Rückrufaktion","article":"die","zh":"召回行动","example":"Von der Rückrufaktion sind nur Geräte mit einer bestimmten Seriennummer betroffen.","meaning":"只有特定序列号的设备在此次召回范围内。","source":"gn","page":73689},
+        {"id":"b2-market-056","word":"Umtausch","article":"der","zh":"换货","example":"Für den Umtausch bringe ich die Schuhe direkt in die Filiale.","meaning":"我要把鞋直接拿到分店换货。","source":"gn","page":90578},
+        {"id":"b2-market-057","word":"Testergebnis","article":"das","zh":"检测结果","example":"Das Testergebnis bestätigt den Verdacht auf einen Herstellungsfehler.","meaning":"检测结果证实了生产环节存在问题的猜测。","source":"gn","page":87392},
+        {"id":"b2-market-058","word":"Rückerstattung","article":"die","zh":"退款","example":"Auf die Rückerstattung des Kaufpreises warte ich seit zwei Wochen.","meaning":"我等商家退还货款已经等了两周。","source":"gn","page":73650},
+        {"id":"b2-market-059","word":"Verbraucherzentrale","article":"die","zh":"消费者咨询中心","example":"Die Verbraucherzentrale sammelt Beschwerden über diesen Anbieter.","meaning":"消费者咨询中心正在收集针对这家供应商的投诉。","source":"gn","page":92043},
+        {"id":"b2-market-060","word":"Verfahren","article":"das","zh":"流程","example":"Der Händler hat das Verfahren für Rücksendungen vereinfacht.","meaning":"商家简化了退货流程。","source":"gn","page":92193}
+      ]
+    }
+  ],
+  "party": [
+    {
+      "title": "初次见面",
+      "words": [
+        {"id":"b2-party-001","word":"Auftreten","article":"das","zh":"举止","example":"Mit ihrem sicheren Auftreten gewinnt sie rasch das Vertrauen der Gäste.","meaning":"她举止自信，很快就赢得了来宾的信任。","source":"gn","page":6763},
+        {"id":"b2-party-002","word":"Gesprächsstoff","article":"der","zh":"谈资","example":"Die gemeinsame Reise liefert uns reichlich Gesprächsstoff.","meaning":"共同的旅行经历给我们提供了不少谈资。","source":"gn","page":32411},
+        {"id":"b2-party-003","word":"Zurückhaltung","article":"die","zh":"拘谨","example":"Nach der ersten Runde legte Paul seine Zurückhaltung ab.","meaning":"第一轮活动结束后，保罗就放开了。","source":"gn","page":100431},
+        {"id":"b2-party-004","word":"Gegenüber","article":"das","zh":"交谈对象","example":"Ich lasse mein Gegenüber grundsätzlich ausreden.","meaning":"我一向让对方把话说完。","source":"gn","page":30892},
+        {"id":"b2-party-005","word":"Tonfall","article":"der","zh":"语气","example":"An ihrem Tonfall merkte ich, dass sie scherzte.","meaning":"听她的语气，我就知道她在开玩笑。","source":"gn","page":88379},
+        {"id":"b2-party-006","word":"Gestik","article":"die","zh":"手势","example":"Seine lebhafte Gestik unterstreicht jede Pointe.","meaning":"他说到每个笑点时都会配上生动的手势。","source":"gn","page":32447},
+        {"id":"b2-party-007","word":"Mimik","article":"die","zh":"面部表情","example":"Aus ihrer Mimik ließ sich kaum etwas ablesen.","meaning":"从她的表情中几乎看不出什么。","source":"gn","page":56987},
+        {"id":"b2-party-008","word":"Eindruck","article":"der","zh":"印象","example":"Beim ersten Treffen machte er einen gelassenen Eindruck.","meaning":"初次见面时，他给人的印象很从容。","source":"gn","page":21304},
+        {"id":"b2-party-009","word":"Selbstvertrauen","article":"das","zh":"自信心","example":"Das Lob der Gastgeberin stärkte mein Selbstvertrauen.","meaning":"女主人的夸奖增强了我的自信心。","source":"gn","page":78908},
+        {"id":"b2-party-010","word":"Vertrautheit","article":"die","zh":"熟悉感","example":"Schon nach wenigen Sätzen entstand eine gewisse Vertrautheit.","meaning":"刚聊了几句，彼此就有了几分熟悉感。","source":"gn","page":93016}
+      ]
+    },
+    {
+      "title": "交换观点",
+      "words": [
+        {"id":"b2-party-011","word":"Standpunkt","article":"der","zh":"立场","example":"Ich kann deinen Standpunkt nachvollziehen, auch wenn ich anders denke.","meaning":"虽然我的想法不同，但我能理解你的立场。","source":"gn","page":83153},
+        {"id":"b2-party-012","word":"Gesprächsrunde","article":"die","zh":"讨论小组","example":"In unserer Gesprächsrunde kommt jeder zu Wort.","meaning":"在我们的小组讨论中，每个人都有机会发言。","source":"gn","page":32409},
+        {"id":"b2-party-013","word":"Argument","article":"das","zh":"论据或理由","example":"Die lange Anfahrt war ein gutes Argument für einen späteren Beginn.","meaning":"大家路途较远，这是推迟开始时间的充分理由。","source":"gn","page":5660},
+        {"id":"b2-party-014","word":"Einwand","article":"der","zh":"异议","example":"Gegen die Gästeliste hat niemand einen Einwand erhoben.","meaning":"没有人对宾客名单提出异议。","source":"gn","page":21640},
+        {"id":"b2-party-015","word":"Anspielung","article":"die","zh":"暗指","example":"Die Anspielung auf unsere erste Begegnung verstand nur meine Schwester.","meaning":"只有我姐姐听懂了那句暗指我们初次见面的话。","source":"gn","page":4656},
+        {"id":"b2-party-016","word":"Blickwinkel","article":"der","zh":"看问题的角度","example":"Aus diesem Blickwinkel hatte ich die Sache noch nie betrachtet.","meaning":"我从未从这个角度看过这件事。","source":"gn","page":12582},
+        {"id":"b2-party-017","word":"Gegenargument","article":"das","zh":"反驳理由","example":"Als Gegenargument führte Lea die hohen Kosten an.","meaning":"莱娅以费用太高为由提出反驳。","source":"gn","page":30762},
+        {"id":"b2-party-018","word":"Auffassung","article":"die","zh":"看法","example":"Über gute Tischmanieren sind wir geteilter Auffassung.","meaning":"对于怎样才算有餐桌礼仪，我们的看法不一。","source":"gn","page":6580},
+        {"id":"b2-party-019","word":"Themenwechsel","article":"der","zh":"话题转换","example":"Mit einem geschickten Themenwechsel rettete sie den Abend.","meaning":"她巧妙地换了话题，挽救了当晚的气氛。","source":"gn","page":87670},
+        {"id":"b2-party-020","word":"Pointe","article":"die","zh":"笑点","example":"Die Pointe kam erst im allerletzten Satz.","meaning":"笑点直到最后一句才出现。","source":"gn","page":67121}
+      ]
+    },
+    {
+      "title": "维系友谊",
+      "words": [
+        {"id":"b2-party-021","word":"Bekanntenkreis","article":"der","zh":"熟人圈","example":"Im neuen Viertel baute sie sich rasch einen Bekanntenkreis auf.","meaning":"她在新街区很快就有了自己的熟人圈。","source":"gn","page":10123},
+        {"id":"b2-party-022","word":"Gemeinsamkeit","article":"die","zh":"共同点","example":"Unsere erste Gemeinsamkeit war die Begeisterung fürs Klettern.","meaning":"我们最早发现的共同点是都爱攀岩。","source":"gn","page":31366},
+        {"id":"b2-party-023","word":"Miteinander","article":"das","zh":"相处","example":"Ein respektvolles Miteinander ist mir auch bei engen Freunden wichtig.","meaning":"即使在亲密的朋友之间，我也很看重相处时的相互尊重。","source":"gn","page":57324},
+        {"id":"b2-party-024","word":"Rückhalt","article":"der","zh":"支持","example":"Bei seiner Familie findet er auch in Krisen Rückhalt.","meaning":"即便身处危机，他也能得到家人的支持。","source":"gn","page":73667},
+        {"id":"b2-party-025","word":"Wertschätzung","article":"die","zh":"重视","example":"Mit einem persönlichen Brief drückte sie ihre Wertschätzung aus.","meaning":"她特意写了一封信来表达重视之情。","source":"gn","page":96658},
+        {"id":"b2-party-026","word":"Umfeld","article":"das","zh":"身边的圈子","example":"In meinem beruflichen Umfeld sind enge Freundschaften entstanden.","meaning":"我在工作圈子里结下了几段深厚的友谊。","source":"gn","page":90473},
+        {"id":"b2-party-027","word":"Zusammenhalt","article":"der","zh":"凝聚力","example":"Das gemeinsame Kochen stärkt den Zusammenhalt in der Gruppe.","meaning":"一起做饭增强了团队的凝聚力。","source":"gn","page":100444},
+        {"id":"b2-party-028","word":"Mitgefühl","article":"das","zh":"同情心","example":"Nach dem Verlust ihres Hundes zeigte er viel Mitgefühl.","meaning":"她失去爱犬后，他表现出深切的同情。","source":"gn","page":57336},
+        {"id":"b2-party-029","word":"Verbundenheit","article":"die","zh":"情谊","example":"Trotz der Entfernung spüren wir eine enge Verbundenheit.","meaning":"虽相隔遥远，我们依然感到彼此情谊深厚。","source":"gn","page":92078},
+        {"id":"b2-party-030","word":"Gastfreundschaft","article":"die","zh":"热情好客","example":"Für eure Gastfreundschaft möchte ich mich mit einem Essen bedanken.","meaning":"我想请你们吃顿饭，感谢你们的盛情款待。","source":"gn","page":30263}
+      ]
+    },
+    {
+      "title": "化解矛盾",
+      "words": [
+        {"id":"b2-party-031","word":"Gerücht","article":"das","zh":"传言","example":"In der Gruppe machte ein seltsames Gerücht die Runde.","meaning":"一个奇怪的传言在群里传开了。","source":"gn","page":32038},
+        {"id":"b2-party-032","word":"Vorwurf","article":"der","zh":"指责","example":"Den Vorwurf, ich käme ständig zu spät, wies ich zurück.","meaning":"有人指责我老迟到，我对此予以反驳。","source":"gn","page":94308},
+        {"id":"b2-party-033","word":"Kränkung","article":"die","zh":"伤害自尊的事","example":"Er empfand den Scherz als persönliche Kränkung.","meaning":"他觉得那个玩笑伤害了自己的自尊。","source":"gn","page":48866},
+        {"id":"b2-party-034","word":"Vorurteil","article":"das","zh":"偏见","example":"Ein einziges Treffen reichte, um mein Vorurteil zu widerlegen.","meaning":"只见了一次面，我就意识到自己的偏见错了。","source":"gn","page":94279},
+        {"id":"b2-party-035","word":"Umgangston","article":"der","zh":"说话的口气","example":"Im Gruppenchat wurde der Umgangston zunehmend rauer.","meaning":"群聊中大家说话的口气越来越冲。","source":"gn","page":90481},
+        {"id":"b2-party-036","word":"Aussprache","article":"die","zh":"坦诚交谈","example":"Nach einer offenen Aussprache konnten beide wieder miteinander lachen.","meaning":"两人坦诚谈过之后，又能一起说笑了。","source":"gn","page":7228},
+        {"id":"b2-party-037","word":"Verständnis","article":"das","zh":"理解","example":"Ich bitte um Verständnis für meine kurzfristige Absage.","meaning":"我临时取消了约定，还请谅解。","source":"gn","page":92917},
+        {"id":"b2-party-038","word":"Streitpunkt","article":"der","zh":"争执焦点","example":"Der einzige Streitpunkt war die Aufteilung der Kosten.","meaning":"双方唯一的分歧在于费用如何分摊。","source":"gn","page":84569},
+        {"id":"b2-party-039","word":"Rücksichtnahme","article":"die","zh":"体谅","example":"Das Zusammenleben verlangt gegenseitige Rücksichtnahme.","meaning":"住在一起需要相互体谅。","source":"gn","page":73701},
+        {"id":"b2-party-040","word":"Versöhnung","article":"die","zh":"和解","example":"Ein gemeinsamer Spaziergang war der erste Schritt zur Versöhnung.","meaning":"一起散步是两人走向和解的第一步。","source":"gn","page":92939}
+      ]
+    },
+    {
+      "title": "社交平台",
+      "words": [
+        {"id":"b2-party-041","word":"Netzwerk","article":"das","zh":"社交网络","example":"Über ein soziales Netzwerk fand ich alte Mitschüler wieder.","meaning":"我通过社交网络重新联系上了老同学。","source":"gn","page":60838},
+        {"id":"b2-party-042","word":"Benutzername","article":"der","zh":"用户名","example":"Mein gewünschter Benutzername war bereits vergeben.","meaning":"我想用的用户名已经被占用了。","source":"gn","page":10315},
+        {"id":"b2-party-043","word":"Privatsphäre","article":"die","zh":"隐私","example":"Zum Schutz ihrer Privatsphäre teilt sie Fotos nur mit Freunden.","meaning":"为了保护隐私，她只和朋友分享照片。","source":"gn","page":68195},
+        {"id":"b2-party-044","word":"Profilbild","article":"das","zh":"头像","example":"Als Profilbild verwendet Jonas eine Zeichnung seines Hundes.","meaning":"约纳斯用一幅爱犬的画像做头像。","source":"gn","page":68310},
+        {"id":"b2-party-045","word":"Algorithmus","article":"der","zh":"算法","example":"Der Algorithmus schlägt mir ständig ähnliche Videos vor.","meaning":"算法总给我推荐相似的视频。","source":"gn","page":2960},
+        {"id":"b2-party-046","word":"Reichweite","article":"die","zh":"传播范围","example":"Durch das Teilen des Beitrags verdoppelte sich seine Reichweite.","meaning":"帖子经转发后，触达人数翻了一倍。","source":"gn","page":71301},
+        {"id":"b2-party-047","word":"Bildunterschrift","article":"die","zh":"图片配文","example":"Die Bildunterschrift verrät, wo das Gruppenfoto entstanden ist.","meaning":"图片配文透露了合影的拍摄地点。","source":"gn","page":11806},
+        {"id":"b2-party-048","word":"Eintrag","article":"der","zh":"发布的内容","example":"Einen alten Eintrag habe ich aus meinem Profil entfernt.","meaning":"我从个人主页上删掉了一条旧帖。","source":"gn","page":21617},
+        {"id":"b2-party-049","word":"Adressbuch","article":"das","zh":"通讯录","example":"Die App fragt nach Zugriff auf mein Adressbuch.","meaning":"这款应用申请访问我的通讯录。","source":"gn","page":2017},
+        {"id":"b2-party-050","word":"Plattform","article":"die","zh":"平台","example":"Auf dieser Plattform organisieren wir Treffen für neue Mitglieder.","meaning":"我们在这个平台上为新成员组织聚会。","source":"gn","page":66872}
+      ]
+    },
+    {
+      "title": "影音分享",
+      "words": [
+        {"id":"b2-party-051","word":"Abonnement","article":"das","zh":"订阅","example":"Unser Abonnement umfasst auch Filme in der Originalfassung.","meaning":"我们的订阅内容还包括原声电影。","source":"gn","page":1044},
+        {"id":"b2-party-052","word":"Sender","article":"der","zh":"电视台","example":"Der regionale Sender zeigt die Serie mit Untertiteln.","meaning":"本地电视台播放这部剧时配有字幕。","source":"gn","page":79042},
+        {"id":"b2-party-053","word":"Aufzeichnung","article":"die","zh":"录制内容","example":"Die Aufzeichnung des Konzerts ist noch eine Woche verfügbar.","meaning":"音乐会的录像还能看一周。","source":"gn","page":6784},
+        {"id":"b2-party-054","word":"Hörspiel","article":"das","zh":"广播剧","example":"Für das Hörspiel nahm das Team die Geräusche direkt am Hafen auf.","meaning":"为了制作这部广播剧，团队直接到港口录制了现场声音。","source":"gn","page":40011},
+        {"id":"b2-party-055","word":"Livestream","article":"der","zh":"网络直播","example":"Im Livestream konnten Freunde aus anderen Städten mitfeiern.","meaning":"外地的朋友也能通过直播一起庆祝。","source":"gn","page":52866},
+        {"id":"b2-party-056","word":"Übertragung","article":"die","zh":"转播","example":"Während der Übertragung fiel mehrmals der Ton aus.","meaning":"转播期间声音中断了好几次。","source":"gn","page":102377},
+        {"id":"b2-party-057","word":"Moderator","article":"der","zh":"主持人","example":"Der Moderator bezog die Gäste geschickt ins Gespräch ein.","meaning":"主持人巧妙地引导来宾加入谈话。","source":"gn","page":57715},
+        {"id":"b2-party-058","word":"Wiederholung","article":"die","zh":"重播","example":"Wer die erste Folge verpasst hat, kann die Wiederholung ansehen.","meaning":"错过第一集的人可以看重播。","source":"gn","page":97027},
+        {"id":"b2-party-059","word":"Streaming","article":"das","zh":"流媒体播放","example":"Beim Streaming auf dem Handy verbrauche ich viel Datenvolumen.","meaning":"我用手机在线看视频时很费流量。","source":"gn","page":84484},
+        {"id":"b2-party-060","word":"Vorverkauf","article":"der","zh":"预售","example":"Im Vorverkauf waren die Karten deutlich günstiger.","meaning":"预售时票价便宜得多。","source":"gn","page":94285}
+      ]
+    }
+  ],
+  "restaurant": [
+    {
+      "title": "营养成分",
+      "words": [
+        {"id":"b2-restaurant-001","word":"Nährwert","article":"der","zh":"营养价值","example":"Beim Einkauf vergleicht Lina den Nährwert verschiedener Müslisorten.","meaning":"买东西时，莉娜会比较不同麦片的营养价值。","source":"gn","page":62215},
+        {"id":"b2-restaurant-002","word":"Hülsenfrucht","article":"die","zh":"豆类作物","example":"Die Kichererbse ist eine vielseitige Hülsenfrucht.","meaning":"鹰嘴豆是一种用途广泛的豆类作物。","source":"gn","page":40089},
+        {"id":"b2-restaurant-003","word":"Eiweiß","article":"das","zh":"蛋白质","example":"Wie viel Eiweiß steckt in einer Portion Linsensuppe?","meaning":"一份扁豆汤里含有多少蛋白质？","source":"gn","page":22018},
+        {"id":"b2-restaurant-004","word":"Fettgehalt","article":"der","zh":"脂肪含量","example":"Am Deckel erkennt man den Fettgehalt der Milch.","meaning":"看瓶盖就能分辨牛奶的脂肪含量。","source":"gn","page":26209},
+        {"id":"b2-restaurant-005","word":"Sättigung","article":"die","zh":"饱腹感","example":"Im Kurs vergleichen wir, wie lange die Sättigung nach verschiedenen Mahlzeiten anhält.","meaning":"课上我们比较不同餐食带来的饱腹感能持续多久。","source":"gn","page":85730},
+        {"id":"b2-restaurant-006","word":"Kohlenhydrat","article":"das","zh":"碳水化合物","example":"Stärke ist ein Kohlenhydrat, das in Kartoffeln vorkommt.","meaning":"淀粉是土豆中含有的一种碳水化合物。","source":"gn","page":46593},
+        {"id":"b2-restaurant-007","word":"Ballaststoff","article":"der","zh":"膳食纤维","example":"Pektin ist ein löslicher Ballaststoff in Äpfeln.","meaning":"果胶是苹果中含有的一种可溶性膳食纤维。","source":"gn","page":8669},
+        {"id":"b2-restaurant-008","word":"Getreide","article":"das","zh":"谷物","example":"Für unser Frühstück mahlen wir das Getreide selbst.","meaning":"我们自己研磨早餐要用的谷物。","source":"gn","page":32507},
+        {"id":"b2-restaurant-009","word":"Ergänzung","article":"die","zh":"补充","example":"Als Ergänzung zum Salat gibt es geröstete Kerne.","meaning":"沙拉还配有烤籽仁。","source":"gn","page":23453},
+        {"id":"b2-restaurant-010","word":"Mineralstoff","article":"der","zh":"矿物质","example":"Welcher Mineralstoff ist in diesem Wasser besonders reichlich enthalten?","meaning":"这款水中哪种矿物质的含量特别高？","source":"gn","page":57053}
+      ]
+    },
+    {
+      "title": "食材溯源",
+      "words": [
+        {"id":"b2-restaurant-011","word":"Erzeuger","article":"der","zh":"生产者","example":"Den Käse beziehen wir direkt vom Erzeuger.","meaning":"我们直接从生产者那里采购奶酪。","source":"gn","page":23860},
+        {"id":"b2-restaurant-012","word":"Anbaugebiet","article":"das","zh":"种植区","example":"Dieses Anbaugebiet ist für seinen weißen Spargel bekannt.","meaning":"这个种植区以白芦笋闻名。","source":"gn","page":4068},
+        {"id":"b2-restaurant-013","word":"Ernte","article":"die","zh":"收成","example":"Die diesjährige Ernte fiel kleiner aus als erwartet.","meaning":"今年的收成低于预期。","source":"gn","page":23615},
+        {"id":"b2-restaurant-014","word":"Reifegrad","article":"der","zh":"成熟度","example":"Am Duft lässt sich der Reifegrad der Melone gut erkennen.","meaning":"闻香味就能大致判断瓜的成熟度。","source":"gn","page":71307},
+        {"id":"b2-restaurant-015","word":"Tierhaltung","article":"die","zh":"畜养方式","example":"Auf dem Hof erfahren Gäste mehr über die Tierhaltung.","meaning":"来访者可以在农场了解更多关于牲畜饲养的情况。","source":"gn","page":87951},
+        {"id":"b2-restaurant-016","word":"Erzeugnis","article":"das","zh":"制品","example":"Jedes Erzeugnis der Molkerei trägt die Nummer des Hofes.","meaning":"这家乳品厂的每种产品都标有农场编号。","source":"gn","page":23865},
+        {"id":"b2-restaurant-017","word":"Rohstoff","article":"der","zh":"原料","example":"Der wichtigste Rohstoff für die Schokoladenfabrik ist Kakao.","meaning":"这家巧克力厂最重要的原料是可可。","source":"gn","page":72806},
+        {"id":"b2-restaurant-018","word":"Herstellung","article":"die","zh":"制作","example":"Zur Herstellung dieses Käses verwendet die Molkerei Schafsmilch.","meaning":"乳品厂用绵羊奶制作这种奶酪。","source":"gn","page":37613},
+        {"id":"b2-restaurant-019","word":"Bioprodukt","article":"das","zh":"有机产品","example":"Ist das Bioprodukt auch in einer kleineren Packung erhältlich?","meaning":"这款有机产品也有小包装吗？","source":"gn","page":12053},
+        {"id":"b2-restaurant-020","word":"Frischware","article":"die","zh":"生鲜食品","example":"Die Frischware kommt auf kürzestem Weg vom Feld in die Küche.","meaning":"生鲜食材从田间直接送进厨房。","source":"gn","page":28794}
+      ]
+    },
+    {
+      "title": "储存与加工",
+      "words": [
+        {"id":"b2-restaurant-021","word":"Kühlkette","article":"die","zh":"冷链","example":"Beim Umladen darf die Kühlkette nicht unterbrochen werden.","meaning":"转运时冷链不能中断。","source":"gn","page":50039},
+        {"id":"b2-restaurant-022","word":"Konservierungsstoff","article":"der","zh":"防腐剂","example":"Der Hersteller setzt Zitronensäure als Konservierungsstoff ein.","meaning":"生产商用柠檬酸作防腐剂。","source":"gn","page":47319},
+        {"id":"b2-restaurant-023","word":"Mindesthaltbarkeitsdatum","article":"das","zh":"最佳食用日期","example":"Das Mindesthaltbarkeitsdatum steht am Rand des Deckels.","meaning":"最佳食用日期印在盖子边缘。","source":"gn","page":57026},
+        {"id":"b2-restaurant-024","word":"Lagerung","article":"die","zh":"储存","example":"Für die Lagerung der Äpfel nutzen wir einen kühlen Raum.","meaning":"我们用一间凉爽的屋子存放苹果。","source":"gn","page":50371},
+        {"id":"b2-restaurant-025","word":"Farbstoff","article":"der","zh":"着色剂","example":"Seine rote Farbe verdankt das Eis einem natürlichen Farbstoff.","meaning":"冰淇淋的红色来自天然着色剂。","source":"gn","page":25332},
+        {"id":"b2-restaurant-026","word":"Fertiggericht","article":"das","zh":"预制菜","example":"Ein einziges Fertiggericht belegt fast das ganze Gefrierfach.","meaning":"光是一份预制菜就几乎占满了冷冻格。","source":"gn","page":26081},
+        {"id":"b2-restaurant-027","word":"Tiefkühlkost","article":"die","zh":"速冻食品","example":"Die Großküche bestellt Tiefkühlkost in großen Mengen.","meaning":"中央厨房大批采购速冻食品。","source":"gn","page":87895},
+        {"id":"b2-restaurant-028","word":"Inhaltsstoff","article":"der","zh":"所含成分","example":"Der gesuchte Inhaltsstoff steht ganz oben auf der Liste.","meaning":"要找的成分就在清单最上方。","source":"gn","page":40957},
+        {"id":"b2-restaurant-029","word":"Verbrauchsdatum","article":"das","zh":"食用期限","example":"Auf dem Hackfleisch ist ein Verbrauchsdatum aufgedruckt.","meaning":"肉末包装上印有食用期限。","source":"gn","page":92044},
+        {"id":"b2-restaurant-030","word":"Konserve","article":"die","zh":"罐头食品","example":"Für den Eintopf nahm er Bohnen aus der Konserve.","meaning":"他用罐装豆子做了这锅炖菜。","source":"gn","page":47313}
+      ]
+    },
+    {
+      "title": "厨房备料",
+      "words": [
+        {"id":"b2-restaurant-031","word":"Zubereitung","article":"die","zh":"烹制","example":"Die Zubereitung der Füllung nimmt die meiste Zeit in Anspruch.","meaning":"准备馅料是最费时间的环节。","source":"gn","page":100183},
+        {"id":"b2-restaurant-032","word":"Schneebesen","article":"der","zh":"打蛋器","example":"Mit dem Schneebesen rühre ich die Soße glatt.","meaning":"我用打蛋器把酱汁搅至顺滑。","source":"gn","page":76566},
+        {"id":"b2-restaurant-033","word":"Schneidebrett","article":"das","zh":"砧板","example":"Auf dem großen Schneidebrett ist genug Platz für den ganzen Kürbis.","meaning":"这块大砧板放得下整个南瓜。","source":"gn","page":76641},
+        {"id":"b2-restaurant-034","word":"Marinade","article":"die","zh":"腌料","example":"Über Nacht zieht die Marinade tief ins Fleisch ein.","meaning":"腌料经过一夜充分渗入肉里。","source":"gn","page":54899},
+        {"id":"b2-restaurant-035","word":"Teig","article":"der","zh":"面团","example":"Den Teig lassen wir zugedeckt eine halbe Stunde ruhen.","meaning":"我们把面团盖好，静置半小时。","source":"gn","page":86959},
+        {"id":"b2-restaurant-036","word":"Nudelholz","article":"das","zh":"擀面杖","example":"Mit dem Nudelholz rollt sie den Teig hauchdünn aus.","meaning":"她用擀面杖把面团擀得极薄。","source":"gn","page":61991},
+        {"id":"b2-restaurant-037","word":"Garzeit","article":"die","zh":"烹饪时长","example":"Die Garzeit richtet sich nach der Dicke der Filets.","meaning":"烹饪时长取决于鱼片的厚度。","source":"gn","page":30170},
+        {"id":"b2-restaurant-038","word":"Dampf","article":"der","zh":"蒸汽","example":"Beim Öffnen des Deckels entweicht heißer Dampf.","meaning":"揭开锅盖时，热蒸汽冒了出来。","source":"gn","page":17307},
+        {"id":"b2-restaurant-039","word":"Backblech","article":"das","zh":"烤盘","example":"Die Brötchen kommen mit etwas Abstand aufs Backblech.","meaning":"小圆面包要留出一点间距摆在烤盘上。","source":"gn","page":8143},
+        {"id":"b2-restaurant-040","word":"Umluft","article":"die","zh":"热风循环","example":"Bei Umluft backen wir zwei Bleche gleichzeitig.","meaning":"用热风循环模式时，我们一次烤两盘。","source":"gn","page":90526}
+      ]
+    },
+    {
+      "title": "餐馆经营",
+      "words": [
+        {"id":"b2-restaurant-041","word":"Gastronomie","article":"die","zh":"餐饮业","example":"In der Gastronomie gehört Wochenendarbeit oft zum Alltag.","meaning":"在餐饮业，周末上班很常见。","source":"gn","page":30287},
+        {"id":"b2-restaurant-042","word":"Stammgast","article":"der","zh":"常客","example":"Unser ältester Stammgast sitzt seit Jahren am selben Tisch.","meaning":"我们店里年纪最大的常客多年来都坐同一张桌子。","source":"gn","page":83074},
+        {"id":"b2-restaurant-043","word":"Tagesgericht","article":"das","zh":"每日特餐","example":"Als Tagesgericht empfiehlt der Koch heute gefüllte Paprika.","meaning":"厨师今天推荐的特餐是酿甜椒。","source":"gn","page":86185},
+        {"id":"b2-restaurant-044","word":"Selbstbedienung","article":"die","zh":"自助服务","example":"Auf der Terrasse gilt abends Selbstbedienung.","meaning":"露台区晚上实行自助服务。","source":"gn","page":78806},
+        {"id":"b2-restaurant-045","word":"Tresen","article":"der","zh":"吧台","example":"Am Tresen stehen die Getränke zur Abholung bereit.","meaning":"饮品已放在吧台，可以领取了。","source":"gn","page":89218},
+        {"id":"b2-restaurant-046","word":"Speiselokal","article":"das","zh":"餐厅","example":"Das Speiselokal im Erdgeschoss hat sich auf Fischgerichte spezialisiert.","meaning":"一楼的餐厅专做鱼类菜肴。","source":"gn","page":81333},
+        {"id":"b2-restaurant-047","word":"Hausmannskost","article":"die","zh":"家常菜","example":"Hier gibt es deftige Hausmannskost zu erschwinglichen Preisen.","meaning":"这里的家常菜口味浓郁，价格实惠。","source":"gn","page":36655},
+        {"id":"b2-restaurant-048","word":"Verzehr","article":"der","zh":"食用","example":"Die Preise gelten nur für den Verzehr vor Ort.","meaning":"这些价格仅适用于堂食。","source":"gn","page":93135},
+        {"id":"b2-restaurant-049","word":"Tagesmenü","article":"das","zh":"当日套餐","example":"Das Tagesmenü wechselt je nach Angebot auf dem Wochenmarkt.","meaning":"当日套餐随每周集市的食材供应而变化。","source":"gn","page":86200},
+        {"id":"b2-restaurant-050","word":"Aushilfe","article":"die","zh":"临时帮工","example":"Für die Mittagszeit sucht das Bistro eine Aushilfe.","meaning":"小餐馆正在招聘午餐时段的临时帮工。","source":"gn","page":7056}
+      ]
+    },
+    {
+      "title": "宴会服务",
+      "words": [
+        {"id":"b2-restaurant-051","word":"Catering","article":"das","zh":"外烩服务","example":"Für das Catering haben wir einen Betrieb aus der Nachbarschaft engagiert.","meaning":"我们请了附近一家商户承办外烩。","source":"gn","page":15701},
+        {"id":"b2-restaurant-052","word":"Veranstalter","article":"der","zh":"主办方","example":"Der Veranstalter rechnet mit rund achtzig Gästen.","meaning":"主办方预计约有八十位来宾。","source":"gn","page":91945},
+        {"id":"b2-restaurant-053","word":"Tischordnung","article":"die","zh":"席位安排","example":"Kurz vor Beginn mussten wir die Tischordnung noch einmal ändern.","meaning":"临近开席，我们又调整了一次座次。","source":"gn","page":88137},
+        {"id":"b2-restaurant-054","word":"Fingerfood","article":"das","zh":"手拿小食","example":"Für den Stehempfang bestellten wir Fingerfood in mundgerechten Portionen.","meaning":"我们为立式招待会订了方便一口吃下的手拿小食。","source":"gn","page":26632},
+        {"id":"b2-restaurant-055","word":"Festsaal","article":"der","zh":"宴会厅","example":"Der Festsaal lässt sich durch eine Trennwand in zwei Räume teilen.","meaning":"宴会厅可以用隔断分成两个房间。","source":"gn","page":26155},
+        {"id":"b2-restaurant-056","word":"Bewirtung","article":"die","zh":"餐饮招待","example":"Die Kosten für die Bewirtung übernimmt der Verein.","meaning":"协会承担餐饮招待的费用。","source":"gn","page":11270},
+        {"id":"b2-restaurant-057","word":"Festessen","article":"das","zh":"宴席","example":"Zum Festessen kommen drei Generationen an einem Tisch zusammen.","meaning":"三代人将同桌参加这场宴席。","source":"gn","page":26114},
+        {"id":"b2-restaurant-058","word":"Empfang","article":"der","zh":"招待会","example":"Beim Empfang reichen wir zunächst kleine Häppchen.","meaning":"招待会上，我们先端上小点心。","source":"gn","page":22459},
+        {"id":"b2-restaurant-059","word":"Verpflegung","article":"die","zh":"餐食供应","example":"Für die Verpflegung der Helfer ist ebenfalls gesorgt.","meaning":"工作人员的餐食也已安排妥当。","source":"gn","page":92694},
+        {"id":"b2-restaurant-060","word":"Hauptgang","article":"der","zh":"主菜","example":"Zwischen Vorspeise und Hauptgang ist eine kurze Rede geplant.","meaning":"前菜和主菜之间安排了一段简短的致辞。","source":"gn","page":36414}
+      ]
+    }
+  ],
+  "office": [
+    {
+      "title": "求职筛选",
+      "words": [
+        {"id":"b2-office-001","word":"Stellenausschreibung","article":"die","zh":"招聘启事","example":"Aus der Stellenausschreibung geht hervor, dass Schichtarbeit erforderlich ist.","meaning":"招聘启事写明这个岗位需要轮班。","source":"gn","page":83587},
+        {"id":"b2-office-002","word":"Anforderungsprofil","article":"das","zh":"岗位要求","example":"Das Anforderungsprofil passt erstaunlich gut zu meinen bisherigen Tätigkeiten.","meaning":"岗位要求与我过去的工作内容非常吻合。","source":"gn","page":4211},
+        {"id":"b2-office-003","word":"Quereinsteiger","article":"der","zh":"转行者","example":"Als Quereinsteiger musste er sich das Fachwissen selbst aneignen.","meaning":"作为转行者，他得自学相关专业知识。","source":"gn","page":69629},
+        {"id":"b2-office-004","word":"Anschreiben","article":"das","zh":"求职信","example":"Im Anschreiben erläutere ich die Lücke in meinem Lebenslauf.","meaning":"我在求职信里解释了履历中的空档期。","source":"gn","page":4633},
+        {"id":"b2-office-005","word":"Referenz","article":"die","zh":"推荐人","example":"Als Referenz darf ich meine frühere Vorgesetzte angeben.","meaning":"我可以填写前主管作为推荐人。","source":"gn","page":70915},
+        {"id":"b2-office-006","word":"Bewerber","article":"der","zh":"应聘者","example":"Nur ein Bewerber erfüllte alle Anforderungen der Stelle.","meaning":"只有一位应聘者符合这个岗位的全部要求。","source":"gn","page":11256},
+        {"id":"b2-office-007","word":"Auswahlverfahren","article":"das","zh":"选拔流程","example":"Das Auswahlverfahren umfasst eine praktische Aufgabe und zwei Gespräche.","meaning":"选拔流程包括一项实操任务和两轮面谈。","source":"gn","page":7330},
+        {"id":"b2-office-008","word":"Personalchef","article":"der","zh":"人事主管","example":"Der Personalchef erkundigte sich nach meinem frühesten Eintrittstermin.","meaning":"人事主管问我最早什么时候可以入职。","source":"gn","page":65503},
+        {"id":"b2-office-009","word":"Qualifikation","article":"die","zh":"专业资质","example":"Für die Stelle ist eine zusätzliche Qualifikation im Vertrieb erwünscht.","meaning":"这个岗位希望应聘者还具备销售方面的资质。","source":"gn","page":69427},
+        {"id":"b2-office-010","word":"Arbeitszeugnis","article":"das","zh":"工作证明及评价","example":"Meiner Bewerbung lege ich das Arbeitszeugnis der letzten Firma bei.","meaning":"我随申请附上了上一家公司出具的工作评价证明。","source":"gn","page":5546}
+      ]
+    },
+    {
+      "title": "入职与排班",
+      "words": [
+        {"id":"b2-office-011","word":"Dienstantritt","article":"der","zh":"到岗","example":"Vor meinem Dienstantritt erhielt ich den Plan für die erste Woche.","meaning":"到岗前我就收到了第一周的安排。","source":"gn","page":18507},
+        {"id":"b2-office-012","word":"Einarbeitung","article":"die","zh":"入职培训","example":"Die Einarbeitung übernimmt eine erfahrene Kollegin aus dem Team.","meaning":"团队中一位经验丰富的女同事负责带我熟悉工作。","source":"gn","page":21247},
+        {"id":"b2-office-013","word":"Großraumbüro","article":"das","zh":"开放式大办公室","example":"Im Großraumbüro fehlen uns ruhige Plätze für Videogespräche.","meaning":"开放式办公室里缺少能安静开视频会议的地方。","source":"gn","page":34377},
+        {"id":"b2-office-014","word":"Schichtdienst","article":"der","zh":"轮班工作","example":"Seit dem Wechsel in den Schichtdienst plane ich meine Freizeit anders.","meaning":"改成轮班后，我调整了业余时间的安排。","source":"gn","page":75465},
+        {"id":"b2-office-015","word":"Vertretung","article":"die","zh":"临时代班","example":"Wer übernimmt die Vertretung für die nächsten beiden Wochen?","meaning":"接下来两周由谁代班？","source":"gn","page":93022},
+        {"id":"b2-office-016","word":"Arbeitspensum","article":"das","zh":"工作量","example":"Dieses Arbeitspensum schafft das Team kaum an einem Tag.","meaning":"团队很难在一天内完成这些工作。","source":"gn","page":5492},
+        {"id":"b2-office-017","word":"Außendienst","article":"der","zh":"外勤工作","example":"Im Außendienst betreue ich Kunden in drei Regionen.","meaning":"我做外勤，负责维护三个地区的客户关系。","source":"gn","page":7741},
+        {"id":"b2-office-018","word":"Freistellung","article":"die","zh":"准假","example":"Für die Fortbildung beantragte sie eine bezahlte Freistellung.","meaning":"她为参加进修申请了带薪假。","source":"gn","page":28471},
+        {"id":"b2-office-019","word":"Homeoffice","article":"das","zh":"居家办公","example":"An zwei Tagen pro Woche arbeite ich im Homeoffice.","meaning":"我每周有两天在家办公。","source":"gn","page":38938},
+        {"id":"b2-office-020","word":"Probezeit","article":"die","zh":"试用期","example":"Kurz vor Ablauf der Probezeit ziehen wir gemeinsam Bilanz.","meaning":"试用期快结束时，我们一起回顾工作表现。","source":"gn","page":68229}
+      ]
+    },
+    {
+      "title": "项目分工",
+      "words": [
+        {"id":"b2-office-021","word":"Zielsetzung","article":"die","zh":"目标设定","example":"Über die genaue Zielsetzung des Projekts besteht noch Unklarheit.","meaning":"项目的具体目标尚未明确。","source":"gn","page":99703},
+        {"id":"b2-office-022","word":"Aufgabenbereich","article":"der","zh":"职责范围","example":"Der Kontakt zu Lieferanten fällt in meinen Aufgabenbereich.","meaning":"联系供应商属于我的职责范围。","source":"gn","page":6594},
+        {"id":"b2-office-023","word":"Modellprojekt","article":"das","zh":"示范项目","example":"Für das Modellprojekt stellen drei Abteilungen gemeinsam ein Team zusammen.","meaning":"三个部门为这个示范项目共同组建了一支团队。","source":"gn","page":57702},
+        {"id":"b2-office-024","word":"Rücksprache","article":"die","zh":"商议确认","example":"Nach Rücksprache mit der Leitung verschieben wir den Start.","meaning":"与主管商议后，我们决定推迟启动。","source":"gn","page":73706},
+        {"id":"b2-office-025","word":"Ansprechpartner","article":"der","zh":"对接人","example":"Bei technischen Fragen ist Karim der erste Ansprechpartner.","meaning":"遇到技术问题，首先联系卡里姆。","source":"gn","page":4660},
+        {"id":"b2-office-026","word":"Zeitfenster","article":"das","zh":"可用时段","example":"Für den Umbau bleibt uns ein Zeitfenster von drei Tagen.","meaning":"我们只有三天时间进行改造。","source":"gn","page":99250},
+        {"id":"b2-office-027","word":"Arbeitsteilung","article":"die","zh":"分工","example":"Dank klarer Arbeitsteilung vermeiden wir doppelte Arbeit.","meaning":"明确的分工让我们避免了重复劳动。","source":"gn","page":5519},
+        {"id":"b2-office-028","word":"Meilenstein","article":"der","zh":"里程碑","example":"Mit dem ersten Prototyp haben wir einen wichtigen Meilenstein erreicht.","meaning":"完成首个原型是我们取得的一项重要阶段性成果。","source":"gn","page":55904},
+        {"id":"b2-office-029","word":"Priorität","article":"die","zh":"优先事项","example":"Die Sicherheit der Beschäftigten hat oberste Priorität.","meaning":"员工安全是头等大事。","source":"gn","page":68112},
+        {"id":"b2-office-030","word":"Treffen","article":"das","zh":"会面","example":"Beim nächsten Treffen legen wir die Reihenfolge der Arbeiten fest.","meaning":"下次碰面时，我们会定下各项工作的先后顺序。","source":"gn","page":89129}
+      ]
+    },
+    {
+      "title": "方案落地",
+      "words": [
+        {"id":"b2-office-031","word":"Konzept","article":"das","zh":"方案","example":"Das ursprüngliche Konzept sah zwei getrennte Standorte vor.","meaning":"最初的方案计划设立两个独立的办公地点。","source":"gn","page":47550},
+        {"id":"b2-office-032","word":"Umsetzung","article":"die","zh":"落实","example":"Bei der Umsetzung traten unerwartete Schwierigkeiten auf.","meaning":"落实过程中出现了意想不到的困难。","source":"gn","page":90559},
+        {"id":"b2-office-033","word":"Widerstand","article":"der","zh":"阻力","example":"Der Vorschlag stieß im Vertrieb auf erheblichen Widerstand.","meaning":"这项提议在销售部门遇到了很大阻力。","source":"gn","page":96978},
+        {"id":"b2-office-034","word":"Hindernis","article":"das","zh":"障碍","example":"Das größte Hindernis war der fehlende Zugang zu den Daten.","meaning":"最大的障碍是无法获取数据。","source":"gn","page":38021},
+        {"id":"b2-office-035","word":"Genehmigung","article":"die","zh":"批准","example":"Ohne schriftliche Genehmigung dürfen wir die Räume nicht umbauen.","meaning":"未经书面批准，我们不能改造这些房间。","source":"gn","page":31461},
+        {"id":"b2-office-036","word":"Spielraum","article":"der","zh":"余地","example":"Der knappe Zeitplan lässt wenig Spielraum für Änderungen.","meaning":"紧凑的日程没有给调整留下多少余地。","source":"gn","page":81727},
+        {"id":"b2-office-037","word":"Auswertung","article":"die","zh":"分析评估","example":"Die Auswertung der Rückmeldungen dauert noch bis Freitag.","meaning":"对反馈的分析要持续到周五。","source":"gn","page":7351},
+        {"id":"b2-office-038","word":"Pilotprojekt","article":"das","zh":"试点项目","example":"Nach dem erfolgreichen Pilotprojekt führen wir das Verfahren in allen Filialen ein.","meaning":"试点项目成功后，我们将在所有分店推广这套流程。","source":"gn","page":66497},
+        {"id":"b2-office-039","word":"Nutzen","article":"der","zh":"效益","example":"Der praktische Nutzen der neuen Software zeigt sich bereits im Alltag.","meaning":"新软件的实际效益已经体现在日常工作中。","source":"gn","page":62132},
+        {"id":"b2-office-040","word":"Effizienz","article":"die","zh":"效率","example":"Kürzere Wege steigern die Effizienz im Lager.","meaning":"缩短搬运路线能提高仓库的工作效率。","source":"gn","page":20847}
+      ]
+    },
+    {
+      "title": "团队关系",
+      "words": [
+        {"id":"b2-office-041","word":"Führungsstil","article":"der","zh":"管理风格","example":"Ihr offener Führungsstil ermutigt uns, Probleme früh anzusprechen.","meaning":"她开放的管理风格鼓励我们尽早提出问题。","source":"gn","page":29634},
+        {"id":"b2-office-042","word":"Betriebsklima","article":"das","zh":"工作氛围","example":"Seit dem Leitungswechsel hat sich das Betriebsklima spürbar verbessert.","meaning":"更换主管后，工作氛围明显改善了。","source":"gn","page":11048},
+        {"id":"b2-office-043","word":"Anerkennung","article":"die","zh":"认可","example":"Für ihren Einsatz erhielt sie viel Anerkennung aus dem Team.","meaning":"她的付出赢得了团队的高度认可。","source":"gn","page":4172},
+        {"id":"b2-office-044","word":"Teamgeist","article":"der","zh":"团队精神","example":"Beim gemeinsamen Umzug war echter Teamgeist gefragt.","meaning":"大家一起搬办公室时，真正考验了团队精神。","source":"gn","page":86832},
+        {"id":"b2-office-045","word":"Überlastung","article":"die","zh":"负担过重","example":"Wegen akuter Überlastung gab die Kollegin zwei Aufgaben ab.","meaning":"工作实在太多，这位同事把两项任务交给了别人。","source":"gn","page":102263},
+        {"id":"b2-office-046","word":"Feedback","article":"das","zh":"反馈意见","example":"Zu meinem ersten Entwurf hätte ich gern ehrliches Feedback.","meaning":"我希望听到大家对初稿的真实意见。","source":"gn","page":25573},
+        {"id":"b2-office-047","word":"Missstand","article":"der","zh":"不良现象","example":"Der Betriebsrat machte auf einen Missstand in der Nachtschicht aufmerksam.","meaning":"职工委员会指出了夜班工作中存在的一个问题。","source":"gn","page":57274},
+        {"id":"b2-office-048","word":"Gleichstellung","article":"die","zh":"平等对待","example":"Bei der Gleichstellung von Teilzeitkräften gibt es noch Nachholbedarf.","meaning":"在平等对待兼职员工方面还有待改进。","source":"gn","page":33137},
+        {"id":"b2-office-049","word":"Engagement","article":"das","zh":"积极投入","example":"Ohne ihr persönliches Engagement wäre die Aktion gescheitert.","meaning":"如果没有她亲力亲为，这次活动就办不成了。","source":"gn","page":22657},
+        {"id":"b2-office-050","word":"Kollegialität","article":"die","zh":"同事间的互助","example":"Aus Kollegialität sprang Max kurzfristig für seine Kollegin ein.","meaning":"出于同事情谊，马克斯临时替同事顶了班。","source":"gn","page":46723}
+      ]
+    },
+    {
+      "title": "薪酬与调动",
+      "words": [
+        {"id":"b2-office-051","word":"Tarifvertrag","article":"der","zh":"集体劳资协议","example":"Unser Tarifvertrag sieht zusätzliche freie Tage vor.","meaning":"我们的集体劳资协议规定了额外的休息日。","source":"gn","page":86538},
+        {"id":"b2-office-052","word":"Lohnabrechnung","article":"die","zh":"工资单","example":"Auf meiner Lohnabrechnung fehlen die Zuschläge für die Nachtschicht.","meaning":"我的工资单上少了夜班津贴。","source":"gn","page":53000},
+        {"id":"b2-office-053","word":"Einkommen","article":"das","zh":"收入","example":"Seit der Versetzung ist mein monatliches Einkommen gestiegen.","meaning":"调岗后，我的月收入增加了。","source":"gn","page":21452},
+        {"id":"b2-office-054","word":"Betriebsrat","article":"der","zh":"职工委员会","example":"Der Betriebsrat verhandelt über eine flexiblere Pausenregelung.","meaning":"职工委员会正在协商更灵活的休息安排。","source":"gn","page":11056},
+        {"id":"b2-office-055","word":"Gehaltserhöhung","article":"die","zh":"加薪","example":"Im Jahresgespräch bat sie um eine Gehaltserhöhung.","meaning":"在年度面谈中，她提出了加薪要求。","source":"gn","page":30909},
+        {"id":"b2-office-056","word":"Beschäftigungsverhältnis","article":"das","zh":"雇佣关系","example":"Aus dem Praktikum entstand ein festes Beschäftigungsverhältnis.","meaning":"这次实习后来转为了正式聘用。","source":"gn","page":10792},
+        {"id":"b2-office-057","word":"Standort","article":"der","zh":"办公地点","example":"Die Firma verlegt ihren Standort an den Stadtrand.","meaning":"公司将办公地点迁往市郊。","source":"gn","page":83146},
+        {"id":"b2-office-058","word":"Abfindung","article":"die","zh":"离职补偿金","example":"Nach langen Gesprächen einigten wir uns auf eine Abfindung.","meaning":"经过长时间商谈，我们就离职补偿金达成了一致。","source":"gn","page":790},
+        {"id":"b2-office-059","word":"Arbeitsverhältnis","article":"das","zh":"劳动关系","example":"Das Arbeitsverhältnis endet auf eigenen Wunsch der Mitarbeiterin.","meaning":"这名员工主动提出终止劳动关系。","source":"gn","page":5529},
+        {"id":"b2-office-060","word":"Ruhestand","article":"der","zh":"退休生活","example":"Im Ruhestand berät er gelegentlich seinen früheren Betrieb.","meaning":"退休后，他偶尔给原单位当顾问。","source":"gn","page":73259}
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "title": "账户管理",
+      "words": [
+        {"id":"b2-bank-001","word":"Girokonto","article":"das","zh":"活期结算账户","example":"Mein Gehalt geht direkt auf mein Girokonto ein.","meaning":"我的工资直接存入活期结算账户。","source":"gn","page":32932},
+        {"id":"b2-bank-002","word":"Kontoinhaber","article":"der","zh":"账户持有人","example":"Als Kontoinhaber ist noch mein Vater eingetragen.","meaning":"登记的账户持有人还是我父亲。","source":"gn","page":47455},
+        {"id":"b2-bank-003","word":"Kontoführung","article":"die","zh":"账户管理","example":"Für die Kontoführung berechnet diese Bank vier Euro im Monat.","meaning":"这家银行每月收取四欧元账户管理费。","source":"gn","page":47451},
+        {"id":"b2-bank-004","word":"Kreditinstitut","article":"das","zh":"信贷机构","example":"Das Kreditinstitut eröffnet eine weitere Filiale in Köln.","meaning":"这家信贷机构将在科隆增设一家分行。","source":"gn","page":48268},
+        {"id":"b2-bank-005","word":"Kontoauszug","article":"der","zh":"银行对账单","example":"Auf dem Kontoauszug entdecke ich eine doppelte Abbuchung.","meaning":"我在银行对账单上发现了一笔重复扣款。","source":"gn","page":47449},
+        {"id":"b2-bank-006","word":"Bankverbindung","article":"die","zh":"银行账户信息","example":"Unsere neue Bankverbindung finden Sie unten auf der Rechnung.","meaning":"我们的新银行账户信息印在账单下方。","source":"gn","page":8931},
+        {"id":"b2-bank-007","word":"Guthaben","article":"das","zh":"账户余额","example":"Mein restliches Guthaben reicht noch für die Miete.","meaning":"我账户里剩下的钱还够付房租。","source":"gn","page":34968},
+        {"id":"b2-bank-008","word":"Kontostand","article":"der","zh":"账户结余","example":"Nach dem Einkauf prüfte ich den Kontostand in der App.","meaning":"购物后，我在应用里查看了账户结余。","source":"gn","page":47461},
+        {"id":"b2-bank-009","word":"Vollmacht","article":"die","zh":"授权书","example":"Für die Bankgeschäfte seiner Mutter hat er eine Vollmacht.","meaning":"他有代母亲办理银行业务的授权书。","source":"gn","page":93858},
+        {"id":"b2-bank-010","word":"Einzahlung","article":"die","zh":"存款操作","example":"Bei der Einzahlung erhielt ich eine Quittung über zweihundert Euro.","meaning":"存款时，我拿到了一张金额为两百欧元的凭据。","source":"gn","page":21686}
+      ]
+    },
+    {
+      "title": "转账与扣款",
+      "words": [
+        {"id":"b2-bank-011","word":"Dauerauftrag","article":"der","zh":"定期转账指令","example":"Für die monatliche Miete habe ich einen Dauerauftrag eingerichtet.","meaning":"我为每月房租设置了定期转账。","source":"gn","page":17530},
+        {"id":"b2-bank-012","word":"Lastschrift","article":"die","zh":"直接扣款","example":"Der Sportverein zieht meinen Beitrag per Lastschrift ein.","meaning":"体育俱乐部通过直接扣款收取我的会费。","source":"gn","page":50898},
+        {"id":"b2-bank-013","word":"Verwendungszweck","article":"der","zh":"转账用途","example":"Im Feld „Verwendungszweck“ fehlt noch die Rechnungsnummer.","meaning":"“转账用途”一栏还没填账单编号。","source":"gn","page":93108},
+        {"id":"b2-bank-014","word":"Onlinebanking","article":"das","zh":"网上银行业务","example":"Beim Onlinebanking kann ich meine Zahlungen nach Datum sortieren.","meaning":"使用网上银行时，我可以按日期给付款记录排序。","source":"gn","page":63032},
+        {"id":"b2-bank-015","word":"Einzugsermächtigung","article":"die","zh":"扣款授权","example":"Für das neue Konto erteilte sie dem Verein eine Einzugsermächtigung.","meaning":"她授权协会从新账户扣款。","source":"gn","page":21755},
+        {"id":"b2-bank-016","word":"Zahlungseingang","article":"der","zh":"款项到账","example":"Sobald wir den Zahlungseingang sehen, verschicken wir die Ware.","meaning":"一确认款项到账，我们就发货。","source":"gn","page":98837},
+        {"id":"b2-bank-017","word":"Zahlungsmittel","article":"das","zh":"支付方式","example":"Welches Zahlungsmittel akzeptiert der Laden außer Bargeld?","meaning":"这家店除了现金还接受哪种支付方式？","source":"gn","page":98852},
+        {"id":"b2-bank-018","word":"Fremdwährung","article":"die","zh":"外币","example":"Ein Teil des Betrags wurde in einer Fremdwährung abgerechnet.","meaning":"部分金额以外币结算。","source":"gn","page":28580},
+        {"id":"b2-bank-019","word":"Wechselkurs","article":"der","zh":"汇率","example":"Der angezeigte Wechselkurs hatte sich über Nacht geändert.","meaning":"显示的汇率一夜之间变了。","source":"gn","page":95628},
+        {"id":"b2-bank-020","word":"Abbuchung","article":"die","zh":"扣账","example":"Die Abbuchung lässt sich keiner Bestellung zuordnen.","meaning":"这笔扣账和任何一笔订单都对不上。","source":"gn","page":517}
+      ]
+    },
+    {
+      "title": "贷款融资",
+      "words": [
+        {"id":"b2-bank-021","word":"Darlehen","article":"das","zh":"贷款","example":"Für den Umbau haben wir ein kleines Darlehen aufgenommen.","meaning":"我们为改造工程借了一小笔贷款。","source":"gn","page":17390},
+        {"id":"b2-bank-022","word":"Kreditnehmer","article":"der","zh":"借款人","example":"Der Kreditnehmer möchte die letzte Rate vorzeitig zahlen.","meaning":"借款人想提前付清最后一期款项。","source":"gn","page":48277},
+        {"id":"b2-bank-023","word":"Bonität","article":"die","zh":"信用状况","example":"Die Bank prüft die Bonität des Unternehmens.","meaning":"银行正在评估这家企业的信用状况。","source":"gn","page":13175},
+        {"id":"b2-bank-024","word":"Eigenkapital","article":"das","zh":"自有资金","example":"Ein Drittel des Kaufpreises bringen wir als Eigenkapital ein.","meaning":"我们用自有资金支付购房款的三分之一。","source":"gn","page":21151},
+        {"id":"b2-bank-025","word":"Zinssatz","article":"der","zh":"利率","example":"Der vereinbarte Zinssatz bleibt fünf Jahre lang unverändert.","meaning":"约定的利率在五年内保持不变。","source":"gn","page":99922},
+        {"id":"b2-bank-026","word":"Tilgung","article":"die","zh":"偿还本金","example":"Ein größerer Teil der Monatsrate fließt jetzt in die Tilgung.","meaning":"现在每月还款中用于偿还本金的比例更高了。","source":"gn","page":88037},
+        {"id":"b2-bank-027","word":"Laufzeit","article":"die","zh":"还款期限","example":"Zum Ende der Laufzeit ist das Auto vollständig bezahlt.","meaning":"还款期结束时，车款就全部付清了。","source":"gn","page":51055},
+        {"id":"b2-bank-028","word":"Kreditgeber","article":"der","zh":"贷款方","example":"Der Kreditgeber bat um eine aktuelle Lohnabrechnung.","meaning":"贷款方要求提供近期的工资单。","source":"gn","page":48264},
+        {"id":"b2-bank-029","word":"Bürgschaft","article":"die","zh":"担保","example":"Ihre Eltern übernahmen die Bürgschaft für das Darlehen.","meaning":"她父母为这笔贷款提供了担保。","source":"gn","page":15306},
+        {"id":"b2-bank-030","word":"Eigenheim","article":"das","zh":"自有住宅","example":"Für ein Eigenheim sparen wir schon seit Jahren.","meaning":"为了买自己的房子，我们已经攒了多年钱。","source":"gn","page":21142}
+      ]
+    },
+    {
+      "title": "储蓄规划",
+      "words": [
+        {"id":"b2-bank-031","word":"Haushaltsplan","article":"der","zh":"家庭收支计划","example":"Im Haushaltsplan fehlt noch ein Posten für Reparaturen.","meaning":"家庭收支计划里还缺一笔维修预算。","source":"gn","page":36623},
+        {"id":"b2-bank-032","word":"Rücklage","article":"die","zh":"储备金","example":"Für unerwartete Ausgaben legen wir eine Rücklage an.","meaning":"我们为意外支出留了一笔储备金。","source":"gn","page":73678},
+        {"id":"b2-bank-033","word":"Tagesgeld","article":"das","zh":"活期储蓄","example":"Ein Teil unserer Ersparnisse liegt als Tagesgeld bei der Hausbank.","meaning":"我们的部分积蓄以活期储蓄的形式存在常用银行。","source":"gn","page":86184},
+        {"id":"b2-bank-034","word":"Sparplan","article":"der","zh":"定期储蓄计划","example":"Meinen Sparplan habe ich für drei Monate ausgesetzt.","meaning":"我暂停了三个月的定期储蓄计划。","source":"gn","page":81214},
+        {"id":"b2-bank-035","word":"Festgeld","article":"das","zh":"定期存款","example":"Wir haben den Betrag für ein Jahr als Festgeld angelegt.","meaning":"我们把这笔钱存了一年定期。","source":"gn","page":26117},
+        {"id":"b2-bank-036","word":"Verzinsung","article":"die","zh":"计息方式","example":"Die Verzinsung des Guthabens erfolgt bei diesem Konto monatlich.","meaning":"这个账户的存款按月计息。","source":"gn","page":93144},
+        {"id":"b2-bank-037","word":"Überschuss","article":"der","zh":"结余","example":"Am Monatsende blieb ein kleiner Überschuss übrig.","meaning":"月底还剩下一小笔结余。","source":"gn","page":102340},
+        {"id":"b2-bank-038","word":"Vermögen","article":"das","zh":"资产","example":"Ihr Vermögen besteht zum größten Teil aus Immobilien.","meaning":"她的大部分资产都是房产。","source":"gn","page":92641},
+        {"id":"b2-bank-039","word":"Altersvorsorge","article":"die","zh":"养老储备","example":"Seit dem Berufseinstieg zahlt sie in eine private Altersvorsorge ein.","meaning":"从参加工作起，她就一直为个人养老计划缴费。","source":"gn","page":3435},
+        {"id":"b2-bank-040","word":"Sparer","article":"der","zh":"储户","example":"Viele Sparer erkundigten sich nach den neuen Konditionen.","meaning":"许多储户询问了新的存款条件。","source":"gn","page":81194}
+      ]
+    },
+    {
+      "title": "证券投资",
+      "words": [
+        {"id":"b2-bank-041","word":"Wertpapier","article":"das","zh":"证券","example":"Dieses Wertpapier wird an mehreren Börsen gehandelt.","meaning":"这只证券在多家交易所挂牌交易。","source":"gn","page":96652},
+        {"id":"b2-bank-042","word":"Aktienkurs","article":"der","zh":"股价","example":"Nach der Ankündigung gab der Aktienkurs deutlich nach.","meaning":"消息公布后，股价明显回落。","source":"gn","page":2631},
+        {"id":"b2-bank-043","word":"Dividende","article":"die","zh":"股息","example":"Die Firma schüttet erstmals eine Dividende aus.","meaning":"这家公司首次派发股息。","source":"gn","page":18951},
+        {"id":"b2-bank-044","word":"Depot","article":"das","zh":"证券账户","example":"In meinem Depot liegen Anteile an drei verschiedenen Unternehmen.","meaning":"我的证券账户里有三家不同公司的股份。","source":"gn","page":18031},
+        {"id":"b2-bank-045","word":"Fonds","article":"der","zh":"投资基金","example":"Der Fonds investiert vorwiegend in europäische Unternehmen.","meaning":"这只基金主要投资欧洲企业。","source":"gn","page":27811},
+        {"id":"b2-bank-046","word":"Rendite","article":"die","zh":"收益率","example":"Die tatsächliche Rendite lag unter unserer Erwartung.","meaning":"实际收益率低于我们的预期。","source":"gn","page":71708},
+        {"id":"b2-bank-047","word":"Kapital","article":"das","zh":"资本","example":"Der Betrieb braucht frisches Kapital für neue Maschinen.","meaning":"企业需要新资金购置机器。","source":"gn","page":43851},
+        {"id":"b2-bank-048","word":"Anteil","article":"der","zh":"份额","example":"Sie hat ihren Anteil an dem Unternehmen verkauft.","meaning":"她卖掉了自己在那家公司的股份。","source":"gn","page":4716},
+        {"id":"b2-bank-049","word":"Risikobereitschaft","article":"die","zh":"风险承受意愿","example":"Im Gespräch ging es zunächst um meine Risikobereitschaft.","meaning":"谈话一开始讨论的是我愿意承担多少风险。","source":"gn","page":72567},
+        {"id":"b2-bank-050","word":"Börse","article":"die","zh":"证券交易所","example":"Das Unternehmen ging vor zehn Jahren an die Börse.","meaning":"这家公司十年前上市了。","source":"gn","page":15119}
+      ]
+    },
+    {
+      "title": "收入与税务",
+      "words": [
+        {"id":"b2-bank-051","word":"Bruttolohn","article":"der","zh":"税前工资","example":"Der Bruttolohn enthält auch die Zuschläge für Sonntagsarbeit.","meaning":"税前工资还包括周日工作的津贴。","source":"gn","page":14250},
+        {"id":"b2-bank-052","word":"Lohnsteuer","article":"die","zh":"工资所得税","example":"Auf der Abrechnung ist die Lohnsteuer gesondert ausgewiesen.","meaning":"结算单里单独列出了工资所得税。","source":"gn","page":53020},
+        {"id":"b2-bank-053","word":"Nettoeinkommen","article":"das","zh":"净收入","example":"Das Nettoeinkommen reicht kaum für Miete und Lebensunterhalt.","meaning":"净收入勉强够付房租和日常开销。","source":"gn","page":60798},
+        {"id":"b2-bank-054","word":"Steuersatz","article":"der","zh":"税率","example":"Der Rechner zeigt auch den durchschnittlichen Steuersatz an.","meaning":"计算器还会显示平均税率。","source":"gn","page":83810},
+        {"id":"b2-bank-055","word":"Steuererklärung","article":"die","zh":"纳税申报表","example":"Für die Steuererklärung sammle ich Belege in einem eigenen Ordner.","meaning":"我把报税要用的凭据收在专门的文件夹里。","source":"gn","page":83773},
+        {"id":"b2-bank-056","word":"Finanzamt","article":"das","zh":"税务局","example":"Das Finanzamt bat um weitere Angaben zu meinen Einnahmen.","meaning":"税务局要求我进一步说明收入情况。","source":"gn","page":26563},
+        {"id":"b2-bank-057","word":"Steuerbescheid","article":"der","zh":"税务核定通知书","example":"Der Steuerbescheid kam erst nach meinem Umzug an.","meaning":"我搬家后才收到了税务核定通知书。","source":"gn","page":83765},
+        {"id":"b2-bank-058","word":"Nachzahlung","article":"die","zh":"补缴款","example":"Mit einer so hohen Nachzahlung hatte ich nicht gerechnet.","meaning":"我没想到要补缴这么多钱。","source":"gn","page":59836},
+        {"id":"b2-bank-059","word":"Defizit","article":"das","zh":"赤字","example":"Im letzten Quartal konnte der Verein sein Defizit halbieren.","meaning":"上个季度，协会把赤字削减了一半。","source":"gn","page":17708},
+        {"id":"b2-bank-060","word":"Freibetrag","article":"der","zh":"免税额","example":"In ihrer Berechnung hatte sie einen Freibetrag übersehen.","meaning":"她计算时漏掉了一项免税额。","source":"gn","page":28360}
+      ]
+    },
+    {
+      "title": "保险理赔",
+      "words": [
+        {"id":"b2-bank-061","word":"Versicherungsschutz","article":"der","zh":"保险保障","example":"Unser Versicherungsschutz umfasst auch Fahrräder im Gemeinschaftskeller.","meaning":"我们的保障范围也包括存放在公共地下室的自行车。","source":"gn","page":92843},
+        {"id":"b2-bank-062","word":"Prämie","article":"die","zh":"保费","example":"Die jährliche Prämie ist gegenüber dem Vorjahr gestiegen.","meaning":"今年的年度保费比去年高了。","source":"gn","page":68761},
+        {"id":"b2-bank-063","word":"Risiko","article":"das","zh":"风险","example":"Das größte Risiko für das Warenlager ist Hochwasser.","meaning":"仓库面临的最大风险是洪水。","source":"gn","page":72562},
+        {"id":"b2-bank-064","word":"Versicherungsnehmer","article":"der","zh":"投保人","example":"Als Versicherungsnehmer ist der Verein selbst eingetragen.","meaning":"登记的投保人是协会本身。","source":"gn","page":92837},
+        {"id":"b2-bank-065","word":"Police","article":"die","zh":"保单","example":"In der Police steht noch meine frühere Adresse.","meaning":"保单上还是我的旧地址。","source":"gn","page":67196},
+        {"id":"b2-bank-066","word":"Selbstbeteiligung","article":"die","zh":"自付额","example":"Bei diesem Tarif beträgt die Selbstbeteiligung hundert Euro.","meaning":"按这个保险方案，自付额是一百欧元。","source":"gn","page":78818},
+        {"id":"b2-bank-067","word":"Sachschaden","article":"der","zh":"财产损失","example":"Der Sachschaden am abgestellten Wagen ist erheblich.","meaning":"这辆停放的汽车受到严重损坏。","source":"gn","page":73939},
+        {"id":"b2-bank-068","word":"Eigentum","article":"das","zh":"个人财物","example":"Auch das Eigentum unserer Gäste wurde beim Einbruch beschädigt.","meaning":"入室盗窃时，客人的财物也遭到了损坏。","source":"gn","page":21178},
+        {"id":"b2-bank-069","word":"Hausratversicherung","article":"die","zh":"家庭财产保险","example":"Den Wasserschaden haben wir der Hausratversicherung gemeldet.","meaning":"我们向家庭财产保险公司申报了这次水损。","source":"gn","page":36674},
+        {"id":"b2-bank-070","word":"Gutachter","article":"der","zh":"评估员","example":"Ein unabhängiger Gutachter hat die Schäden vor Ort dokumentiert.","meaning":"独立评估员到现场记录了受损情况。","source":"gn","page":34956}
+      ]
+    }
+  ],
+  "university": [
+    {
+      "title": "选专业与入学",
+      "words": [
+        {"id":"b2-university-001","word":"Studiengang","article":"der","zh":"学位课程","example":"Der neue Studiengang verbindet Informatik mit Betriebswirtschaft.","meaning":"这个新开设的专业结合了计算机科学和企业管理。","source":"gn","page":84840},
+        {"id":"b2-university-002","word":"Hochschulreife","article":"die","zh":"高校入学资格","example":"Die allgemeine Hochschulreife erwarb sie auf dem zweiten Bildungsweg.","meaning":"她通过成人教育取得了普通高校入学资格。","source":"gn","page":38420},
+        {"id":"b2-university-003","word":"Studienfach","article":"das","zh":"所学专业","example":"Nach zwei Semestern wechselte ich mein Studienfach.","meaning":"两个学期后，我换了专业。","source":"gn","page":84837},
+        {"id":"b2-university-004","word":"Anmeldefrist","article":"die","zh":"报名期限","example":"Die Anmeldefrist für den Sprachtest läuft am Freitag ab.","meaning":"语言测试的报名截止到周五。","source":"gn","page":4495},
+        {"id":"b2-university-005","word":"Auswahlkriterium","article":"das","zh":"选拔标准","example":"Ein wichtiges Auswahlkriterium ist die praktische Erfahrung.","meaning":"实践经验是一项重要的选拔标准。","source":"gn","page":7329},
+        {"id":"b2-university-006","word":"Nachweis","article":"der","zh":"证明材料","example":"Als Nachweis genügt eine Kopie des Zeugnisses.","meaning":"交一份证书复印件就足以作为证明。","source":"gn","page":59823},
+        {"id":"b2-university-007","word":"Zulassung","article":"die","zh":"录取资格","example":"Die Zulassung zum Studium kam per E-Mail.","meaning":"入学录取通知是通过电子邮件发来的。","source":"gn","page":100367},
+        {"id":"b2-university-008","word":"Vorlesungsverzeichnis","article":"das","zh":"课程目录","example":"Im Vorlesungsverzeichnis stehen bereits die Kurse für das nächste Semester.","meaning":"课程目录里已经列出了下学期的课。","source":"gn","page":94115},
+        {"id":"b2-university-009","word":"Studienplatz","article":"der","zh":"入学名额","example":"Über die Warteliste bekam er doch noch einen Studienplatz.","meaning":"他最终通过候补名单获得了入学名额。","source":"gn","page":84848},
+        {"id":"b2-university-010","word":"Einschreibung","article":"die","zh":"入学注册","example":"Für die Einschreibung musste ich persönlich erscheinen.","meaning":"办理入学注册时我必须亲自到场。","source":"gn","page":21552}
+      ]
+    },
+    {
+      "title": "校园教学",
+      "words": [
+        {"id":"b2-university-011","word":"Campus","article":"der","zh":"大学校园","example":"Auf dem Campus gibt es einen neuen Lesesaal.","meaning":"校园里新开了一间阅览室。","source":"gn","page":15579},
+        {"id":"b2-university-012","word":"Fakultät","article":"die","zh":"学院","example":"Die technische Fakultät zieht in einen Neubau um.","meaning":"工学院将迁入新楼。","source":"gn","page":25052},
+        {"id":"b2-university-013","word":"Tutorium","article":"das","zh":"辅导课","example":"Im Tutorium rechnen wir die Aufgaben Schritt für Schritt durch.","meaning":"辅导课上，我们一步步演算这些习题。","source":"gn","page":90021},
+        {"id":"b2-university-014","word":"Kommilitone","article":"der","zh":"大学同学","example":"Ein Kommilitone hat mir seine Mitschrift geliehen.","meaning":"一位大学同学把他的课堂笔记借给了我。","source":"gn","page":46919},
+        {"id":"b2-university-015","word":"Fachschaft","article":"die","zh":"院系学生组织","example":"Die Fachschaft organisiert eine Einführung für Erstsemester.","meaning":"院系学生组织为新生安排入学介绍活动。","source":"gn","page":24780},
+        {"id":"b2-university-016","word":"Lehrstuhl","article":"der","zh":"教授教席","example":"Seit April leitet sie den Lehrstuhl für Stadtplanung.","meaning":"从四月起，她主持城市规划教席的工作。","source":"gn","page":51612},
+        {"id":"b2-university-017","word":"Institut","article":"das","zh":"研究所","example":"Das Institut arbeitet eng mit regionalen Betrieben zusammen.","meaning":"研究所与当地企业紧密合作。","source":"gn","page":41221},
+        {"id":"b2-university-018","word":"Lehrmethode","article":"die","zh":"教学方法","example":"Bei dieser Lehrmethode erklären sich Studierende den Stoff gegenseitig.","meaning":"采用这种教学方法时，学生们互相讲解学习内容。","source":"gn","page":51597},
+        {"id":"b2-university-019","word":"Dozent","article":"der","zh":"高校讲师","example":"Der Dozent stellt die Folien nach jeder Sitzung online.","meaning":"讲师每次课后都会将幻灯片上传到网上。","source":"gn","page":19481},
+        {"id":"b2-university-020","word":"Seminar","article":"das","zh":"研讨课","example":"Für das Seminar sind nur zwölf Plätze vorgesehen.","meaning":"这门研讨课只安排了十二个名额。","source":"gn","page":78994}
+      ]
+    },
+    {
+      "title": "课程考核",
+      "words": [
+        {"id":"b2-university-021","word":"Pflichtfach","article":"das","zh":"必修科目","example":"Statistik ist in unserem Studiengang ein Pflichtfach.","meaning":"统计学是我们专业的必修课。","source":"gn","page":66021},
+        {"id":"b2-university-022","word":"Leistungsnachweis","article":"der","zh":"课程考核凭据","example":"Als Leistungsnachweis zählt eine schriftliche Ausarbeitung.","meaning":"提交一份书面报告即可作为课程考核凭据。","source":"gn","page":51827},
+        {"id":"b2-university-023","word":"Anwesenheitspflicht","article":"die","zh":"出勤要求","example":"Für die praktischen Übungen gilt Anwesenheitspflicht.","meaning":"实操课要求出勤。","source":"gn","page":4963},
+        {"id":"b2-university-024","word":"Lernziel","article":"das","zh":"学习目标","example":"Unser wichtigstes Lernziel ist der sichere Umgang mit Messgeräten.","meaning":"我们最重要的学习目标是熟练使用测量仪器。","source":"gn","page":52026},
+        {"id":"b2-university-025","word":"Lehrveranstaltung","article":"die","zh":"教学课程","example":"Die Lehrveranstaltung überschneidet sich mit meinem Sprachkurs.","meaning":"这门课和我的语言课时间有冲突。","source":"gn","page":51623},
+        {"id":"b2-university-026","word":"Prüfungstermin","article":"der","zh":"考试日期","example":"Wegen des Streiks wurde der Prüfungstermin um eine Woche verschoben.","meaning":"由于罢工，考试推迟了一周。","source":"gn","page":68875},
+        {"id":"b2-university-027","word":"Klausur","article":"die","zh":"笔试","example":"In der Klausur durften wir eigene Notizen benutzen.","meaning":"笔试时允许使用自己的笔记。","source":"gn","page":45800},
+        {"id":"b2-university-028","word":"Staatsexamen","article":"das","zh":"国家考试","example":"Das erste Staatsexamen legte sie in Leipzig ab.","meaning":"她在莱比锡参加了第一次国家考试。","source":"gn","page":82694},
+        {"id":"b2-university-029","word":"Schwerpunkt","article":"der","zh":"重点","example":"Der Schwerpunkt der Prüfung liegt auf praktischen Anwendungen.","meaning":"考试重点是实际应用。","source":"gn","page":77931},
+        {"id":"b2-university-030","word":"Abschlussarbeit","article":"die","zh":"毕业论文","example":"Für ihre Abschlussarbeit wertet sie hundert Interviews aus.","meaning":"为了写毕业论文，她要分析一百份访谈记录。","source":"gn","page":1165}
+      ]
+    },
+    {
+      "title": "研究方法",
+      "words": [
+        {"id":"b2-university-031","word":"Forschungsprojekt","article":"das","zh":"研究项目","example":"An dem Forschungsprojekt beteiligen sich drei Hochschulen.","meaning":"有三所高校参与这个研究项目。","source":"gn","page":27927},
+        {"id":"b2-university-032","word":"Fragestellung","article":"die","zh":"研究问题","example":"Die Fragestellung ist für eine kurze Arbeit noch zu weit gefasst.","meaning":"对一篇短论文来说，这个研究问题的范围还是太大。","source":"gn","page":28100},
+        {"id":"b2-university-033","word":"Ansatz","article":"der","zh":"研究思路","example":"Unser Ansatz verbindet Beobachtungen mit persönlichen Gesprächen.","meaning":"我们的研究思路是将观察和面谈结合起来。","source":"gn","page":4613},
+        {"id":"b2-university-034","word":"Stichprobe","article":"die","zh":"抽样样本","example":"Die Stichprobe umfasst zweihundert Haushalte.","meaning":"样本包括两百户家庭。","source":"gn","page":83851},
+        {"id":"b2-university-035","word":"Experiment","article":"das","zh":"实验","example":"Im zweiten Experiment änderten wir nur die Raumtemperatur.","meaning":"在第二次实验中，我们只改变了室温。","source":"gn","page":24502},
+        {"id":"b2-university-036","word":"Fragebogen","article":"der","zh":"问卷","example":"Den Fragebogen haben wir vorab mit zehn Personen getestet.","meaning":"我们事先请十个人试填了问卷。","source":"gn","page":28088},
+        {"id":"b2-university-037","word":"Hypothese","article":"die","zh":"假设","example":"Die Messungen bestätigen unsere ursprüngliche Hypothese nur teilweise.","meaning":"测量结果只部分印证了最初的假设。","source":"gn","page":39753},
+        {"id":"b2-university-038","word":"Datensatz","article":"der","zh":"数据集","example":"Im Datensatz fehlen die Angaben für den Monat März.","meaning":"数据集里缺少三月份的资料。","source":"gn","page":17481},
+        {"id":"b2-university-039","word":"Diagramm","article":"das","zh":"图表","example":"Das Diagramm zeigt den Unterschied zwischen beiden Gruppen.","meaning":"图表展示了两组之间的差异。","source":"gn","page":18333},
+        {"id":"b2-university-040","word":"Erhebung","article":"die","zh":"调查","example":"Bei der ersten Erhebung wurden nur Studierende befragt.","meaning":"第一次调查只访问了大学生。","source":"gn","page":23473}
+      ]
+    },
+    {
+      "title": "论文写作",
+      "words": [
+        {"id":"b2-university-041","word":"Gliederung","article":"die","zh":"提纲","example":"Meine Betreuerin schlug eine andere Gliederung vor.","meaning":"导师建议我调整论文提纲。","source":"gn","page":33202},
+        {"id":"b2-university-042","word":"Fachbegriff","article":"der","zh":"专业术语","example":"Jeden neuen Fachbegriff erkläre ich bei der ersten Verwendung.","meaning":"每个新术语我都会在首次使用时解释。","source":"gn","page":24731},
+        {"id":"b2-university-043","word":"Zitat","article":"das","zh":"引文","example":"Das wörtliche Zitat steht in Anführungszeichen.","meaning":"直接引文用引号标出。","source":"gn","page":100002},
+        {"id":"b2-university-044","word":"Quellenangabe","article":"die","zh":"出处说明","example":"Unter der Grafik fehlt die Quellenangabe.","meaning":"图下缺少出处说明。","source":"gn","page":69592},
+        {"id":"b2-university-045","word":"Verweis","article":"der","zh":"参见提示","example":"Ein Verweis führt zur vollständigen Tabelle im Anhang.","meaning":"一处参见提示指向附录中的完整表格。","source":"gn","page":93102},
+        {"id":"b2-university-046","word":"Inhaltsverzeichnis","article":"das","zh":"目录","example":"Im Inhaltsverzeichnis stimmen zwei Seitenzahlen nicht mehr.","meaning":"目录里有两个页码已经不对了。","source":"gn","page":40958},
+        {"id":"b2-university-047","word":"Fußnote","article":"die","zh":"脚注","example":"In einer Fußnote erkläre ich die Abkürzung.","meaning":"我在脚注里解释了这个缩写。","source":"gn","page":29449},
+        {"id":"b2-university-048","word":"Anhang","article":"der","zh":"附录","example":"Die ausgefüllten Fragebögen befinden sich im Anhang.","meaning":"填好的问卷收录在附录中。","source":"gn","page":4376},
+        {"id":"b2-university-049","word":"Fazit","article":"das","zh":"结论","example":"Im Fazit greife ich die Ausgangsfrage wieder auf.","meaning":"在结论部分，我再次回应了最初的问题。","source":"gn","page":25495},
+        {"id":"b2-university-050","word":"Abgabefrist","article":"die","zh":"提交期限","example":"Die Abgabefrist wurde bis Ende Mai verlängert.","meaning":"提交期限延长到了五月底。","source":"gn","page":817}
+      ]
+    },
+    {
+      "title": "海外交流",
+      "words": [
+        {"id":"b2-university-051","word":"Auslandssemester","article":"das","zh":"海外学习学期","example":"Mein Auslandssemester in Wien beginnt im Oktober.","meaning":"我在维也纳的交换学期十月开始。","source":"gn","page":7090},
+        {"id":"b2-university-052","word":"Antrag","article":"der","zh":"申请","example":"Den Antrag auf finanzielle Unterstützung habe ich online eingereicht.","meaning":"我已经在线提交了资助申请。","source":"gn","page":4906},
+        {"id":"b2-university-053","word":"Studiengebühr","article":"die","zh":"学费","example":"Die Studiengebühr ist bereits im Gesamtpreis enthalten.","meaning":"总费用里已经包括学费。","source":"gn","page":84841},
+        {"id":"b2-university-054","word":"Stipendium","article":"das","zh":"奖学金","example":"Das Stipendium deckt die Miete und einen Teil der Fahrtkosten.","meaning":"奖学金足够支付房租和部分交通费。","source":"gn","page":84023},
+        {"id":"b2-university-055","word":"Austauschstudent","article":"der","zh":"交换生","example":"Als Austauschstudent lebte er ein Jahr lang in Graz.","meaning":"他以交换生身份在格拉茨生活了一年。","source":"gn","page":7267},
+        {"id":"b2-university-056","word":"Sprachprüfung","article":"die","zh":"语言考试","example":"Die Sprachprüfung besteht aus einem schriftlichen und einem mündlichen Teil.","meaning":"语言考试包括笔试和口试两部分。","source":"gn","page":82271},
+        {"id":"b2-university-057","word":"Sprachniveau","article":"das","zh":"语言水平","example":"Welches Sprachniveau setzt der Kurs voraus?","meaning":"这门课要求达到什么语言水平？","source":"gn","page":82253},
+        {"id":"b2-university-058","word":"Auslandsaufenthalt","article":"der","zh":"海外停留","example":"Den Auslandsaufenthalt nutzte sie für ein Praktikum im Labor.","meaning":"她利用在国外的这段时间到实验室实习。","source":"gn","page":7081},
+        {"id":"b2-university-059","word":"Förderung","article":"die","zh":"资助","example":"Die finanzielle Förderung endet mit dem Sommersemester.","meaning":"经济资助到夏季学期结束时截止。","source":"gn","page":29574},
+        {"id":"b2-university-060","word":"Partnerschaft","article":"die","zh":"合作关系","example":"Aus dem Austausch entstand eine dauerhafte Partnerschaft der Hochschulen.","meaning":"这次交流促成了两所高校的长期合作。","source":"gn","page":64847}
+      ]
+    },
+    {
+      "title": "在职进修",
+      "words": [
+        {"id":"b2-university-061","word":"Lehrgang","article":"der","zh":"培训班","example":"Der berufsbegleitende Lehrgang findet jeden zweiten Samstag statt.","meaning":"这个在职培训班每隔一周的周六上课。","source":"gn","page":51578},
+        {"id":"b2-university-062","word":"Fernstudium","article":"das","zh":"远程高等教育","example":"Im Fernstudium teile ich mir die Lernzeit selbst ein.","meaning":"参加远程学习时，我自己安排学习时间。","source":"gn","page":26060},
+        {"id":"b2-university-063","word":"Weiterbildung","article":"die","zh":"继续教育","example":"Mein Betrieb übernimmt die Kosten der Weiterbildung.","meaning":"我所在的单位承担进修费用。","source":"gn","page":96114},
+        {"id":"b2-university-064","word":"Bildungsurlaub","article":"der","zh":"进修假","example":"Für den Intensivkurs nahm er fünf Tage Bildungsurlaub.","meaning":"他为参加强化班请了五天进修假。","source":"gn","page":11800},
+        {"id":"b2-university-065","word":"Fachwissen","article":"das","zh":"专业知识","example":"Ihr technisches Fachwissen bringt sie in die Gruppenarbeit ein.","meaning":"她把自己的技术专长运用到小组任务中。","source":"gn","page":24807},
+        {"id":"b2-university-066","word":"Volkshochschule","article":"die","zh":"成人教育中心","example":"Die örtliche Volkshochschule bietet abends Kurse in Buchhaltung an.","meaning":"当地成人教育中心开设了晚间会计课程。","source":"gn","page":93744},
+        {"id":"b2-university-067","word":"Werdegang","article":"der","zh":"个人经历","example":"Zu Beginn schilderte die Kursleiterin ihren beruflichen Werdegang.","meaning":"课程开始时，授课老师介绍了自己的职业经历。","source":"gn","page":96551},
+        {"id":"b2-university-068","word":"Zertifikat","article":"das","zh":"资格证书","example":"Das Zertifikat bescheinigt Kenntnisse in der Projektplanung.","meaning":"这份证书证明持有人具备项目规划方面的知识。","source":"gn","page":99574},
+        {"id":"b2-university-069","word":"Kompetenz","article":"die","zh":"能力","example":"Im Umgang mit Kunden ist soziale Kompetenz gefragt.","meaning":"与客户打交道需要社交能力。","source":"gn","page":47032},
+        {"id":"b2-university-070","word":"Schulung","article":"die","zh":"培训","example":"Nach der Schulung konnte ich das Programm selbstständig bedienen.","meaning":"培训结束后，我能独立操作这款软件了。","source":"gn","page":77394}
+      ]
+    }
+  ]
+}

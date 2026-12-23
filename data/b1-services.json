@@ -1,0 +1,1476 @@
+{
+  "rent": [
+    {
+      "title": "看房与地段",
+      "words": [
+        {
+          "id": "b1-rent-001",
+          "word": "Inserat",
+          "zh": "分类广告",
+          "example": "Das Inserat zeigt keine Bilder vom Bad.",
+          "meaning": "这则租房广告里没有浴室照片。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 52
+        },
+        {
+          "id": "b1-rent-002",
+          "word": "Lage",
+          "zh": "地段",
+          "example": "Die zentrale Lage spart mir jeden Morgen viel Zeit.",
+          "meaning": "住在市中心让我每天早上节省不少时间。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 58
+        },
+        {
+          "id": "b1-rent-003",
+          "word": "Apartment",
+          "zh": "小套公寓",
+          "example": "Das möblierte Apartment wird ab Mai frei.",
+          "meaning": "这套带家具的小公寓从五月起空出来。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 19
+        },
+        {
+          "id": "b1-rent-004",
+          "word": "Vorort",
+          "zh": "近郊",
+          "example": "Der Vorort ist mit der S-Bahn gut erreichbar.",
+          "meaning": "乘市郊列车到这个近郊地区很方便。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 69
+        },
+        {
+          "id": "b1-rent-005",
+          "word": "Vermietung",
+          "zh": "出租",
+          "example": "Die Vermietung läuft direkt über die Eigentümerin.",
+          "meaning": "这套房由女房主直接出租。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 93
+        },
+        {
+          "id": "b1-rent-006",
+          "word": "Gegend",
+          "zh": "地带",
+          "example": "Die Gegend ist auch abends ziemlich ruhig.",
+          "meaning": "这一带即使在晚上也很安静。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 44
+        },
+        {
+          "id": "b1-rent-007",
+          "word": "Fläche",
+          "zh": "面积",
+          "example": "Die gesamte Fläche beträgt sechzig Quadratmeter.",
+          "meaning": "总面积为六十平方米。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 40
+        },
+        {
+          "id": "b1-rent-008",
+          "word": "Etage",
+          "zh": "楼层",
+          "example": "Die oberste Etage hat nur zwei Wohnungen.",
+          "meaning": "顶层只有两户。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 38
+        },
+        {
+          "id": "b1-rent-009",
+          "word": "Aussicht",
+          "zh": "窗外景色",
+          "example": "Die Aussicht vom Balkon hat uns überzeugt.",
+          "meaning": "阳台外的景色打动了我们。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 22
+        },
+        {
+          "id": "b1-rent-010",
+          "word": "Besichtigung",
+          "zh": "看房",
+          "example": "Die Besichtigung dauert etwa eine halbe Stunde.",
+          "meaning": "看房大约需要半小时。",
+          "article": "die",
+          "source": "gn",
+          "page": 10821
+        }
+      ]
+    },
+    {
+      "title": "楼房内外",
+      "words": [
+        {
+          "id": "b1-rent-011",
+          "word": "Grundstück",
+          "zh": "地块",
+          "example": "Das Grundstück endet am Zaun hinter dem Haus.",
+          "meaning": "这块地一直延伸到屋后围栏处。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 47
+        },
+        {
+          "id": "b1-rent-012",
+          "word": "Einfahrt",
+          "zh": "车辆出入口",
+          "example": "Die Einfahrt muss für die Feuerwehr frei bleiben.",
+          "meaning": "车道入口必须留空，方便消防车通行。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 33
+        },
+        {
+          "id": "b1-rent-013",
+          "word": "Hof",
+          "zh": "院子",
+          "example": "Der Hof bietet Platz für unsere Fahrräder.",
+          "meaning": "院子里有地方放我们的自行车。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 50
+        },
+        {
+          "id": "b1-rent-014",
+          "word": "Stufe",
+          "zh": "台阶",
+          "example": "Die erste Stufe ist höher als die anderen.",
+          "meaning": "第一级台阶比其他台阶高。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-rent-015",
+          "word": "Treppenhaus",
+          "zh": "楼梯间",
+          "example": "Das Treppenhaus wird jeden Freitag geputzt.",
+          "meaning": "楼梯间每周五打扫。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 88
+        },
+        {
+          "id": "b1-rent-016",
+          "word": "Lift",
+          "zh": "电梯",
+          "example": "Der Lift fährt bis in den Keller.",
+          "meaning": "电梯可以到地下室。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 61
+        },
+        {
+          "id": "b1-rent-017",
+          "word": "Klingel",
+          "zh": "门铃",
+          "example": "Die Klingel funktioniert nur an der Haustür.",
+          "meaning": "只有楼门口的门铃能用。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 55
+        },
+        {
+          "id": "b1-rent-018",
+          "word": "Boden",
+          "zh": "地板",
+          "example": "Der Boden im Flur ist frisch geölt.",
+          "meaning": "走廊地板刚上过油。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-rent-019",
+          "word": "Holz",
+          "zh": "木材",
+          "example": "Das Holz für die Treppe kommt aus der Region.",
+          "meaning": "楼梯用的木材来自当地。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 50
+        },
+        {
+          "id": "b1-rent-020",
+          "word": "Einrichtung",
+          "zh": "室内陈设",
+          "example": "Die Einrichtung gehört dem Vormieter.",
+          "meaning": "屋内的家具陈设属于上一位房客。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "title": "商量租房条件",
+      "words": [
+        {
+          "id": "b1-rent-021",
+          "word": "Mieter",
+          "zh": "租客",
+          "example": "Der neue Mieter möchte schon am Freitag einziehen.",
+          "meaning": "新房客想星期五就搬进来。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 63
+        },
+        {
+          "id": "b1-rent-022",
+          "word": "Kaution",
+          "zh": "租房押金",
+          "example": "Die Kaution beträgt zwei Monatsmieten.",
+          "meaning": "押金相当于两个月的租金。",
+          "article": "die",
+          "source": "gn",
+          "page": 44621
+        },
+        {
+          "id": "b1-rent-023",
+          "word": "Mietvertrag",
+          "zh": "租房合同",
+          "example": "Der Mietvertrag beginnt am ersten Juli.",
+          "meaning": "租房合同从七月一日开始生效。",
+          "article": "der",
+          "source": "gn",
+          "page": 56683
+        },
+        {
+          "id": "b1-rent-024",
+          "word": "Haustier",
+          "zh": "宠物",
+          "example": "Ein kleines Haustier wäre für die Vermieterin in Ordnung.",
+          "meaning": "女房东可以接受养一只小宠物。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 87
+        },
+        {
+          "id": "b1-rent-025",
+          "word": "Vermieter",
+          "zh": "房东",
+          "example": "Der Vermieter übernimmt die Kosten für die neue Tür.",
+          "meaning": "房东承担换新门的费用。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 29
+        },
+        {
+          "id": "b1-rent-026",
+          "word": "Voraussetzung",
+          "zh": "前提条件",
+          "example": "Eine wichtige Voraussetzung ist ein festes Einkommen.",
+          "meaning": "一项重要条件是有稳定收入。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 95
+        },
+        {
+          "id": "b1-rent-027",
+          "word": "Übergabe",
+          "zh": "交房",
+          "example": "Die Übergabe findet direkt in der Wohnung statt.",
+          "meaning": "交房手续就在屋里办理。",
+          "article": "die",
+          "source": "gn",
+          "page": 102218
+        },
+        {
+          "id": "b1-rent-028",
+          "word": "Miete",
+          "zh": "房租",
+          "example": "Die Miete ist jeweils am Monatsanfang fällig.",
+          "meaning": "每月月初该交房租。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 21
+        },
+        {
+          "id": "b1-rent-029",
+          "word": "Renovierung",
+          "zh": "翻新",
+          "example": "Die Renovierung soll vor unserem Einzug fertig sein.",
+          "meaning": "翻新工程预计在我们入住前完成。",
+          "article": "die",
+          "source": "gn",
+          "page": 71753
+        },
+        {
+          "id": "b1-rent-030",
+          "word": "Mieterin",
+          "zh": "女租客",
+          "example": "Die bisherige Mieterin lässt uns ihre Küche günstig da.",
+          "meaning": "上一位女房客把她的厨房设备低价留给了我们。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "title": "打包与搬运",
+      "words": [
+        {
+          "id": "b1-rent-031",
+          "word": "Umzug",
+          "zh": "搬家",
+          "example": "Der Umzug hat länger gedauert als geplant.",
+          "meaning": "搬家花的时间比计划更长。",
+          "article": "der",
+          "source": "goethe-a2",
+          "page": 28
+        },
+        {
+          "id": "b1-rent-032",
+          "word": "Kiste",
+          "zh": "箱子",
+          "example": "Die schwere Kiste bleibt unten im Wagen.",
+          "meaning": "那个重箱子先放在楼下车里。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 55
+        },
+        {
+          "id": "b1-rent-033",
+          "word": "Transport",
+          "zh": "搬运",
+          "example": "Der Transport des Klaviers kostet extra.",
+          "meaning": "搬运钢琴需要另外付费。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 87
+        },
+        {
+          "id": "b1-rent-034",
+          "word": "Gegenstand",
+          "zh": "物件",
+          "example": "Jeder zerbrechliche Gegenstand wird einzeln verpackt.",
+          "meaning": "每件易碎品都要单独包装。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 44
+        },
+        {
+          "id": "b1-rent-035",
+          "word": "Laster",
+          "zh": "卡车",
+          "example": "Der Laster passt nicht durch das enge Tor.",
+          "meaning": "这辆卡车开不过那扇窄门。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-rent-036",
+          "word": "Breite",
+          "zh": "宽度",
+          "example": "Die Breite der Tür reicht für das Sofa aus.",
+          "meaning": "门的宽度足够让沙发通过。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-rent-037",
+          "word": "Möbelstück",
+          "zh": "一件家具",
+          "example": "Das größte Möbelstück müssen wir auseinanderbauen.",
+          "meaning": "最大的那件家具得拆开搬。",
+          "article": "das",
+          "source": "gn",
+          "page": 59242
+        },
+        {
+          "id": "b1-rent-038",
+          "word": "Lieferung",
+          "zh": "送货",
+          "example": "Die Lieferung kommt erst nach dem Wochenende.",
+          "meaning": "周末过后才会送货。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 60
+        },
+        {
+          "id": "b1-rent-039",
+          "word": "Auszug",
+          "zh": "搬出",
+          "example": "Der Auszug aus der alten Wohnung steht kurz bevor.",
+          "meaning": "马上就要搬离原来的住房了。",
+          "article": "der",
+          "source": "gn",
+          "page": 7375
+        },
+        {
+          "id": "b1-rent-040",
+          "word": "Einzug",
+          "zh": "搬入",
+          "example": "Den Einzug feiern wir mit unseren Helfern.",
+          "meaning": "我们要和帮忙搬家的人一起庆祝乔迁。",
+          "article": "der",
+          "source": "gn",
+          "page": 21753
+        }
+      ]
+    },
+    {
+      "title": "家中报修",
+      "words": [
+        {
+          "id": "b1-rent-041",
+          "word": "Hausmeister",
+          "zh": "楼房管理员",
+          "example": "Der Hausmeister kommt wegen der kaputten Klingel vorbei.",
+          "meaning": "楼房管理员会过来处理门铃故障。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 49
+        },
+        {
+          "id": "b1-rent-042",
+          "word": "Schaden",
+          "zh": "损坏",
+          "example": "Der Schaden an der Tür ist beim Umzug entstanden.",
+          "meaning": "门是在搬家时弄坏的。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 76
+        },
+        {
+          "id": "b1-rent-043",
+          "word": "Werkzeug",
+          "zh": "工具",
+          "example": "Das passende Werkzeug liegt in der Garage.",
+          "meaning": "合适的工具放在车库里。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 97
+        },
+        {
+          "id": "b1-rent-044",
+          "word": "Handwerker",
+          "zh": "维修工",
+          "example": "Der Handwerker hat den undichten Anschluss gefunden.",
+          "meaning": "维修工找到了漏水的接口。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 48
+        },
+        {
+          "id": "b1-rent-045",
+          "word": "Wasserleitung",
+          "zh": "水管",
+          "example": "Die Wasserleitung im Keller ist letzte Nacht geplatzt.",
+          "meaning": "地下室的水管昨夜爆裂了。",
+          "article": "die",
+          "source": "gn",
+          "page": 95413
+        },
+        {
+          "id": "b1-rent-046",
+          "word": "Hammer",
+          "zh": "锤子",
+          "example": "Der Hammer ist für diese kleinen Nägel zu schwer.",
+          "meaning": "这把锤子用来钉这些小钉子太重了。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 48
+        },
+        {
+          "id": "b1-rent-047",
+          "word": "Zange",
+          "zh": "钳子",
+          "example": "Die Zange liegt neben dem offenen Werkzeugkasten.",
+          "meaning": "钳子在打开的工具箱旁边。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 99
+        },
+        {
+          "id": "b1-rent-048",
+          "word": "Nagel",
+          "zh": "钉子",
+          "example": "Der Nagel steckt noch in der Wand.",
+          "meaning": "钉子还钉在墙上。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 65
+        },
+        {
+          "id": "b1-rent-049",
+          "word": "Maler",
+          "zh": "油漆工",
+          "example": "Der Maler streicht morgen die Decke im Flur.",
+          "meaning": "油漆工明天要刷走廊天花板。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 62
+        },
+        {
+          "id": "b1-rent-050",
+          "word": "Wasserhahn",
+          "zh": "水龙头",
+          "example": "Der Wasserhahn tropft trotz der neuen Dichtung.",
+          "meaning": "水龙头换了密封圈还是滴水。",
+          "article": "der",
+          "source": "gn",
+          "page": 95388
+        }
+      ]
+    },
+    {
+      "title": "房租与水电账单",
+      "words": [
+        {
+          "id": "b1-rent-051",
+          "word": "Kaltmiete",
+          "zh": "不含杂费的净房租",
+          "example": "Die Kaltmiete liegt bei siebenhundert Euro.",
+          "meaning": "不含杂费的房租是七百欧元。",
+          "article": "die",
+          "source": "gn",
+          "page": 43410
+        },
+        {
+          "id": "b1-rent-052",
+          "word": "Gas",
+          "zh": "燃气",
+          "example": "Das Gas wird direkt mit dem Anbieter abgerechnet.",
+          "meaning": "燃气费直接和供应商结算。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-rent-053",
+          "word": "Strom",
+          "zh": "电",
+          "example": "Der Strom ist in der Miete nicht enthalten.",
+          "meaning": "房租不包含电费。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-rent-054",
+          "word": "Erhöhung",
+          "zh": "上调",
+          "example": "Die angekündigte Erhöhung gilt erst ab Oktober.",
+          "meaning": "通知中的涨价要到十月才生效。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 37
+        },
+        {
+          "id": "b1-rent-055",
+          "word": "Verbrauch",
+          "zh": "用量",
+          "example": "Der Verbrauch ist im Winter deutlich höher.",
+          "meaning": "冬季用量明显更高。",
+          "article": "der",
+          "source": "gn",
+          "page": 92032
+        },
+        {
+          "id": "b1-rent-056",
+          "word": "Wasserzähler",
+          "zh": "水表",
+          "example": "Der Wasserzähler befindet sich unter dem Waschbecken.",
+          "meaning": "水表在洗手池下面。",
+          "article": "der",
+          "source": "gn",
+          "page": 95535
+        },
+        {
+          "id": "b1-rent-057",
+          "word": "Energie",
+          "zh": "能源",
+          "example": "Die gespeicherte Energie reicht für einen Abend.",
+          "meaning": "储存的电量够用一个晚上。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 35
+        },
+        {
+          "id": "b1-rent-058",
+          "word": "Betrag",
+          "zh": "金额",
+          "example": "Der genaue Betrag steht unten auf der Rechnung.",
+          "meaning": "确切金额写在账单下方。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-rent-059",
+          "word": "Wärme",
+          "zh": "热量",
+          "example": "Die Wärme bleibt dank der neuen Türen länger im Haus.",
+          "meaning": "换了新门后，屋里能保暖更久。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 96
+        },
+        {
+          "id": "b1-rent-060",
+          "word": "Abrechnung",
+          "zh": "费用结算单",
+          "example": "Die jährliche Abrechnung kam diesmal erst im Juni.",
+          "meaning": "这次年度费用结算单到六月才寄来。",
+          "article": "die",
+          "source": "gn",
+          "page": 1079
+        }
+      ]
+    },
+    {
+      "title": "邻里相处",
+      "words": [
+        {
+          "id": "b1-rent-061",
+          "word": "Bewohner",
+          "zh": "住户",
+          "example": "Der neue Bewohner stellt sich im Haus vor.",
+          "meaning": "新住户向楼里的邻居做自我介绍。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 27
+        },
+        {
+          "id": "b1-rent-062",
+          "word": "Rücksicht",
+          "zh": "体谅",
+          "example": "Aus Rücksicht auf die Nachbarn drehen wir die Musik leiser.",
+          "meaning": "为了不打扰邻居，我们把音乐声调低。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-rent-063",
+          "word": "Abfalleimer",
+          "zh": "垃圾桶",
+          "example": "Der Abfalleimer im Flur ist schon wieder voll.",
+          "meaning": "走廊里的垃圾桶又满了。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-rent-064",
+          "word": "Müllabfuhr",
+          "zh": "垃圾清运服务",
+          "example": "Die Müllabfuhr kommt diese Woche einen Tag später.",
+          "meaning": "本周垃圾清运车晚一天来。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 64
+        },
+        {
+          "id": "b1-rent-065",
+          "word": "Lärm",
+          "zh": "噪声",
+          "example": "Der Lärm aus dem Hof weckt unser Baby.",
+          "meaning": "院子里的噪声吵醒了我们的宝宝。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 59
+        },
+        {
+          "id": "b1-rent-066",
+          "word": "Nachbarschaft",
+          "zh": "街坊邻里",
+          "example": "Die ganze Nachbarschaft hilft bei der Suche nach dem Hund.",
+          "meaning": "附近的街坊都在帮忙找狗。",
+          "article": "die",
+          "source": "gn",
+          "page": 59558
+        },
+        {
+          "id": "b1-rent-067",
+          "word": "Schmutz",
+          "zh": "污垢",
+          "example": "Der Schmutz auf der Treppe stammt von der Baustelle.",
+          "meaning": "楼梯上的脏土是从工地带来的。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 77
+        },
+        {
+          "id": "b1-rent-068",
+          "word": "Streit",
+          "zh": "争执",
+          "example": "Der Streit um den Parkplatz ist endlich vorbei.",
+          "meaning": "关于停车位的争执终于结束了。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-rent-069",
+          "word": "Abfall",
+          "zh": "废弃物",
+          "example": "Der Abfall gehört in die graue Tonne.",
+          "meaning": "这些垃圾应该扔进灰色垃圾桶。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-rent-070",
+          "word": "Gemeinschaft",
+          "zh": "邻里集体",
+          "example": "Das gemeinsame Frühstück stärkt die Gemeinschaft im Haus.",
+          "meaning": "一起吃早餐增进了楼里住户的邻里情谊。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 45
+        }
+      ]
+    }
+  ],
+  "civic": [
+    {
+      "title": "市民办事大厅",
+      "words": [
+        {
+          "id": "b1-civic-001",
+          "word": "Amt",
+          "zh": "办事机关",
+          "example": "Das Amt hat donnerstags bis achtzehn Uhr geöffnet.",
+          "meaning": "这个办事机构每周四开放到十八点。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 17
+        },
+        {
+          "id": "b1-civic-002",
+          "word": "Bürger",
+          "zh": "市民",
+          "example": "Der Bürger möchte einen neuen Ausweis beantragen.",
+          "meaning": "这位市民想申请新身份证。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 29
+        },
+        {
+          "id": "b1-civic-003",
+          "word": "Schlange",
+          "zh": "排队的人群",
+          "example": "Die Schlange reicht bis vor die Eingangstür.",
+          "meaning": "队伍一直排到了大门外。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 77
+        },
+        {
+          "id": "b1-civic-004",
+          "word": "Beamtin",
+          "zh": "女公务员",
+          "example": "Die Beamtin erklärt mir den nächsten Schritt.",
+          "meaning": "这位女公务员向我说明下一步该怎么办。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 23
+        },
+        {
+          "id": "b1-civic-005",
+          "word": "Verwaltung",
+          "zh": "行政管理部门",
+          "example": "Die Verwaltung zieht im Herbst ins neue Rathaus.",
+          "meaning": "行政部门秋天将搬进新市政厅。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 94
+        },
+        {
+          "id": "b1-civic-006",
+          "word": "Warteschlange",
+          "zh": "等候队伍",
+          "example": "Die Warteschlange reichte bis auf die Straße.",
+          "meaning": "等候的人一直排到了街上。",
+          "article": "die",
+          "source": "gn",
+          "page": 95258
+        },
+        {
+          "id": "b1-civic-007",
+          "word": "Beratung",
+          "zh": "咨询服务",
+          "example": "Die persönliche Beratung gibt es nur mit Termin.",
+          "meaning": "当面咨询需要预约。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 25
+        },
+        {
+          "id": "b1-civic-008",
+          "word": "Behörde",
+          "zh": "主管机关",
+          "example": "Die zuständige Behörde schickt Ihnen den Bescheid per Post.",
+          "meaning": "主管机关会把书面通知邮寄给您。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 24
+        },
+        {
+          "id": "b1-civic-009",
+          "word": "Aufforderung",
+          "zh": "正式要求",
+          "example": "Die Aufforderung zur Zahlung kam gestern per Brief.",
+          "meaning": "昨天收到了要求付款的信。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 20
+        },
+        {
+          "id": "b1-civic-010",
+          "word": "Pflicht",
+          "zh": "义务",
+          "example": "Das Ausfüllen dieser Zeile ist keine Pflicht.",
+          "meaning": "这一栏可以不填。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 70
+        }
+      ]
+    },
+    {
+      "title": "住址登记与个人资料",
+      "words": [
+        {
+          "id": "b1-civic-011",
+          "word": "Wohnsitz",
+          "zh": "居住地址",
+          "example": "Der neue Wohnsitz muss noch angemeldet werden.",
+          "meaning": "新的居住地址还需要登记。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 99
+        },
+        {
+          "id": "b1-civic-012",
+          "word": "Angabe",
+          "zh": "填报信息",
+          "example": "Eine Angabe auf dem Formular fehlt noch.",
+          "meaning": "表格里还漏填了一项信息。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 18
+        },
+        {
+          "id": "b1-civic-013",
+          "word": "Familienstand",
+          "zh": "婚姻状况",
+          "example": "Der Familienstand hat sich seit der Hochzeit geändert.",
+          "meaning": "结婚后婚姻状况发生了变化。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 39
+        },
+        {
+          "id": "b1-civic-014",
+          "word": "Bestätigung",
+          "zh": "确认凭证",
+          "example": "Die schriftliche Bestätigung kam noch am selben Tag.",
+          "meaning": "当天就收到了书面确认。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-civic-015",
+          "word": "Wohnort",
+          "zh": "居住地",
+          "example": "Der Wohnort ist nicht immer der Geburtsort.",
+          "meaning": "居住地不一定就是出生地。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 69
+        },
+        {
+          "id": "b1-civic-016",
+          "word": "Geschlecht",
+          "zh": "性别",
+          "example": "Die Frage nach dem Geschlecht ist hier freiwillig.",
+          "meaning": "这里的性别一项可以自愿填写。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 45
+        },
+        {
+          "id": "b1-civic-017",
+          "word": "Beleg",
+          "zh": "凭证",
+          "example": "Der Beleg für die Zahlung liegt dem Antrag bei.",
+          "meaning": "付款凭证附在申请表后面。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 25
+        },
+        {
+          "id": "b1-civic-018",
+          "word": "Änderung",
+          "zh": "变更",
+          "example": "Die Änderung der Adresse kostet nichts.",
+          "meaning": "更改地址不收费。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 18
+        },
+        {
+          "id": "b1-civic-019",
+          "word": "Ausdruck",
+          "zh": "打印件",
+          "example": "Der Ausdruck ist schon fertig und liegt am Empfang.",
+          "meaning": "文件已经打印好，放在接待处。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 21
+        },
+        {
+          "id": "b1-civic-020",
+          "word": "Einwohner",
+          "zh": "居民",
+          "example": "Der neue Einwohner bekommt einen Plan der Stadt.",
+          "meaning": "这位新居民领到了一份城市地图。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "title": "证件办理与补发",
+      "words": [
+        {
+          "id": "b1-civic-021",
+          "word": "Personalausweis",
+          "zh": "身份证",
+          "example": "Der Personalausweis läuft im nächsten Monat ab.",
+          "meaning": "身份证下个月到期。",
+          "article": "der",
+          "source": "gn",
+          "page": 65498
+        },
+        {
+          "id": "b1-civic-022",
+          "word": "Gebühr",
+          "zh": "手续费",
+          "example": "Die Gebühr kann ich direkt am Schalter bezahlen.",
+          "meaning": "我可以直接在窗口缴手续费。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 43
+        },
+        {
+          "id": "b1-civic-023",
+          "word": "Verlust",
+          "zh": "遗失",
+          "example": "Den Verlust des Passes habe ich sofort gemeldet.",
+          "meaning": "护照遗失后我立刻挂失了。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 93
+        },
+        {
+          "id": "b1-civic-024",
+          "word": "Konsulat",
+          "zh": "领事馆",
+          "example": "Das Konsulat hilft uns bei der Rückreise.",
+          "meaning": "领事馆协助我们返程。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 56
+        },
+        {
+          "id": "b1-civic-025",
+          "word": "Urkunde",
+          "zh": "证书",
+          "example": "Die Urkunde trägt das Siegel der Stadt.",
+          "meaning": "这份证书上盖有市政府的印章。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 91
+        },
+        {
+          "id": "b1-civic-026",
+          "word": "Passbild",
+          "zh": "证件照",
+          "example": "Das Passbild ist für den neuen Ausweis zu dunkel.",
+          "meaning": "这张证件照太暗，不能用来办新证。",
+          "article": "das",
+          "source": "gn",
+          "page": 64916
+        },
+        {
+          "id": "b1-civic-027",
+          "word": "Botschaft",
+          "zh": "大使馆",
+          "example": "Die Botschaft bietet eine Sprechstunde für Reisende an.",
+          "meaning": "大使馆为旅行者安排了咨询时段。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-civic-028",
+          "word": "Geburtsurkunde",
+          "zh": "出生证明",
+          "example": "Für den neuen Pass brauche ich eine Kopie der Geburtsurkunde.",
+          "meaning": "办新护照需要一份出生证明的复印件。",
+          "article": "die",
+          "source": "gn",
+          "page": 30500
+        },
+        {
+          "id": "b1-civic-029",
+          "word": "Geburtsort",
+          "zh": "出生地",
+          "example": "Tragen Sie bitte den Geburtsort so ein, wie er im Pass steht.",
+          "meaning": "请按照护照上的写法填写出生地。",
+          "article": "der",
+          "source": "gn",
+          "page": 30477
+        },
+        {
+          "id": "b1-civic-030",
+          "word": "Verlängerung",
+          "zh": "延期",
+          "example": "Die Verlängerung habe ich online beantragt.",
+          "meaning": "我在网上申请了延期。",
+          "article": "die",
+          "source": "gn",
+          "page": 92594
+        }
+      ]
+    },
+    {
+      "title": "邮局寄信与投递",
+      "words": [
+        {
+          "id": "b1-civic-031",
+          "word": "Briefumschlag",
+          "zh": "信封",
+          "example": "Der Briefumschlag ist für die Unterlagen zu klein.",
+          "meaning": "这个信封太小，装不下材料。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-civic-032",
+          "word": "Absender",
+          "zh": "寄件人",
+          "example": "Der Absender hat seine Hausnummer vergessen.",
+          "meaning": "寄件人漏写了自己的门牌号。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 16
+        },
+        {
+          "id": "b1-civic-033",
+          "word": "Einschreiben",
+          "zh": "挂号信",
+          "example": "Das Einschreiben ist gestern angekommen.",
+          "meaning": "挂号信昨天寄到了。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 34
+        },
+        {
+          "id": "b1-civic-034",
+          "word": "Briefkasten",
+          "zh": "信箱",
+          "example": "Der Briefkasten wird zweimal am Tag geleert.",
+          "meaning": "这个邮筒每天收两次信。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-civic-035",
+          "word": "Schachtel",
+          "zh": "小纸盒",
+          "example": "Die Schachtel passt genau in den Umschlag.",
+          "meaning": "这个小纸盒正好装得进信封。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 76
+        },
+        {
+          "id": "b1-civic-036",
+          "word": "Inhalt",
+          "zh": "内装物品",
+          "example": "Der Inhalt des Pakets ist leider beschädigt.",
+          "meaning": "包裹里的东西不幸损坏了。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 51
+        },
+        {
+          "id": "b1-civic-037",
+          "word": "Porto",
+          "zh": "邮资",
+          "example": "Das Porto hängt vom Gewicht des Briefes ab.",
+          "meaning": "邮资取决于信件的重量。",
+          "article": "das",
+          "source": "gn",
+          "page": 67553
+        },
+        {
+          "id": "b1-civic-038",
+          "word": "Quittung",
+          "zh": "收据",
+          "example": "Die Quittung brauche ich für meine Unterlagen.",
+          "meaning": "这张收据我要留存。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 72
+        },
+        {
+          "id": "b1-civic-039",
+          "word": "Briefträger",
+          "zh": "邮递员",
+          "example": "Der Briefträger hat einen Zettel hinterlassen.",
+          "meaning": "邮递员留下了一张便条。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 28
+        },
+        {
+          "id": "b1-civic-040",
+          "word": "Zustellung",
+          "zh": "投递",
+          "example": "Die Zustellung ist für Mittwoch geplant.",
+          "meaning": "预计周三投递。",
+          "article": "die",
+          "source": "gn",
+          "page": 100509
+        }
+      ]
+    },
+    {
+      "title": "社区与社会服务",
+      "words": [
+        {
+          "id": "b1-civic-041",
+          "word": "Bevölkerung",
+          "zh": "人口",
+          "example": "Die Bevölkerung der Stadt wächst jedes Jahr.",
+          "meaning": "这座城市的人口逐年增长。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-civic-042",
+          "word": "Integration",
+          "zh": "融入社会",
+          "example": "Der Sportverein fördert die Integration neuer Einwohner.",
+          "meaning": "体育协会帮助新居民融入当地社会。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 52
+        },
+        {
+          "id": "b1-civic-043",
+          "word": "Sozialarbeiter",
+          "zh": "社会工作者",
+          "example": "Der Sozialarbeiter begleitet mich zum ersten Termin.",
+          "meaning": "社工陪我去参加第一次面谈。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 81
+        },
+        {
+          "id": "b1-civic-044",
+          "word": "Betreuung",
+          "zh": "托管照护",
+          "example": "Die Betreuung nach der Schule endet um fünf.",
+          "meaning": "课后托管五点结束。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 26
+        },
+        {
+          "id": "b1-civic-045",
+          "word": "Gesellschaft",
+          "zh": "社会",
+          "example": "Das Projekt bringt Menschen aus allen Teilen der Gesellschaft zusammen.",
+          "meaning": "这个项目把社会各界的人聚在一起。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 45
+        },
+        {
+          "id": "b1-civic-046",
+          "word": "Unterstützung",
+          "zh": "帮助与支持",
+          "example": "Die finanzielle Unterstützung reicht für die Monatskarte.",
+          "meaning": "这笔补助够买一张月票。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 91
+        },
+        {
+          "id": "b1-civic-047",
+          "word": "Rente",
+          "zh": "养老金",
+          "example": "Die Rente wird auf sein Konto überwiesen.",
+          "meaning": "养老金会汇入他的账户。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 74
+        },
+        {
+          "id": "b1-civic-048",
+          "word": "Altenheim",
+          "zh": "养老院",
+          "example": "Das Altenheim sucht Freiwillige zum Vorlesen.",
+          "meaning": "养老院正在招募给老人读书的志愿者。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 17
+        },
+        {
+          "id": "b1-civic-049",
+          "word": "Migration",
+          "zh": "人口迁移",
+          "example": "Die Ausstellung zeigt die Geschichte der Migration in unserer Stadt.",
+          "meaning": "展览展示了我们这座城市的人口迁移史。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 63
+        },
+        {
+          "id": "b1-civic-050",
+          "word": "Ehrenamt",
+          "zh": "志愿服务",
+          "example": "Das Ehrenamt nimmt zwei Stunden pro Woche in Anspruch.",
+          "meaning": "这项志愿服务每周需要两小时。",
+          "article": "das",
+          "source": "gn",
+          "page": 20946
+        }
+      ]
+    },
+    {
+      "title": "电话咨询与通信",
+      "words": [
+        {
+          "id": "b1-civic-051",
+          "word": "Rufnummer",
+          "zh": "电话号码",
+          "example": "Die neue Rufnummer steht oben auf dem Schreiben.",
+          "meaning": "新电话号码写在信件上方。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 75
+        },
+        {
+          "id": "b1-civic-052",
+          "word": "Verbindung",
+          "zh": "通话连接",
+          "example": "Die Verbindung ist mitten im Gespräch abgebrochen.",
+          "meaning": "电话讲到一半就断线了。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 92
+        },
+        {
+          "id": "b1-civic-053",
+          "word": "Anbieter",
+          "zh": "服务商",
+          "example": "Der Anbieter schickt mir eine neue Karte.",
+          "meaning": "服务商会寄一张新卡给我。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 18
+        },
+        {
+          "id": "b1-civic-054",
+          "word": "Vorwahl",
+          "zh": "电话区号",
+          "example": "Die Vorwahl für Berlin ist null drei null.",
+          "meaning": "柏林的电话区号是零三零。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 95
+        },
+        {
+          "id": "b1-civic-055",
+          "word": "Hörer",
+          "zh": "电话听筒",
+          "example": "Der Hörer lag neben dem Telefon.",
+          "meaning": "听筒放在电话机旁边。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 51
+        },
+        {
+          "id": "b1-civic-056",
+          "word": "Ansage",
+          "zh": "自动语音提示",
+          "example": "Die Ansage nennt die aktuellen Öffnungszeiten.",
+          "meaning": "自动语音提示播报了目前的开放时间。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 18
+        },
+        {
+          "id": "b1-civic-057",
+          "word": "Telefonzentrale",
+          "zh": "电话总机",
+          "example": "Die Telefonzentrale verbindet mich mit der richtigen Abteilung.",
+          "meaning": "总机帮我转到负责的部门。",
+          "article": "die",
+          "source": "gn",
+          "page": 87080
+        },
+        {
+          "id": "b1-civic-058",
+          "word": "Störung",
+          "zh": "通信故障",
+          "example": "Die Störung betrifft das ganze Viertel.",
+          "meaning": "整个街区的通信都受到这次故障的影响。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 84
+        },
+        {
+          "id": "b1-civic-059",
+          "word": "Kommunikation",
+          "zh": "沟通交流",
+          "example": "Die Kommunikation mit der Stadt läuft jetzt über eine App.",
+          "meaning": "现在可以通过一个应用程序与市政府沟通。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 56
+        },
+        {
+          "id": "b1-civic-060",
+          "word": "SIM-Karte",
+          "zh": "手机卡",
+          "example": "Die SIM-Karte ist schon freigeschaltet.",
+          "meaning": "这张手机卡已经激活了。",
+          "article": "die",
+          "source": "gn",
+          "page": 73811
+        }
+      ]
+    },
+    {
+      "title": "网上办事与文件",
+      "words": [
+        {
+          "id": "b1-civic-061",
+          "word": "Internetseite",
+          "zh": "网页",
+          "example": "Die Internetseite der Stadt gibt es auch auf Englisch.",
+          "meaning": "市政府网站也有英文版。",
+          "article": "die",
+          "source": "gn",
+          "page": 41418
+        },
+        {
+          "id": "b1-civic-062",
+          "word": "Klick",
+          "zh": "单击",
+          "example": "Ein Klick auf das Symbol öffnet das Formular.",
+          "meaning": "单击图标就能打开表格。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 55
+        },
+        {
+          "id": "b1-civic-063",
+          "word": "Datei",
+          "zh": "电子文件",
+          "example": "Die Datei ist zum Hochladen zu groß.",
+          "meaning": "这个文件太大，没法上传。",
+          "article": "die",
+          "source": "goethe-a2",
+          "page": 12
+        },
+        {
+          "id": "b1-civic-064",
+          "word": "Rechner",
+          "zh": "电脑",
+          "example": "Der Rechner am Eingang steht allen Besuchern zur Verfügung.",
+          "meaning": "入口处的电脑对所有访客开放。",
+          "article": "der",
+          "source": "goethe-b1",
+          "page": 73
+        },
+        {
+          "id": "b1-civic-065",
+          "word": "Forum",
+          "zh": "网络论坛",
+          "example": "Das Forum bietet Tipps für neue Einwohner.",
+          "meaning": "论坛里有给新居民的实用建议。",
+          "article": "das",
+          "source": "goethe-b1",
+          "page": 41
+        },
+        {
+          "id": "b1-civic-066",
+          "word": "Festplatte",
+          "zh": "硬盘",
+          "example": "Die Festplatte hat noch genug Platz für die Fotos.",
+          "meaning": "硬盘还有足够的空间存放照片。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 40
+        },
+        {
+          "id": "b1-civic-067",
+          "word": "Zeile",
+          "zh": "行",
+          "example": "Die letzte Zeile ist auf dem Handy kaum lesbar.",
+          "meaning": "手机上几乎看不清最后一行。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 100
+        },
+        {
+          "id": "b1-civic-068",
+          "word": "Sicherheit",
+          "zh": "安全性",
+          "example": "Die Sicherheit der persönlichen Daten ist uns wichtig.",
+          "meaning": "我们重视个人数据的安全。",
+          "article": "die",
+          "source": "goethe-b1",
+          "page": 80
+        },
+        {
+          "id": "b1-civic-069",
+          "word": "Internetzugang",
+          "zh": "网络连接服务",
+          "example": "Der Internetzugang in der Bibliothek ist kostenlos.",
+          "meaning": "在图书馆上网免费。",
+          "article": "der",
+          "source": "gn",
+          "page": 41429
+        },
+        {
+          "id": "b1-civic-070",
+          "word": "Programm",
+          "zh": "程序",
+          "example": "Das Programm speichert meine Eingaben automatisch.",
+          "meaning": "程序会自动保存我填写的内容。",
+          "article": "das",
+          "source": "goethe-a2",
+          "page": 23
+        }
+      ]
+    }
+  ]
+}

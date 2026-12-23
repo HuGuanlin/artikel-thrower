@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070808">
+<title>Artikel thrower</title>
+<style>@@STYLE@@</style>
+<!-- Bundled three.js and GLTFLoader
+@@LICENSE@@
+-->
+</head>
+<body>
+<main>
+  <header>
+    <h1>Artikel thrower</h1>
+    <nav aria-label="切换预览">
+      <button id="throw-view" aria-controls="throw" aria-pressed="true" disabled>试投</button>
+      <button id="closet-view" aria-controls="closet" aria-pressed="false" disabled>我的形象</button>
+    </nav>
+  </header>
+  <p id="status" role="status">正在准备模型…</p>
+  <section id="throw" aria-label="第一人称投掷" hidden>
+    <div id="field">
+      <img width="1000" height="666" src="data:image/png;base64,@@BACKGROUND@@" alt="草地前从左到右摆着绿色、红色、黄色三只垃圾桶" draggable="false">
+    </div>
+    <div class="foot">
+      <span class="instruction">点选垃圾桶，投出纸团</span>
+      <div class="aim" role="group" aria-label="按数字键或点按投掷">
+        <button data-bin="0" aria-label="投向左边绿桶" aria-keyshortcuts="1"><kbd>1</kbd>左</button>
+        <button data-bin="1" aria-label="投向中间红桶" aria-keyshortcuts="2"><kbd>2</kbd>中</button>
+        <button data-bin="2" aria-label="投向右边黄桶" aria-keyshortcuts="3"><kbd>3</kbd>右</button>
+      </div>
+    </div>
+    <span id="feedback" aria-live="polite" class="sr"></span>
+  </section>
+  <section id="closet" aria-label="我的形象" hidden>
+    <div id="studio">
+      <div id="model" role="img" aria-label="全身模型，可左右拖动旋转"></div>
+      <div class="rotate">
+        <button id="left" aria-label="向左转" aria-keyshortcuts="ArrowLeft"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        左右拖动旋转
+        <button id="right" aria-label="向右转" aria-keyshortcuts="ArrowRight"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        <button id="zoom" aria-controls="model">近景</button>
+      </div>
+    </div>
+    <div id="controls">
+      <div class="row" id="head-reference" hidden>
+        <h2>头像</h2>
+        <button id="head-preview" aria-haspopup="dialog" aria-controls="head-full" aria-label="放大头像正面与侧面原图">
+          <canvas role="img" aria-label="头像正面和侧面"></canvas>
+          <span>正面与侧面<small>点按放大</small></span>
+        </button>
+        <dialog id="head-full" aria-label="头像原图">
+          <button aria-label="收起头像原图"><canvas role="img" aria-label="头像正面和侧面"></canvas>点按收起</button>
+        </dialog>
+      </div>
+      <div class="row"><h2>配色</h2><div data-opt="top" role="group" aria-label="选择条纹衫配色"></div></div>
+      <div class="actions">
+        <button id="apply">穿这套去试投 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+        <small id="save-note" role="status"></small>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="application/octet-stream" id="hand-data">@@HAND@@</script>
+<script type="application/octet-stream" id="second-data">@@SECOND@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

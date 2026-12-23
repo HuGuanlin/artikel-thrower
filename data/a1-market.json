@@ -1,0 +1,92 @@
+[
+  {
+    "title": "水果摊",
+    "words": [
+      {"id":"a1-market-001","word":"Obst","article":"das","zh":"水果","example":"Das Obst ist heute günstig.","meaning":"今天水果很便宜。","source":"gn","page":62560},
+      {"id":"a1-market-002","word":"Banane","article":"die","zh":"香蕉","example":"Die Banane ist noch grün.","meaning":"这根香蕉还是青的。","source":"gn","page":8776},
+      {"id":"a1-market-003","word":"Pfirsich","article":"der","zh":"桃子","example":"Der Pfirsich ist weich.","meaning":"这个桃子很软。","source":"gn","page":65930},
+      {"id":"a1-market-004","word":"Birne","article":"die","zh":"梨","example":"Die Birne kostet einen Euro.","meaning":"这个梨一欧元。","source":"gn","page":12173},
+      {"id":"a1-market-005","word":"Apfelmus","article":"das","zh":"苹果泥","example":"Das Apfelmus ist im Glas.","meaning":"苹果泥装在玻璃罐里。","source":"gn","page":5074},
+      {"id":"a1-market-006","word":"Erdbeere","article":"die","zh":"草莓","example":"Die Erdbeere ist schön rot.","meaning":"这颗草莓红得真好看。","source":"gn","page":23231},
+      {"id":"a1-market-007","word":"Obstsalat","article":"der","zh":"水果沙拉","example":"Der Obstsalat ist frisch.","meaning":"水果沙拉很新鲜。","source":"gn","page":62593},
+      {"id":"a1-market-008","word":"Stück","article":"das","zh":"一块","example":"Das Stück Melone ist für dich.","meaning":"这块瓜是给你的。","source":"gn","page":85053},
+      {"id":"a1-market-009","word":"Apfelsaft","article":"der","zh":"苹果汁","example":"Der Apfelsaft schmeckt gut.","meaning":"苹果汁很好喝。","source":"gn","page":5078},
+      {"id":"a1-market-010","word":"Kirsche","article":"die","zh":"樱桃","example":"Die Kirsche ist sauer.","meaning":"这颗樱桃很酸。","source":"gn","page":45564}
+    ]
+  },
+  {
+    "title": "挑选蔬菜",
+    "words": [
+      {"id":"a1-market-011","word":"Gurke","article":"die","zh":"黄瓜","example":"Die Gurke ist lang und dünn.","meaning":"这根黄瓜又长又细。","source":"gn","page":34921},
+      {"id":"a1-market-012","word":"Kürbis","article":"der","zh":"南瓜","example":"Der Kürbis ist sehr schwer.","meaning":"这个南瓜很重。","source":"gn","page":50096},
+      {"id":"a1-market-013","word":"Netz","article":"das","zh":"网袋","example":"Das Netz ist voll mit Kartoffeln.","meaning":"网袋里装满了土豆。","source":"gn","page":60806},
+      {"id":"a1-market-014","word":"Karotte","article":"die","zh":"胡萝卜","example":"Die Karotte ist orange.","meaning":"这根胡萝卜是橙色的。","source":"gn","page":44082},
+      {"id":"a1-market-015","word":"Spinat","article":"der","zh":"菠菜","example":"Der Spinat ist frisch.","meaning":"菠菜很新鲜。","source":"gn","page":81851},
+      {"id":"a1-market-016","word":"Brokkoli","article":"der","zh":"西兰花","example":"Der Brokkoli ist im Angebot.","meaning":"西兰花在打折。","source":"gn","page":14042},
+      {"id":"a1-market-017","word":"Radieschen","article":"das","zh":"樱桃萝卜","example":"Das Radieschen ist innen weiß.","meaning":"这个樱桃萝卜里面是白色的。","source":"gn","page":69881},
+      {"id":"a1-market-018","word":"Erbse","article":"die","zh":"豌豆","example":"Die Erbse ist klein und rund.","meaning":"这颗豌豆又小又圆。","source":"gn","page":23189},
+      {"id":"a1-market-019","word":"Knoblauch","article":"der","zh":"大蒜","example":"Der Knoblauch riecht stark.","meaning":"大蒜的气味很浓。","source":"gn","page":46341},
+      {"id":"a1-market-020","word":"Kilogramm","article":"das","zh":"千克","example":"Das Kilogramm kostet drei Euro.","meaning":"每千克卖三欧元。","source":"gn","page":45191}
+    ]
+  },
+  {
+    "title": "食品货架",
+    "words": [
+      {"id":"a1-market-021","word":"Müsli","article":"das","zh":"混合麦片","example":"Das Müsli ist ohne Zucker.","meaning":"这款混合麦片不含糖。","source":"gn","page":59482},
+      {"id":"a1-market-022","word":"Honig","article":"der","zh":"蜂蜜","example":"Der Honig steht neben der Marmelade.","meaning":"蜂蜜摆在果酱旁边。","source":"gn","page":39016},
+      {"id":"a1-market-023","word":"Wurst","article":"die","zh":"香肠","example":"Die Wurst ist sehr lang.","meaning":"这根香肠很长。","source":"gn","page":98266},
+      {"id":"a1-market-024","word":"Mehl","article":"das","zh":"面粉","example":"Das Mehl steht unten im Regal.","meaning":"面粉放在货架下层。","source":"gn","page":55828},
+      {"id":"a1-market-025","word":"Schinken","article":"der","zh":"火腿","example":"Der Schinken ist mir zu salzig.","meaning":"这火腿我吃着太咸了。","source":"gn","page":75754},
+      {"id":"a1-market-026","word":"Sahne","article":"die","zh":"奶油","example":"Die Sahne ist für den Kuchen.","meaning":"奶油是做蛋糕用的。","source":"gn","page":74021},
+      {"id":"a1-market-027","word":"Marmelade","article":"die","zh":"果酱","example":"Die Marmelade schmeckt nach Erdbeeren.","meaning":"果酱是草莓味的。","source":"gn","page":55015},
+      {"id":"a1-market-028","word":"Frischkäse","article":"der","zh":"鲜奶酪","example":"Der Frischkäse ist schön weich.","meaning":"鲜奶酪软软的。","source":"gn","page":28787},
+      {"id":"a1-market-029","word":"Öl","article":"das","zh":"食用油","example":"Das Öl ist für den Salat.","meaning":"这瓶油是拌沙拉用的。","source":"gn","page":102056},
+      {"id":"a1-market-030","word":"Fleisch","article":"das","zh":"肉","example":"Das Fleisch ist heute teuer.","meaning":"今天肉很贵。","source":"gn","page":27008}
+    ]
+  },
+  {
+    "title": "挑选饮品",
+    "words": [
+      {"id":"a1-market-031","word":"Mineralwasser","article":"das","zh":"矿泉水","example":"Das Mineralwasser ist still.","meaning":"这是不含气的矿泉水。","source":"gn","page":57055},
+      {"id":"a1-market-032","word":"Orangensaft","article":"der","zh":"橙汁","example":"Der Orangensaft steht im Kühlregal.","meaning":"橙汁在冷藏货架上。","source":"gn","page":63260},
+      {"id":"a1-market-033","word":"Limonade","article":"die","zh":"汽水","example":"Die Limonade ist zu süß.","meaning":"汽水太甜了。","source":"gn","page":52613},
+      {"id":"a1-market-034","word":"Eistee","article":"der","zh":"冰茶","example":"Der Eistee schmeckt nach Pfirsich.","meaning":"冰茶是桃子味的。","source":"gn","page":21999},
+      {"id":"a1-market-035","word":"Dose","article":"die","zh":"易拉罐","example":"Die Dose ist noch zu.","meaning":"易拉罐还没打开。","source":"gn","page":19433},
+      {"id":"a1-market-036","word":"Kaffeepulver","article":"das","zh":"咖啡粉","example":"Das Kaffeepulver riecht gut.","meaning":"咖啡粉闻起来很香。","source":"gn","page":43157},
+      {"id":"a1-market-037","word":"Kakao","article":"der","zh":"可可饮料","example":"Der Kakao ist für die Kinder.","meaning":"可可饮料是给孩子们的。","source":"gn","page":43269},
+      {"id":"a1-market-038","word":"Apfelschorle","article":"die","zh":"苹果汁汽水","example":"Die Apfelschorle ist schön kalt.","meaning":"这瓶苹果汁汽水冰冰凉凉的。","source":"gn","page":5088},
+      {"id":"a1-market-039","word":"Trinkwasser","article":"das","zh":"饮用水","example":"Das Trinkwasser kommt aus der Region.","meaning":"这种饮用水来自本地。","source":"gn","page":89410},
+      {"id":"a1-market-040","word":"Früchtetee","article":"der","zh":"水果茶","example":"Der Früchtetee ist auch kalt lecker.","meaning":"水果茶凉着喝也很好喝。","source":"gn","page":28978}
+    ]
+  },
+  {
+    "title": "购物与包装",
+    "words": [
+      {"id":"a1-market-041","word":"Supermarkt","article":"der","zh":"超市","example":"Der Supermarkt ist gleich hier.","meaning":"超市就在这儿。","source":"gn","page":85355},
+      {"id":"a1-market-042","word":"Einkaufsliste","article":"die","zh":"购物清单","example":"Die Einkaufsliste ist sehr lang.","meaning":"购物清单很长。","source":"gn","page":21434},
+      {"id":"a1-market-043","word":"Geschäft","article":"das","zh":"商店","example":"Das Geschäft ist noch offen.","meaning":"商店还开着。","source":"gn","page":32245},
+      {"id":"a1-market-044","word":"Einkaufswagen","article":"der","zh":"购物车","example":"Der Einkaufswagen steht am Eingang.","meaning":"购物车停在入口处。","source":"gn","page":21444},
+      {"id":"a1-market-045","word":"Packung","article":"die","zh":"一包","example":"Die Packung Nudeln kostet zwei Euro.","meaning":"这一包面条卖两欧元。","source":"gn","page":64037},
+      {"id":"a1-market-046","word":"Produkt","article":"das","zh":"商品","example":"Das Produkt ist neu.","meaning":"这是新商品。","source":"gn","page":68252},
+      {"id":"a1-market-047","word":"Verpackung","article":"die","zh":"包装","example":"Die Verpackung ist aus Papier.","meaning":"包装是纸做的。","source":"gn","page":92687},
+      {"id":"a1-market-048","word":"Karton","article":"der","zh":"纸箱","example":"Der Karton ist leer.","meaning":"纸箱是空的。","source":"gn","page":44207},
+      {"id":"a1-market-049","word":"Päckchen","article":"das","zh":"小包","example":"Das Päckchen Tee ist für dich.","meaning":"这小包茶叶是给你的。","source":"gn","page":69287},
+      {"id":"a1-market-050","word":"Einkaufstasche","article":"die","zh":"购物袋","example":"Die Einkaufstasche ist aus Stoff.","meaning":"这个购物袋是布做的。","source":"gn","page":21441}
+    ]
+  },
+  {
+    "title": "结账付款",
+    "words": [
+      {"id":"a1-market-051","word":"Preis","article":"der","zh":"价格","example":"Der Preis ist zu hoch.","meaning":"价格太高了。","source":"gn","page":67897},
+      {"id":"a1-market-052","word":"Münze","article":"die","zh":"硬币","example":"Die Münze liegt auf dem Boden.","meaning":"硬币在地上。","source":"gn","page":59450},
+      {"id":"a1-market-053","word":"Geld","article":"das","zh":"钱","example":"Das Geld reicht für zwei Brote.","meaning":"这些钱够买两个面包。","source":"gn","page":31176},
+      {"id":"a1-market-054","word":"Angebot","article":"das","zh":"优惠","example":"Das Angebot gilt nur heute.","meaning":"这个优惠仅限今天。","source":"gn","page":4230},
+      {"id":"a1-market-055","word":"Geldschein","article":"der","zh":"纸币","example":"Der Geldschein ist neu.","meaning":"这张纸币是新的。","source":"gn","page":31230},
+      {"id":"a1-market-056","word":"Kreditkarte","article":"die","zh":"信用卡","example":"Die Kreditkarte funktioniert nicht.","meaning":"信用卡用不了。","source":"gn","page":48269},
+      {"id":"a1-market-057","word":"Kleingeld","article":"das","zh":"零钱","example":"Das Kleingeld ist in der Tasche.","meaning":"零钱在包里。","source":"gn","page":45928},
+      {"id":"a1-market-058","word":"Rabatt","article":"der","zh":"折扣","example":"Der Rabatt beträgt zehn Prozent.","meaning":"可以打九折。","source":"gn","page":69787},
+      {"id":"a1-market-059","word":"Rechnung","article":"die","zh":"账单","example":"Die Rechnung stimmt nicht.","meaning":"这张账单不对。","source":"gn","page":70666},
+      {"id":"a1-market-060","word":"Wechselgeld","article":"das","zh":"找零","example":"Das Wechselgeld liegt neben der Kasse.","meaning":"找回的零钱放在收银台旁。","source":"gn","page":95624}
+    ]
+  }
+]

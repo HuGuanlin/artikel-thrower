@@ -1,0 +1,230 @@
+[
+  {
+    "id": "market-b2",
+    "scene": "market",
+    "name": "超市出口",
+    "level": "B2",
+    "title": "看懂价签",
+    "words": [
+      {"id":"unitprice","word":"Grundpreis","article":"der","zh":"单位价格","example":"Der Grundpreis pro Kilo erleichtert den Vergleich der beiden Packungen.","meaning":"每公斤的单价方便我们比较这两种包装。","source":"gn","page":34509},
+      {"id":"labeling","word":"Kennzeichnung","article":"die","zh":"标识","example":"Die Kennzeichnung auf der Rückseite verrät, woher die Eier stammen.","meaning":"背面的标识说明了鸡蛋的产地。","source":"gn","page":44853},
+      {"id":"special","word":"Sonderangebot","article":"das","zh":"特价优惠","example":"Das Sonderangebot gilt nur, solange der Vorrat reicht.","meaning":"这项特价优惠售完即止。","source":"gn","page":80687},
+      {"id":"discount","word":"Preisnachlass","article":"der","zh":"折扣","example":"Der Preisnachlass von zehn Prozent wird erst an der Kasse abgezogen.","meaning":"结账时才会扣掉那百分之十。","source":"gn","page":67922},
+      {"id":"shelflife","word":"Haltbarkeit","article":"die","zh":"保质期","example":"Die Haltbarkeit der Milch hängt auch von der Lagerung ab.","meaning":"牛奶的保质期也取决于储存方式。","source":"gn","page":35742},
+      {"id":"barcode","word":"Strichcode","article":"der","zh":"条形码","example":"Der Strichcode ist zerknittert und lässt sich nicht mehr scannen.","meaning":"条形码皱了，已经扫不出来了。","source":"gn","page":84613},
+      {"id":"seal","word":"Gütesiegel","article":"das","zh":"质量认证标志","example":"Das Gütesiegel auf der Packung steht für faire Arbeitsbedingungen.","meaning":"包装上的认证标志代表公平的劳动条件。","source":"gn","page":35215},
+      {"id":"origin","word":"Herkunft","article":"die","zh":"产地","example":"Die Herkunft des Honigs ist auf dem Etikett angegeben.","meaning":"蜂蜜的产地标在标签上。","source":"gn","page":37473},
+      {"id":"tag","word":"Preisschild","article":"das","zh":"价签","example":"Das Preisschild gehört zu der kleineren Packung im Regal darunter.","meaning":"这张价签对应的是下一层货架上的小包装。","source":"gn","page":67926},
+      {"id":"voucher","word":"Gutschein","article":"der","zh":"代金券","example":"Der Gutschein lässt sich erst ab einem Einkauf von zwanzig Euro einlösen.","meaning":"消费满二十欧元才能使用这张代金券。","source":"gn","page":34979}
+    ]
+  },
+  {
+    "id": "party-b2",
+    "scene": "party",
+    "name": "聚会",
+    "level": "B2",
+    "title": "派对寒暄",
+    "words": [
+      {"id":"occasion","word":"Anlass","article":"der","zh":"事由","example":"Der Anlass für die Feier ist der Abschied einer Kollegin.","meaning":"这次聚会是为了给一位同事送别。","source":"gn","page":4468},
+      {"id":"reunion","word":"Klassentreffen","article":"das","zh":"同学聚会","example":"Beim Klassentreffen erkannten wir unseren früheren Lehrer sofort an seiner Stimme.","meaning":"同学聚会上，我们一听声音就认出了当年的老师。","source":"gn","page":45756},
+      {"id":"salutation","word":"Anredeform","article":"die","zh":"称呼方式","example":"Ich war mir unsicher, welche Anredeform in dieser Runde üblich war.","meaning":"我拿不准这群人平时习惯怎么称呼彼此。","source":"gn","page":4589},
+      {"id":"compliment","word":"Kompliment","article":"das","zh":"赞美","example":"Das Kompliment über ihr Deutsch bringt sie zum Lächeln.","meaning":"听到别人夸她德语好，她笑了起来。","source":"gn","page":47059},
+      {"id":"eyecontact","word":"Blickkontakt","article":"der","zh":"目光接触","example":"Der Blickkontakt reißt ab, als jemand seinen Namen ruft.","meaning":"有人喊他的名字时，两人的目光移开了。","source":"gn","page":12580},
+      {"id":"remark","word":"Bemerkung","article":"die","zh":"评论","example":"Die Bemerkung war freundlich gemeint, kam aber anders an.","meaning":"那句话本是出于好意，听起来却变了味。","source":"gn","page":10254},
+      {"id":"silence","word":"Schweigen","article":"das","zh":"沉默","example":"Das Schweigen dauert nur kurz, bis jemand das Thema wechselt.","meaning":"短暂的沉默后，有人换了个话题。","source":"gn","page":77777},
+      {"id":"mixup","word":"Missverständnis","article":"das","zh":"误会","example":"Das Missverständnis klärt sich auf, als beide über den Witz lachen.","meaning":"两人都被那个笑话逗乐了，误会也随之消除。","source":"gn","page":57279},
+      {"id":"toast","word":"Trinkspruch","article":"der","zh":"祝酒词","example":"Der Trinkspruch des Gastgebers bringt alle zum Lachen.","meaning":"主人的祝酒词把大家都逗笑了。","source":"gn","page":89409},
+      {"id":"meeting","word":"Bekanntschaft","article":"die","zh":"相识","example":"Die Bekanntschaft mit meiner heutigen Nachbarin begann auf genau dieser Terrasse.","meaning":"我和现在的邻居就是在这个露台上认识的。","source":"gn","page":10129}
+    ]
+  },
+  {
+    "id": "restaurant-b2",
+    "scene": "restaurant",
+    "name": "餐馆",
+    "level": "B2",
+    "title": "点餐忌口",
+    "words": [
+      {"id":"tip","word":"Empfehlung","article":"die","zh":"推荐","example":"Die Empfehlung der Kellnerin klingt gut, aber ich vertrage keine Nüsse.","meaning":"服务员的推荐听起来不错，可我吃不了坚果。","source":"gn","page":22468},
+      {"id":"setmenu","word":"Menü","article":"das","zh":"套餐","example":"Das Menü umfasst drei Speisen und ein Getränk nach Wahl.","meaning":"套餐包括三道菜和一杯自选饮料。","source":"gn","page":56225},
+      {"id":"notice","word":"Hinweis","article":"der","zh":"提示","example":"Der Hinweis auf der Karte erklärt die Symbole neben den Gerichten.","meaning":"菜单上的提示解释了菜名旁的符号。","source":"gn","page":38121},
+      {"id":"intolerance","word":"Unverträglichkeit","article":"die","zh":"食物不耐受","example":"Die Unverträglichkeit gegen Milchzucker schränkt meine Auswahl ein.","meaning":"乳糖不耐受让我能选的菜变少了。","source":"gn","page":91317},
+      {"id":"ingredient","word":"Zutat","article":"die","zh":"食材","example":"Die Zutat lässt sich durch gemahlene Sonnenblumenkerne ersetzen.","meaning":"这种食材可以用磨碎的葵花籽代替。","source":"gn","page":100519},
+      {"id":"surcharge","word":"Aufpreis","article":"der","zh":"附加费","example":"Der Aufpreis für die vegane Variante beträgt zwei Euro.","meaning":"换成纯素版本需另加两欧元。","source":"gn","page":6677},
+      {"id":"setting","word":"Gedeck","article":"das","zh":"一套餐具","example":"Das Gedeck am freien Platz wird gleich abgeräumt.","meaning":"空位上的那套餐具马上会被收走。","source":"gn","page":30562},
+      {"id":"side","word":"Beilage","article":"die","zh":"配菜","example":"Die Beilage lässt sich ohne Aufpreis wechseln.","meaning":"配菜可以免费更换。","source":"gn","page":10032},
+      {"id":"maincourse","word":"Hauptgericht","article":"das","zh":"主菜","example":"Das Hauptgericht wird auf Wunsch ohne Soße serviert.","meaning":"主菜可以按要求不浇酱汁。","source":"gn","page":36420},
+      {"id":"flavor","word":"Geschmack","article":"der","zh":"味道","example":"Der Geschmack der Pilze kommt ohne Sahne besser zur Geltung.","meaning":"不加奶油更能突出蘑菇的味道。","source":"gn","page":32180}
+    ]
+  },
+  {
+    "id": "office-b2",
+    "scene": "office",
+    "name": "办公室",
+    "level": "B2",
+    "title": "项目例会",
+    "words": [
+      {"id":"agenda","word":"Tagesordnung","article":"die","zh":"议程","example":"Die Tagesordnung sieht für die Diskussion nur zehn Minuten vor.","meaning":"议程只留了十分钟讨论。","source":"gn","page":86204},
+      {"id":"draft","word":"Entwurf","article":"der","zh":"草案","example":"Der Entwurf enthält bereits die Änderungen aus der letzten Sitzung.","meaning":"草案已纳入上次会议提出的修改。","source":"gn","page":23004},
+      {"id":"proposal","word":"Vorhaben","article":"das","zh":"计划","example":"Das Vorhaben lässt sich nur mit zusätzlichem Personal umsetzen.","meaning":"只有增派人手才能落实这项计划。","source":"gn","page":94054},
+      {"id":"effort","word":"Aufwand","article":"der","zh":"工作量","example":"Der Aufwand für die Umstellung ist größer als erwartet.","meaning":"这次调整的工作量比预期更大。","source":"gn","page":6770},
+      {"id":"response","word":"Rückmeldung","article":"die","zh":"反馈","example":"Die Rückmeldung der Kundin steht noch aus.","meaning":"客户还没给出反馈。","source":"gn","page":73685},
+      {"id":"schedule","word":"Zeitplan","article":"der","zh":"进度表","example":"Der Zeitplan gerät durcheinander, wenn sich die Lieferung verzögert.","meaning":"交货一旦推迟，进度安排就会被打乱。","source":"gn","page":99286},
+      {"id":"budget","word":"Budget","article":"das","zh":"预算","example":"Das Budget reicht gerade noch für einen zweiten Versuch.","meaning":"预算刚好够再试一次。","source":"gn","page":14474},
+      {"id":"deadline","word":"Frist","article":"die","zh":"期限","example":"Die Frist für die Abgabe wurde um eine Woche verlängert.","meaning":"提交期限延长了一周。","source":"gn","page":28809},
+      {"id":"decision","word":"Beschluss","article":"der","zh":"决议","example":"Der Beschluss tritt erst im nächsten Quartal in Kraft.","meaning":"这项决议要到下个季度才生效。","source":"gn","page":10751},
+      {"id":"minutes","word":"Protokoll","article":"das","zh":"会议记录","example":"Das Protokoll hält fest, wer welche Aufgabe übernimmt.","meaning":"会议记录写明了各项任务由谁负责。","source":"gn","page":68602}
+    ]
+  },
+  {
+    "id": "metro-c1",
+    "scene": "metro",
+    "name": "地铁站",
+    "level": "C1",
+    "title": "线路中断",
+    "words": [
+      {"id":"disruption","word":"Betriebsstörung","article":"die","zh":"运营故障","example":"Die Betriebsstörung legt ausgerechnet zur Hauptverkehrszeit zwei Linien lahm.","meaning":"偏偏在交通高峰期，这次运营故障让两条线路陷入瘫痪。","source":"gn","page":11061},
+      {"id":"signalbox","word":"Stellwerk","article":"das","zh":"信号楼","example":"Das Stellwerk steuert sämtliche Weichen an diesem Knotenpunkt.","meaning":"这座信号楼控制着该枢纽的所有道岔。","source":"gn","page":83606},
+      {"id":"bottleneck","word":"Engpass","article":"der","zh":"瓶颈","example":"Der Engpass entsteht dort, wo sich beide Linien ein Gleis teilen.","meaning":"两条线路共用一条轨道的地段形成了瓶颈。","source":"gn","page":22705},
+      {"id":"announcement","word":"Warnmeldung","article":"die","zh":"警示通报","example":"Die Warnmeldung über den Stromausfall erreichte die Fahrgäste erst nach der Räumung des Bahnhofs.","meaning":"车站疏散完毕后，乘客才收到停电警示。","source":"gn","page":95234},
+      {"id":"railbed","word":"Gleisbett","article":"das","zh":"道床","example":"Das Gleisbett muss nach dem Wassereinbruch stellenweise erneuert werden.","meaning":"进水后，部分道床需要重新铺设。","source":"gn","page":33149},
+      {"id":"closure","word":"Sperrung","article":"die","zh":"封闭措施","example":"Die Sperrung betrifft lediglich den Abschnitt zwischen den beiden Umsteigebahnhöfen.","meaning":"封闭措施仅涉及两座换乘站之间的区段。","source":"gn","page":81429},
+      {"id":"shuttle","word":"Pendelverkehr","article":"der","zh":"区间接驳","example":"Der Pendelverkehr beschränkt sich vorerst auf die Strecke bis zum Messegelände.","meaning":"目前接驳车只在通往会展中心的这段线路上往返。","source":"gn","page":65272},
+      {"id":"detour","word":"Umleitung","article":"die","zh":"绕行路线","example":"Die Umleitung verlängert die Fahrt um eine knappe Viertelstunde.","meaning":"绕行使车程增加了将近一刻钟。","source":"gn","page":90524},
+      {"id":"crowd","word":"Gedränge","article":"das","zh":"拥挤的人群","example":"Das Gedränge vor der Rolltreppe löst sich nur allmählich auf.","meaning":"自动扶梯前拥挤的人群慢慢才散去。","source":"gn","page":30590},
+      {"id":"connection","word":"Anschlusszug","article":"der","zh":"接续列车","example":"Ob der letzte Anschlusszug die verspätete U-Bahn abwarten würde, blieb lange unklar.","meaning":"末班接续列车是否会等候晚点的地铁，迟迟没有定论。","source":"gn","page":4630}
+    ]
+  },
+  {
+    "id": "airport-c1",
+    "scene": "airport",
+    "name": "机场",
+    "level": "C1",
+    "title": "航班改签",
+    "words": [
+      {"id":"storm","word":"Sturmtief","article":"das","zh":"风暴低压系统","example":"Ein heranziehendes Sturmtief zwang mehrere Maschinen, auf andere Flughäfen auszuweichen.","meaning":"逼近的风暴低压系统迫使多架飞机备降其他机场。","source":"gn","page":84962},
+      {"id":"airspace","word":"Luftraum","article":"der","zh":"空域","example":"Der Luftraum über der Küste bleibt bis auf Weiteres gesperrt.","meaning":"沿海上空的空域将继续关闭，直至另行通知。","source":"gn","page":53334},
+      {"id":"apron","word":"Rollfeld","article":"das","zh":"机场地面滑行区","example":"Das Rollfeld steht nach dem Starkregen stellenweise unter Wasser.","meaning":"暴雨过后，机场地面滑行区有几处积水。","source":"gn","page":72850},
+      {"id":"processing","word":"Abfertigung","article":"die","zh":"乘机手续办理","example":"Die Abfertigung der Reisenden gerät ins Stocken, weil das System ausfällt.","meaning":"系统故障，旅客办理乘机手续的进度受阻。","source":"gn","page":784},
+      {"id":"cancellation","word":"Annullierung","article":"die","zh":"取消","example":"Die Annullierung des Abendflugs trifft vor allem Reisende mit knappen Umsteigezeiten.","meaning":"晚间航班被取消，受影响最大的就是转机时间紧的旅客。","source":"gn","page":4546},
+      {"id":"onward","word":"Weiterflug","article":"der","zh":"后续航班","example":"Der Weiterflug lässt sich auf den nächsten Morgen verschieben.","meaning":"后续航班可以改到次日早晨。","source":"gn","page":96119},
+      {"id":"rebooking","word":"Umbuchung","article":"die","zh":"改签","example":"Die Umbuchung scheitert zunächst daran, dass kein Sitzplatz mehr frei ist.","meaning":"起初因为没有空位，改签没能办成。","source":"gn","page":90461},
+      {"id":"entitlement","word":"Anrecht","article":"das","zh":"应享权益","example":"Das Anrecht auf Zugang zur Lounge ist in diesem Tarif ausdrücklich erwähnt.","meaning":"这档票价的条款明确提到可使用贵宾休息室。","source":"gn","page":4586},
+      {"id":"waiver","word":"Verzicht","article":"der","zh":"放弃","example":"Der Verzicht auf einen Direktflug kommt für die Familie kaum infrage.","meaning":"这家人几乎不考虑放弃直飞。","source":"gn","page":93141},
+      {"id":"item","word":"Gepäckstück","article":"das","zh":"单件行李","example":"Das Gepäckstück muss nach der Umbuchung neu gekennzeichnet werden.","meaning":"改签后，这件行李需要重新贴上标签。","source":"gn","page":31707}
+    ]
+  },
+  {
+    "id": "park-c1",
+    "scene": "park",
+    "name": "公园",
+    "level": "C1",
+    "title": "栖息地保护",
+    "words": [
+      {"id":"habitat","word":"Lebensraum","article":"der","zh":"栖息地","example":"Der Lebensraum der Amphibien schrumpft, seit der Teich im Sommer öfter austrocknet.","meaning":"自从池塘在夏季频繁干涸，两栖动物的栖息地就不断缩小。","source":"gn","page":51312},
+      {"id":"waters","word":"Gewässer","article":"das","zh":"水域","example":"Das Gewässer am Parkrand ist für zahlreiche Insekten unentbehrlich.","meaning":"公园边缘的那片水域对许多昆虫都不可或缺。","source":"gn","page":32720},
+      {"id":"diversity","word":"Artenvielfalt","article":"die","zh":"物种多样性","example":"Die Artenvielfalt nimmt zu, seit die Wiesen seltener gemäht werden.","meaning":"草地修剪次数减少后，物种多样性有所提高。","source":"gn","page":5877},
+      {"id":"grove","word":"Baumbestand","article":"der","zh":"林木","example":"Der Baumbestand entlang des Weges setzt sich überwiegend aus alten Linden zusammen.","meaning":"沿路的树木以老椴树为主。","source":"gn","page":9458},
+      {"id":"undergrowth","word":"Unterholz","article":"das","zh":"林下灌木","example":"Das Unterholz bietet bodenbrütenden Vögeln Schutz vor neugierigen Blicken.","meaning":"林下灌木为在地面筑巢的鸟类挡住了好奇的目光。","source":"gn","page":91096},
+      {"id":"nestsite","word":"Nistplatz","article":"der","zh":"筑巢点","example":"Der Nistplatz in der Astgabel ist vom Weg aus kaum zu erkennen.","meaning":"从小路上几乎看不见树杈间的筑巢点。","source":"gn","page":61487},
+      {"id":"breeding","word":"Brutzeit","article":"die","zh":"繁殖期","example":"Die Brutzeit fällt mit dem größten Besucherandrang im Park zusammen.","meaning":"鸟类的繁殖期恰逢公园客流高峰。","source":"gn","page":14259},
+      {"id":"decline","word":"Rückgang","article":"der","zh":"减少","example":"Der Rückgang der Insekten wirkt sich unmittelbar auf die Vogelwelt aus.","meaning":"昆虫数量减少直接影响到鸟类。","source":"gn","page":73664},
+      {"id":"foodchain","word":"Nahrungskette","article":"die","zh":"食物链","example":"Die Nahrungskette gerät aus dem Gleichgewicht, wenn eine Schlüsselart verschwindet.","meaning":"关键物种一旦消失，食物链就会失去平衡。","source":"gn","page":59937},
+      {"id":"ecosystem","word":"Ökosystem","article":"das","zh":"生态系统","example":"Das Ökosystem erholt sich nur langsam von der langen Trockenperiode.","meaning":"经历长期干旱后，这里的生态系统恢复得很慢。","source":"gn","page":102051}
+    ]
+  },
+  {
+    "id": "hotel-c1",
+    "scene": "hotel",
+    "name": "酒店",
+    "level": "C1",
+    "title": "入住投诉",
+    "words": [
+      {"id":"concern","word":"Anliegen","article":"das","zh":"诉求","example":"Das Anliegen des Gastes wird umgehend an die Hotelleitung weitergeleitet.","meaning":"客人的诉求被立即转交酒店管理层。","source":"gn","page":4487},
+      {"id":"condition","word":"Ist-Zustand","article":"der","zh":"实际状况","example":"Um den Ist-Zustand des Zimmers zu dokumentieren, fotografierte sie die feuchten Wände.","meaning":"为了记录客房的实际状况，她拍下了受潮的墙面。","source":"gn","page":41869},
+      {"id":"disturbance","word":"Ärgernis","article":"das","zh":"烦心事","example":"Das Ärgernis ließe sich mit einer einfachen Reparatur beheben.","meaning":"只要做个简单的维修就能解决这桩烦心事。","source":"gn","page":101922},
+      {"id":"quiet","word":"Nachtruhe","article":"die","zh":"夜间安宁","example":"Die Nachtruhe wird durch die nächtlichen Lieferungen erheblich gestört.","meaning":"深夜送货严重打扰了住客休息。","source":"gn","page":59789},
+      {"id":"vacancy","word":"Verfügbarkeit","article":"die","zh":"可订情况","example":"Die Verfügbarkeit ruhiger Zimmer hängt von der Auslastung des Hotels ab.","meaning":"能否订到安静的房间取决于酒店的入住率。","source":"gn","page":92247},
+      {"id":"relocation","word":"Unterbringung","article":"die","zh":"住宿安排","example":"Die Unterbringung im Nachbarhotel kommt nur vorübergehend infrage.","meaning":"安排到隔壁酒店住宿只能作为临时办法。","source":"gn","page":91041},
+      {"id":"redress","word":"Ausgleich","article":"der","zh":"补偿","example":"Der Ausgleich für die erste Nacht besteht in einem kostenlosen Abendessen.","meaning":"酒店提供一顿免费晚餐，作为对第一晚的补偿。","source":"gn","page":7034},
+      {"id":"concession","word":"Zugeständnis","article":"das","zh":"让步","example":"Das Zugeständnis der Hotelleitung bewegt das Paar dazu, doch zu bleiben.","meaning":"酒店管理层作出让步后，这对伴侣决定还是留下。","source":"gn","page":100302},
+      {"id":"extra","word":"Zuschlag","article":"der","zh":"附加费用","example":"Den bei der Buchung nicht ausgewiesenen Zuschlag für die Endreinigung strich das Hotel nach meiner Beschwerde.","meaning":"我投诉后，酒店取消了预订时未列明的退房清洁附加费。","source":"gn","page":100484},
+      {"id":"nuisance","word":"Unannehmlichkeit","article":"die","zh":"不便","example":"Die Unannehmlichkeit wäre den Gästen mit einem rechtzeitigen Hinweis erspart geblieben.","meaning":"要是及时告知，住客本可免受这番不便。","source":"gn","page":90656}
+    ]
+  },
+  {
+    "id": "park-c2",
+    "scene": "park",
+    "name": "公园",
+    "level": "C2",
+    "title": "改造听证",
+    "words": [
+      {"id":"initiative","word":"Vorstoß","article":"der","zh":"倡议","example":"Der Vorstoß der Stadt, den Park zu bebauen, stößt auf erbitterten Widerstand.","meaning":"市政府提议在公园内兴建楼宇，遭到强烈反对。","source":"gn","page":94256},
+      {"id":"recreation","word":"Naherholungsgebiet","article":"das","zh":"近郊休闲区","example":"Das Naherholungsgebiet droht durch die neue Zufahrt in zwei Teile zu zerfallen.","meaning":"新建的通道恐怕会把这片近郊休闲区一分为二。","source":"gn","page":59918},
+      {"id":"plan","word":"Bebauungsplan","article":"der","zh":"建设规划","example":"Der Bebauungsplan weist ausgerechnet die Streuobstwiese als Bauland aus.","meaning":"建设规划偏偏把那片零星种着果树的草地划作了建设用地。","source":"gn","page":9683},
+      {"id":"report","word":"Gutachten","article":"das","zh":"专家评估报告","example":"Das Gutachten stellt die Tragfähigkeit der bisherigen Prognosen infrage.","meaning":"专家评估报告对先前预测的可靠性提出了质疑。","source":"gn","page":34955},
+      {"id":"proportion","word":"Verhältnismäßigkeit","article":"die","zh":"适度性","example":"Die Verhältnismäßigkeit des Eingriffs wird selbst im Stadtrat bezweifelt.","meaning":"就连市议会内部也有人质疑这项干预是否过当。","source":"gn","page":92352},
+      {"id":"landscape","word":"Landschaftsbild","article":"das","zh":"景观风貌","example":"Das Landschaftsbild würde durch die geplante Hochstraße nachhaltig beeinträchtigt.","meaning":"拟建的高架道路将对景观风貌造成长期损害。","source":"gn","page":50655},
+      {"id":"weighing","word":"Abwägung","article":"die","zh":"权衡","example":"Die Abwägung zwischen Wohnraumbedarf und Naturschutz erweist sich als heikel.","meaning":"如何权衡住房需求与自然保护成了一道棘手的难题。","source":"gn","page":1427},
+      {"id":"constraint","word":"Auflage","article":"die","zh":"附加条件","example":"Die Auflage zum Erhalt der alten Eichen verteuert das Bauvorhaben erheblich.","meaning":"保留老橡树这一附加条件使工程成本大幅上升。","source":"gn","page":6634},
+      {"id":"welfare","word":"Gemeinwohl","article":"das","zh":"公共福祉","example":"Das Gemeinwohl wird von beiden Seiten ins Feld geführt.","meaning":"双方都以公共福祉为由支持自己的立场。","source":"gn","page":31386},
+      {"id":"referendum","word":"Bürgerentscheid","article":"der","zh":"地方公投","example":"Der Bürgerentscheid soll den seit Jahren schwelenden Streit beilegen.","meaning":"这场地方公投旨在平息持续多年的争议。","source":"gn","page":15269}
+    ]
+  },
+  {
+    "id": "office-c2",
+    "scene": "office",
+    "name": "办公室",
+    "level": "C2",
+    "title": "议案表决",
+    "words": [
+      {"id":"disagreement","word":"Dissens","article":"der","zh":"意见分歧","example":"Der Dissens über das Verfahren überschattet die inhaltliche Debatte.","meaning":"围绕程序的分歧盖过了对实质内容的讨论。","source":"gn","page":18889},
+      {"id":"scope","word":"Tragweite","article":"die","zh":"深远影响","example":"Die Tragweite des Antrags erschließt sich erst bei näherer Lektüre.","meaning":"细读之后，才能看出这份提案影响有多深远。","source":"gn","page":88802},
+      {"id":"wording","word":"Wortlaut","article":"der","zh":"原文措辞","example":"Der Wortlaut lässt offen, wem die letzte Entscheidung obliegt.","meaning":"原文并没有说清最终决定权归谁。","source":"gn","page":98090},
+      {"id":"accord","word":"Einvernehmen","article":"das","zh":"共识","example":"Das Einvernehmen in dieser Frage erweist sich im Nachhinein als brüchig.","meaning":"事后看来，在这个问题上达成的共识并不牢固。","source":"gn","page":21636},
+      {"id":"bias","word":"Befangenheit","article":"die","zh":"偏私","example":"Die Befangenheit des Vorsitzenden steht seit Bekanntwerden seiner Beteiligung im Raum.","meaning":"主席的持股情况曝光后，外界开始质疑他能否公正行事。","source":"gn","page":9796},
+      {"id":"reservation","word":"Vorbehalt","article":"der","zh":"保留意见","example":"Der Vorbehalt der Belegschaft findet in der Neufassung kaum Niederschlag.","meaning":"新版文本几乎没有体现员工的保留意见。","source":"gn","page":93960},
+      {"id":"quorum","word":"Quorum","article":"das","zh":"法定人数","example":"Das Quorum wird erst mit dem Eintreffen der letzten Delegierten erreicht.","meaning":"直到最后几位代表到场，人数才达到规定门槛。","source":"gn","page":69737},
+      {"id":"abstention","word":"Enthaltung","article":"die","zh":"弃权","example":"Die Enthaltung der Sprecherin wird als stiller Protest gewertet.","meaning":"发言人的弃权被解读为无声的抗议。","source":"gn","page":22825},
+      {"id":"vote","word":"Votum","article":"das","zh":"表决结果","example":"Das Votum fällt entgegen allen Prognosen einstimmig aus.","meaning":"出乎所有人的预料，表决结果竟然全票一致。","source":"gn","page":94348},
+      {"id":"discretion","word":"Ermessensspielraum","article":"der","zh":"裁量空间","example":"Der Ermessensspielraum der Leitung bleibt trotz der neuen Vorgaben beträchtlich.","meaning":"尽管有了新规定，管理层仍有相当大的裁量空间。","source":"gn","page":23583}
+    ]
+  },
+  {
+    "id": "hotel-c2",
+    "scene": "hotel",
+    "name": "酒店",
+    "level": "C2",
+    "title": "预订条款",
+    "words": [
+      {"id":"clause","word":"Klausel","article":"die","zh":"合同条款","example":"Die Klausel zur vorzeitigen Abreise ist im Anhang versteckt.","meaning":"有关提前离店的条款藏在附件里。","source":"gn","page":45793},
+      {"id":"fee","word":"Entgelt","article":"das","zh":"使用费","example":"Das Entgelt für den Tagungsraum richtet sich nach der tatsächlichen Nutzungsdauer.","meaning":"会议室的使用费按实际使用时长计算。","source":"gn","page":22813},
+      {"id":"passage","word":"Passus","article":"der","zh":"条文段落","example":"Der Passus zur Reinigung lässt zwei Lesarten zu.","meaning":"有关清洁服务的那段条文有两种解读。","source":"gn","page":64952},
+      {"id":"binding","word":"Verbindlichkeit","article":"die","zh":"约束力","example":"Die Verbindlichkeit der mündlichen Zusage ist zwischen den Parteien umstritten.","meaning":"双方对口头承诺是否具有约束力存在争议。","source":"gn","page":92011},
+      {"id":"usage","word":"Nutzungsrecht","article":"das","zh":"使用权","example":"Das Nutzungsrecht erstreckt sich laut Vertrag auch auf die angrenzende Terrasse.","meaning":"合同写明，使用权也涵盖相邻的露台。","source":"gn","page":62150},
+      {"id":"cutoff","word":"Stichtag","article":"der","zh":"截止日","example":"Der Stichtag für kostenfreie Änderungen ist im Angebot ausdrücklich genannt.","meaning":"报价单明确列出了免费变更预订的截止日期。","source":"gn","page":83855},
+      {"id":"deposit","word":"Anzahlung","article":"die","zh":"预付款","example":"Die Anzahlung wird bei einer Umbuchung in voller Höhe angerechnet.","meaning":"改订时，已付的预付款会全额抵扣。","source":"gn","page":4976},
+      {"id":"delay","word":"Verzug","article":"der","zh":"逾期","example":"Der Verzug bei der Zahlung blieb zunächst unbemerkt.","meaning":"起初没人注意到这笔款项已经逾期。","source":"gn","page":93145},
+      {"id":"consent","word":"Einverständnis","article":"das","zh":"同意","example":"Das Einverständnis der Reiseleitung liegt bislang nur mündlich vor.","meaning":"截至目前，领队仅口头表示同意。","source":"gn","page":21637},
+      {"id":"goodwill","word":"Kulanz","article":"die","zh":"通融","example":"Die Kulanz des Hotels geht weit über das vertraglich Vereinbarte hinaus.","meaning":"酒店作出的通融远超合同约定的范围。","source":"gn","page":49028}
+    ]
+  },
+  {
+    "id": "restaurant-c2",
+    "scene": "restaurant",
+    "name": "餐馆",
+    "level": "C2",
+    "title": "餐桌品鉴",
+    "words": [
+      {"id":"bouquet","word":"Bukett","article":"das","zh":"酒香","example":"Das Bukett des Weins entfaltet sich erst nach längerem Schwenken im Glas.","meaning":"酒杯轻摇了好一阵，酒香才逐渐舒展开来。","source":"gn","page":14518},
+      {"id":"nuance","word":"Nuance","article":"die","zh":"细微差别","example":"Die Nuance zwischen gerösteten und verbrannten Mandeln entgeht ihr nicht.","meaning":"杏仁烤香和烤焦之间的微妙差别逃不过她的味觉。","source":"gn","page":61983},
+      {"id":"pureflavor","word":"Eigengeschmack","article":"der","zh":"食材本味","example":"Der Eigengeschmack der Forelle tritt hinter den kräftigen Gewürzen völlig zurück.","meaning":"浓重的香料完全盖过了鳟鱼的本味。","source":"gn","page":21139},
+      {"id":"interplay","word":"Zusammenspiel","article":"das","zh":"相互配合","example":"Das Zusammenspiel von Säure und Süße verleiht dem Gericht Leichtigkeit.","meaning":"酸甜相衬，让这道菜吃起来格外清爽。","source":"gn","page":100459},
+      {"id":"texture","word":"Konsistenz","article":"die","zh":"质地","example":"Die Konsistenz der Creme erinnert entfernt an geschlagene Butter.","meaning":"这道奶油甜品的质地有点像打发的黄油。","source":"gn","page":47321},
+      {"id":"delicacy","word":"Fingerspitzengefühl","article":"das","zh":"细腻的分寸感","example":"Das Fingerspitzengefühl der Köchin zeigt sich gerade im sparsamen Einsatz von Salz.","meaning":"主厨用盐极为克制，恰恰体现了她对分寸的细腻把握。","source":"gn","page":26645},
+      {"id":"smoothness","word":"Schmelz","article":"der","zh":"丝滑口感","example":"Der Schmelz der Schokolade bildet einen reizvollen Kontrast zum knusprigen Boden.","meaning":"巧克力的丝滑与酥脆的饼底形成了巧妙的反差。","source":"gn","page":76337},
+      {"id":"finesse","word":"Finesse","article":"die","zh":"精妙之处","example":"Die Finesse dieses Desserts liegt in der kaum wahrnehmbaren Bitternote.","meaning":"这道甜点的精妙之处就在于那一丝若有若无的苦味。","source":"gn","page":26622},
+      {"id":"garnish","word":"Beiwerk","article":"das","zh":"陪衬","example":"Das Beiwerk auf dem Teller lenkt vom eigentlichen Gericht ab.","meaning":"盘中的点缀反而抢了主菜的风头。","source":"gn","page":10105},
+      {"id":"finish","word":"Abgang","article":"der","zh":"余韵","example":"Der Abgang des Dessertweins lässt einen Hauch von Aprikose erkennen.","meaning":"甜点酒的余韵中透出一丝杏子的香气。","source":"gn","page":823}
+    ]
+  }
+]

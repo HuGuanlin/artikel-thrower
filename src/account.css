@@ -1,0 +1,123 @@
+#account .account-content,#account .account-editor {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:10px;
+  overflow-wrap:anywhere;
+}
+#account .account-content {padding:18px 20px;gap:14px}
+#account label,#account .account-stats {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  font-size:15px;
+}
+#account .account-count {
+  color:#b5c3b9;
+  font-size:13px;
+  font-variant-numeric:tabular-nums;
+}
+#account .account-count.over {color:#ffb49a}
+#account input {
+  min-height:46px;
+  min-width:0;
+  padding:9px 12px;
+  border:1px solid #788b7e;
+  border-radius:0;
+  background:#101a15;
+  color:var(--paper);
+  caret-color:var(--accent);
+  font:inherit;
+  font-size:16px;
+  scroll-margin-block:14px 90px;
+}
+#account input {width:100%}
+#account input::placeholder {font-weight:500;color:#a6b0a7}
+#account input[aria-invalid=true] {border-color:#ff9477}
+#account .account-hint {
+  margin:0;
+  color:#c0caba;
+  font-size:13px;
+  font-weight:500;
+  line-height:1.55;
+  text-wrap:pretty;
+}
+#account .account-error:empty {display:none}
+#account .account-error {
+  color:#ffd2c3;
+  background:#46271f;
+  border-left:3px solid #f1855e;
+  padding:9px 12px;
+  font-size:14px;
+  line-height:1.52;
+}
+#account button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:8px 12px;
+  font-size:16px;
+  font-weight:800;
+  line-height:1.35;
+  text-align:center;
+  text-decoration:none;
+  touch-action:manipulation;
+}
+#account :is(button,input):focus-visible {
+  outline:3px solid #fff4ad;
+  outline-offset:2px;
+}
+#account .account-actions {
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:minmax(0,1fr);
+  gap:10px;
+}
+#account #home-avatar {
+  gap:8px;
+  padding-inline:6px;
+  border:1px solid #8aab8f;
+  background:#263c31;
+  color:#e7f7da;
+}
+#account #home-avatar svg {
+  width:21px;
+  height:21px;
+  flex:none;
+  color:var(--green);
+}
+#account .account-main {
+  width:100%;
+  color:var(--ink,#111713);
+  background:var(--accent);
+  font-weight:700;
+}
+#account .account-stats {
+  padding:12px 15px;
+  border-left:4px solid var(--green);
+  background:repeating-linear-gradient(120deg,#edf5df05 0 2px,transparent 2px 10px),#22332a;
+}
+#account .account-stats span {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:2px 10px;
+  font-size:13px;
+}
+#account .account-stats strong {
+  color:var(--green);
+  font:700 clamp(23px,6.8vw,30px)/1.12 var(--ui);
+  font-variant-numeric:tabular-nums;
+}
+@media(hover:hover) {
+  #account .account-main:not(:disabled):hover {background:#ffdf8d}
+  #account #home-avatar:not(:disabled):hover {background:#34503d;border-color:var(--green)}
+}
+@media(max-width:380px),(max-height:520px) {
+  #account .account-content {padding:12px;gap:10px}
+  #account .account-actions {gap:7px}
+  #account .account-actions button {font-size:15px}
+  #account .account-hint {font-size:12px}
+  #account .account-stats {padding:8px 12px}
+}

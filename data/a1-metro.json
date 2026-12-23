@@ -1,0 +1,92 @@
+[
+  {
+    "title": "走进车站",
+    "words": [
+      {"id":"a1-metro-001","word":"U-Bahnhof","article":"der","zh":"地铁站","example":"Der U-Bahnhof ist unter dem Platz.","meaning":"地铁站就在广场下面。","source":"gn","page":90269},
+      {"id":"a1-metro-002","word":"Station","article":"die","zh":"车站","example":"Die Station ist ganz in der Nähe.","meaning":"车站就在附近。","source":"gn","page":83263},
+      {"id":"a1-metro-003","word":"Ticket","article":"das","zh":"车票","example":"Das Ticket ist noch gültig.","meaning":"这张车票还有效。","source":"gn","page":87866},
+      {"id":"a1-metro-004","word":"Eingang","article":"der","zh":"入口","example":"Der Eingang ist auf der linken Seite.","meaning":"入口在左边。","source":"gn","page":21357},
+      {"id":"a1-metro-005","word":"Rolltreppe","article":"die","zh":"自动扶梯","example":"Die Rolltreppe fährt nach oben.","meaning":"自动扶梯向上运行。","source":"gn","page":72880},
+      {"id":"a1-metro-006","word":"Aufzug","article":"der","zh":"电梯","example":"Der Aufzug ist leider kaputt.","meaning":"可惜电梯坏了。","source":"gn","page":6787},
+      {"id":"a1-metro-007","word":"Signal","article":"das","zh":"信号灯","example":"Das Signal ist grün.","meaning":"信号灯是绿色的。","source":"gn","page":79673},
+      {"id":"a1-metro-008","word":"Schiene","article":"die","zh":"铁轨","example":"Die Schiene ist aus Stahl.","meaning":"这根铁轨是钢制的。","source":"gn","page":75534},
+      {"id":"a1-metro-009","word":"Fundbüro","article":"das","zh":"失物招领处","example":"Das Fundbüro ist da vorne.","meaning":"失物招领处就在前面。","source":"gn","page":29147},
+      {"id":"a1-metro-010","word":"Ausgang","article":"der","zh":"出站口","example":"Der Ausgang führt zur Straße.","meaning":"这个出口通向大街。","source":"gn","page":7018}
+    ]
+  },
+  {
+    "title": "购票乘车",
+    "words": [
+      {"id":"a1-metro-011","word":"Linie","article":"die","zh":"线路","example":"Die Linie fährt zum Rathaus.","meaning":"这条线路开往市政厅。","source":"gn","page":52661},
+      {"id":"a1-metro-012","word":"Fahrpreis","article":"der","zh":"票价","example":"Der Fahrpreis steht am Automaten.","meaning":"售票机上标着票价。","source":"gn","page":24910},
+      {"id":"a1-metro-013","word":"Einzelticket","article":"das","zh":"单程票","example":"Das Einzelticket kostet drei Euro.","meaning":"单程票卖三欧元。","source":"gn","page":21737},
+      {"id":"a1-metro-014","word":"Tageskarte","article":"die","zh":"一日票","example":"Die Tageskarte gilt für die ganze Stadt.","meaning":"一日票在全市通用。","source":"gn","page":86193},
+      {"id":"a1-metro-015","word":"S-Bahn","article":"die","zh":"市郊铁路","example":"Die S-Bahn fährt bis ins Zentrum.","meaning":"市郊列车一直开到市中心。","source":"gn","page":73803},
+      {"id":"a1-metro-016","word":"Verkehrsmittel","article":"das","zh":"交通工具","example":"Das Verkehrsmittel ist schnell und günstig.","meaning":"这种交通工具又快又便宜。","source":"gn","page":92442},
+      {"id":"a1-metro-017","word":"Fahrgast","article":"der","zh":"乘客","example":"Der Fahrgast steigt hier aus.","meaning":"这名乘客在这里下车。","source":"gn","page":24879},
+      {"id":"a1-metro-018","word":"Sitzplatz","article":"der","zh":"座位","example":"Der Sitzplatz am Fenster ist frei.","meaning":"靠窗的座位空着。","source":"gn","page":80053},
+      {"id":"a1-metro-019","word":"Fahrzeug","article":"das","zh":"车辆","example":"Das Fahrzeug hat vier Türen.","meaning":"这辆车有四扇门。","source":"gn","page":25002},
+      {"id":"a1-metro-020","word":"Fahrt","article":"die","zh":"车程","example":"Die Fahrt ist sehr kurz.","meaning":"车程很短。","source":"gn","page":24980}
+    ]
+  },
+  {
+    "title": "城市交通",
+    "words": [
+      {"id":"a1-metro-021","word":"Straßenbahn","article":"die","zh":"有轨电车","example":"Die Straßenbahn hält vor der Kirche.","meaning":"有轨电车在教堂前停车。","source":"gn","page":84369},
+      {"id":"a1-metro-022","word":"Motorrad","article":"das","zh":"摩托车","example":"Das Motorrad ist sehr laut.","meaning":"这辆摩托车很吵。","source":"gn","page":58390},
+      {"id":"a1-metro-023","word":"Lastwagen","article":"der","zh":"货车","example":"Der Lastwagen fährt langsam.","meaning":"货车开得很慢。","source":"gn","page":50902},
+      {"id":"a1-metro-024","word":"Elektroauto","article":"das","zh":"电动汽车","example":"Das Elektroauto ist sehr leise.","meaning":"电动汽车行驶时很安静。","source":"gn","page":22153},
+      {"id":"a1-metro-025","word":"Fahrerin","article":"die","zh":"女司机","example":"Die Fahrerin kennt den Weg.","meaning":"女司机认识路。","source":"gn","page":24872},
+      {"id":"a1-metro-026","word":"Roller","article":"der","zh":"小型踏板车","example":"Der Roller steht am Eingang.","meaning":"踏板车停在入口处。","source":"gn","page":72847},
+      {"id":"a1-metro-027","word":"Moped","article":"das","zh":"轻便摩托车","example":"Das Moped ist rot.","meaning":"这辆轻便摩托车是红色的。","source":"gn","page":58124},
+      {"id":"a1-metro-028","word":"Krankenwagen","article":"der","zh":"救护车","example":"Der Krankenwagen fährt zum Krankenhaus.","meaning":"救护车正开往医院。","source":"gn","page":48144},
+      {"id":"a1-metro-029","word":"Fähre","article":"die","zh":"渡船","example":"Die Fähre fährt über den Fluss.","meaning":"渡船驶向河对岸。","source":"gn","page":29496},
+      {"id":"a1-metro-030","word":"Schiff","article":"das","zh":"船","example":"Das Schiff liegt im Hafen.","meaning":"船停在港口。","source":"gn","page":75568}
+    ]
+  },
+  {
+    "title": "沿街出行",
+    "words": [
+      {"id":"a1-metro-031","word":"Straße","article":"die","zh":"街道","example":"Die Straße ist sehr breit.","meaning":"这条街很宽。","source":"gn","page":84359},
+      {"id":"a1-metro-032","word":"Gehweg","article":"der","zh":"人行道","example":"Der Gehweg ist hier zu schmal.","meaning":"这里的人行道太窄了。","source":"gn","page":31016},
+      {"id":"a1-metro-033","word":"Kreuzung","article":"die","zh":"十字路口","example":"Die Kreuzung ist gleich da vorne.","meaning":"十字路口就在前面。","source":"gn","page":48440},
+      {"id":"a1-metro-034","word":"Verkehrszeichen","article":"das","zh":"交通标志","example":"Das Verkehrszeichen ist rund und blau.","meaning":"这个交通标志是蓝色的圆形。","source":"gn","page":92504},
+      {"id":"a1-metro-035","word":"Zebrastreifen","article":"der","zh":"斑马线","example":"Der Zebrastreifen ist vor der Schule.","meaning":"斑马线在学校门前。","source":"gn","page":99078},
+      {"id":"a1-metro-036","word":"Ecke","article":"die","zh":"街角","example":"Die Ecke mit dem Kiosk ist gleich hier.","meaning":"有报亭的街角就在这儿。","source":"gn","page":20737},
+      {"id":"a1-metro-037","word":"Parkhaus","article":"das","zh":"停车楼","example":"Das Parkhaus hat zwei Ausgänge.","meaning":"停车楼有两个出口。","source":"gn","page":64662},
+      {"id":"a1-metro-038","word":"Parkplatz","article":"der","zh":"停车位","example":"Der Parkplatz ist schon besetzt.","meaning":"这个停车位已经有车了。","source":"gn","page":64671},
+      {"id":"a1-metro-039","word":"Fahrradschloss","article":"das","zh":"自行车锁","example":"Das Fahrradschloss ist zu kurz.","meaning":"这把自行车锁太短了。","source":"gn","page":24944},
+      {"id":"a1-metro-040","word":"Kurve","article":"die","zh":"弯道","example":"Die Kurve ist sehr eng.","meaning":"这个弯道很窄。","source":"gn","page":49560}
+    ]
+  },
+  {
+    "title": "市区地标",
+    "words": [
+      {"id":"a1-metro-041","word":"Stadt","article":"die","zh":"城市","example":"Die Stadt liegt an einem Fluss.","meaning":"这座城市在河边。","source":"gn","page":82824},
+      {"id":"a1-metro-042","word":"Zentrum","article":"das","zh":"市中心","example":"Das Zentrum ist nicht weit.","meaning":"市中心不远。","source":"gn","page":99513},
+      {"id":"a1-metro-043","word":"Stadtteil","article":"der","zh":"城区","example":"Der Stadtteil ist sehr ruhig.","meaning":"这片城区很安静。","source":"gn","page":82913},
+      {"id":"a1-metro-044","word":"Rathaus","article":"das","zh":"市政厅","example":"Das Rathaus steht am Marktplatz.","meaning":"市政厅在集市广场旁。","source":"gn","page":70246},
+      {"id":"a1-metro-045","word":"Apotheke","article":"die","zh":"药店","example":"Die Apotheke ist neben der Bank.","meaning":"药店在银行旁边。","source":"gn","page":5185},
+      {"id":"a1-metro-046","word":"Turm","article":"der","zh":"塔","example":"Der Turm ist hundert Meter hoch.","meaning":"这座塔有一百米高。","source":"gn","page":89938},
+      {"id":"a1-metro-047","word":"Kirche","article":"die","zh":"教堂","example":"Die Kirche steht auf dem Platz.","meaning":"教堂坐落在广场上。","source":"gn","page":45454},
+      {"id":"a1-metro-048","word":"Postamt","article":"das","zh":"邮局","example":"Das Postamt ist gegenüber vom Rathaus.","meaning":"邮局在市政厅对面。","source":"gn","page":67665},
+      {"id":"a1-metro-049","word":"Stadtrand","article":"der","zh":"市郊","example":"Der Stadtrand ist nur zwei Stationen entfernt.","meaning":"到市郊只要坐两站。","source":"gn","page":82889},
+      {"id":"a1-metro-050","word":"Krankenhaus","article":"das","zh":"医院","example":"Das Krankenhaus liegt im Norden der Stadt.","meaning":"医院位于城市北部。","source":"gn","page":48108}
+    ]
+  },
+  {
+    "title": "问路找方向",
+    "words": [
+      {"id":"a1-metro-051","word":"Weg","article":"der","zh":"路","example":"Der Weg führt zum Park.","meaning":"这条路通往公园。","source":"gn","page":95673},
+      {"id":"a1-metro-052","word":"Richtung","article":"die","zh":"方向","example":"Die Richtung stimmt.","meaning":"方向对了。","source":"gn","page":72355},
+      {"id":"a1-metro-053","word":"Ziel","article":"das","zh":"目的地","example":"Das Ziel ist schon in Sicht.","meaning":"已经能看见目的地了。","source":"gn","page":99684},
+      {"id":"a1-metro-054","word":"Seite","article":"die","zh":"一侧","example":"Die Seite mit dem Café ist die richtige.","meaning":"有咖啡馆的那一侧才对。","source":"gn","page":78686},
+      {"id":"a1-metro-055","word":"Wegweiser","article":"der","zh":"路标","example":"Der Wegweiser zeigt nach links.","meaning":"路标指向左边。","source":"gn","page":95711},
+      {"id":"a1-metro-056","word":"Strecke","article":"die","zh":"路程","example":"Die Strecke ist drei Kilometer lang.","meaning":"这段路长三公里。","source":"gn","page":84492},
+      {"id":"a1-metro-057","word":"Gebäude","article":"das","zh":"建筑物","example":"Das Gebäude hat die Nummer zwölf.","meaning":"这栋楼的门牌号是十二号。","source":"gn","page":30519},
+      {"id":"a1-metro-058","word":"Platz","article":"der","zh":"广场","example":"Der Platz liegt hinter dem Museum.","meaning":"广场在博物馆后面。","source":"gn","page":66877},
+      {"id":"a1-metro-059","word":"Nummer","article":"die","zh":"号码","example":"Die Nummer steht über der Tür.","meaning":"号码写在门上方。","source":"gn","page":62078},
+      {"id":"a1-metro-060","word":"Ende","article":"das","zh":"尽头","example":"Das Ende der Straße ist dort hinten.","meaning":"这条街的尽头就在后面。","source":"gn","page":22531}
+    ]
+  }
+]

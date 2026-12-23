@@ -1,0 +1,230 @@
+[
+  {
+    "id": "market-a1",
+    "scene": "market",
+    "name": "超市出口",
+    "level": "A1",
+    "title": "早餐采购",
+    "words": [
+      {"id":"apple","word":"Apfel","article":"der","zh":"苹果","example":"Der Apfel ist süß.","meaning":"这个苹果很甜。","source":"vhs-a1","page":8},
+      {"id":"tomato","word":"Tomate","article":"die","zh":"番茄","example":"Die Tomate ist reif.","meaning":"这个番茄熟了。","source":"vhs-a1","page":9},
+      {"id":"bread","word":"Brot","article":"das","zh":"面包","example":"Das Brot ist frisch.","meaning":"面包很新鲜。","source":"vhs-a1","page":8},
+      {"id":"roll","word":"Brötchen","article":"das","zh":"小圆面包","example":"Das Brötchen ist noch warm.","meaning":"小圆面包还是热的。","source":"vhs-a1","page":8},
+      {"id":"milk","word":"Milch","article":"die","zh":"牛奶","example":"Die Milch steht im Kühlregal.","meaning":"牛奶在冷藏货架上。","source":"vhs-a1","page":8},
+      {"id":"cheese","word":"Käse","article":"der","zh":"奶酪","example":"Der Käse ist im Angebot.","meaning":"奶酪在打折。","source":"vhs-a1","page":8},
+      {"id":"egg","word":"Ei","article":"das","zh":"鸡蛋","example":"Das Ei ist kaputt.","meaning":"这个鸡蛋破了。","source":"vhs-a1","page":8},
+      {"id":"juice","word":"Saft","article":"der","zh":"果汁","example":"Der Saft kostet zwei Euro.","meaning":"果汁卖两欧元。","source":"vhs-a1","page":8},
+      {"id":"bag","word":"Tüte","article":"die","zh":"购物袋","example":"Die Tüte ist voll.","meaning":"购物袋装满了。","source":"vhs-a1","page":9},
+      {"id":"checkout","word":"Kasse","article":"die","zh":"收银台","example":"Die Kasse ist frei.","meaning":"这个收银台没人排队。","source":"goethe-a1","page":18}
+    ]
+  },
+  {
+    "id": "metro-a1",
+    "scene": "metro",
+    "name": "地铁站",
+    "level": "A1",
+    "title": "换乘出发",
+    "words": [
+      {"id":"train","word":"Zug","article":"der","zh":"列车","example":"Der Zug kommt gleich.","meaning":"列车马上就到。","source":"goethe-a1","page":27},
+      {"id":"subway","word":"U-Bahn","article":"die","zh":"地铁","example":"Die U-Bahn fährt ins Zentrum.","meaning":"这趟地铁开往市中心。","source":"vhs-a1","page":14},
+      {"id":"phone","word":"Handy","article":"das","zh":"手机","example":"Das Handy ist in der Tasche.","meaning":"手机在包里。","source":"goethe-a1","page":17},
+      {"id":"clock","word":"Uhr","article":"die","zh":"钟","example":"Die Uhr zeigt acht Uhr.","meaning":"钟上显示八点。","source":"goethe-a1","page":24},
+      {"id":"platform","word":"Bahnsteig","article":"der","zh":"站台","example":"Der Bahnsteig ist voll.","meaning":"站台上挤满了人。","source":"goethe-a1","page":11},
+      {"id":"bike","word":"Fahrrad","article":"das","zh":"自行车","example":"Das Fahrrad steht am Eingang.","meaning":"自行车停在入口处。","source":"goethe-a1","page":14},
+      {"id":"track","word":"Gleis","article":"das","zh":"轨道","example":"Das Gleis ist frei.","meaning":"这条轨道空着。","source":"goethe-a1","page":16},
+      {"id":"ticket","word":"Fahrkarte","article":"die","zh":"车票","example":"Die Fahrkarte kostet drei Euro.","meaning":"车票三欧元一张。","source":"goethe-a1","page":14},
+      {"id":"bus","word":"Bus","article":"der","zh":"公交车","example":"Der Bus hält hier.","meaning":"公交车在这里停。","source":"goethe-a1","page":12},
+      {"id":"paper","word":"Zeitung","article":"die","zh":"报纸","example":"Die Zeitung liegt auf dem Sitz.","meaning":"报纸在座位上。","source":"goethe-a1","page":26}
+    ]
+  },
+  {
+    "id": "airport-a1",
+    "scene": "airport",
+    "name": "机场",
+    "level": "A1",
+    "title": "登机准备",
+    "words": [
+      {"id":"suitcase","word":"Koffer","article":"der","zh":"行李箱","example":"Der Koffer ist schwer.","meaning":"行李箱很重。","source":"goethe-a1","page":18},
+      {"id":"plane","word":"Flugzeug","article":"das","zh":"飞机","example":"Das Flugzeug startet um neun.","meaning":"飞机九点起飞。","source":"goethe-a1","page":15},
+      {"id":"purse","word":"Tasche","article":"die","zh":"手提包","example":"Die Tasche ist zu groß.","meaning":"这个手提包太大了。","source":"goethe-a1","page":24},
+      {"id":"passport","word":"Pass","article":"der","zh":"护照","example":"Der Pass ist noch gültig.","meaning":"护照还在有效期内。","source":"goethe-a1","page":21},
+      {"id":"book","word":"Buch","article":"das","zh":"书","example":"Das Buch ist für den Flug.","meaning":"这本书是准备在飞机上看的。","source":"goethe-a1","page":12},
+      {"id":"luggage","word":"Gepäck","article":"das","zh":"行李","example":"Das Gepäck ist schon da.","meaning":"行李已经到了。","source":"goethe-a1","page":16},
+      {"id":"jacket","word":"Jacke","article":"die","zh":"夹克","example":"Die Jacke liegt auf dem Koffer.","meaning":"夹克放在行李箱上。","source":"goethe-a1","page":18},
+      {"id":"bottle","word":"Flasche","article":"die","zh":"瓶子","example":"Die Flasche ist leer.","meaning":"瓶子是空的。","source":"goethe-a1","page":15},
+      {"id":"taxi","word":"Taxi","article":"das","zh":"出租车","example":"Das Taxi wartet draußen.","meaning":"出租车在外面等。","source":"goethe-a1","page":24},
+      {"id":"idcard","word":"Ausweis","article":"der","zh":"身份证件","example":"Der Ausweis ist hier.","meaning":"身份证件在这里。","source":"goethe-a1","page":10}
+    ]
+  },
+  {
+    "id": "party-a1",
+    "scene": "party",
+    "name": "聚会",
+    "level": "A1",
+    "title": "生日做客",
+    "words": [
+      {"id":"gift","word":"Geschenk","article":"das","zh":"礼物","example":"Das Geschenk ist für dich.","meaning":"礼物是给你的。","source":"goethe-a1","page":16},
+      {"id":"cake","word":"Kuchen","article":"der","zh":"蛋糕","example":"Der Kuchen schmeckt gut.","meaning":"蛋糕很好吃。","source":"goethe-a1","page":18},
+      {"id":"flower","word":"Blume","article":"die","zh":"花","example":"Die Blume ist für Anna.","meaning":"这朵花是送给安娜的。","source":"goethe-a1","page":12},
+      {"id":"glass","word":"Glas","article":"das","zh":"玻璃杯","example":"Das Glas ist sauber.","meaning":"这个玻璃杯很干净。","source":"goethe-a1","page":16},
+      {"id":"coffee","word":"Kaffee","article":"der","zh":"咖啡","example":"Der Kaffee ist noch heiß.","meaning":"咖啡还很烫。","source":"goethe-a1","page":18},
+      {"id":"invite","word":"Einladung","article":"die","zh":"邀请函","example":"Die Einladung kommt per Post.","meaning":"邀请函会邮寄过来。","source":"goethe-a1","page":13},
+      {"id":"door","word":"Tür","article":"die","zh":"门","example":"Die Tür ist offen.","meaning":"门开着。","source":"vhs-a1","page":7},
+      {"id":"water","word":"Wasser","article":"das","zh":"水","example":"Das Wasser ist kalt.","meaning":"水很凉。","source":"goethe-a1","page":25},
+      {"id":"table","word":"Tisch","article":"der","zh":"桌子","example":"Der Tisch steht am Fenster.","meaning":"桌子摆在窗边。","source":"goethe-a1","page":24},
+      {"id":"photo","word":"Foto","article":"das","zh":"照片","example":"Das Foto ist schön.","meaning":"这张照片很漂亮。","source":"goethe-a1","page":15}
+    ]
+  },
+  {
+    "id": "market-a2",
+    "scene": "market",
+    "name": "超市出口",
+    "level": "A2",
+    "title": "晚餐采购",
+    "words": [
+      {"id":"lemon","word":"Zitrone","article":"die","zh":"柠檬","example":"Die Zitrone reicht für zwei Gläser Tee.","meaning":"这个柠檬够泡两杯茶。","source":"goethe-a2","page":31},
+      {"id":"rice","word":"Reis","article":"der","zh":"大米","example":"Der Reis steht neben den Nudeln.","meaning":"大米摆在面条旁边。","source":"goethe-a2","page":24},
+      {"id":"salt","word":"Salz","article":"das","zh":"盐","example":"Das Salz ist heute besonders günstig.","meaning":"今天盐特别便宜。","source":"goethe-a2","page":24},
+      {"id":"potato","word":"Kartoffel","article":"die","zh":"土豆","example":"Die Kartoffel hat schon kleine grüne Stellen.","meaning":"这个土豆已经有几处发绿了。","source":"goethe-a2","page":18},
+      {"id":"chocolate","word":"Schokolade","article":"die","zh":"巧克力","example":"Die Schokolade enthält keine Milch.","meaning":"这款巧克力不含牛奶。","source":"goethe-a2","page":25},
+      {"id":"chicken","word":"Hähnchen","article":"das","zh":"鸡","example":"Das Hähnchen wiegt fast zwei Kilo.","meaning":"这只鸡重将近两公斤。","source":"goethe-a2","page":16},
+      {"id":"sugar","word":"Zucker","article":"der","zh":"糖","example":"Der Zucker ist leider ausverkauft.","meaning":"可惜糖已经卖完了。","source":"goethe-a2","page":31},
+      {"id":"veggies","word":"Gemüse","article":"das","zh":"蔬菜","example":"Das Gemüse kommt aus der Region.","meaning":"这些蔬菜产自本地。","source":"goethe-a2","page":16},
+      {"id":"orange","word":"Orange","article":"die","zh":"橙子","example":"Die Orange duftet schon durch die Schale.","meaning":"隔着果皮都能闻到橙子的香味。","source":"goethe-a2","page":22},
+      {"id":"salad","word":"Salat","article":"der","zh":"沙拉","example":"Der Salat ist schon fertig gemischt.","meaning":"沙拉已经拌好了。","source":"goethe-a2","page":24}
+    ]
+  },
+  {
+    "id": "metro-a2",
+    "scene": "metro",
+    "name": "地铁站",
+    "level": "A2",
+    "title": "车站寻路",
+    "words": [
+      {"id":"timetable","word":"Fahrplan","article":"der","zh":"时刻表","example":"Der Fahrplan gilt ab Montag.","meaning":"这份时刻表从周一起生效。","source":"goethe-a2","page":14},
+      {"id":"stop","word":"Haltestelle","article":"die","zh":"车站","example":"Die Haltestelle liegt direkt am Marktplatz.","meaning":"车站就在集市广场旁边。","source":"goethe-a2","page":17},
+      {"id":"sign","word":"Schild","article":"das","zh":"指示牌","example":"Das Schild zeigt den Weg zum Ausgang.","meaning":"指示牌标出了去出口的路。","source":"goethe-a2","page":24},
+      {"id":"machine","word":"Automat","article":"der","zh":"自动售票机","example":"Der Automat nimmt nur Münzen an.","meaning":"这台自动售票机只收硬币。","source":"goethe-a2","page":10},
+      {"id":"map","word":"Stadtplan","article":"der","zh":"城市地图","example":"Der Stadtplan hängt an der Wand.","meaning":"城市地图挂在墙上。","source":"goethe-a2","page":26},
+      {"id":"poster","word":"Plakat","article":"das","zh":"海报","example":"Das Plakat wirbt für ein Konzert.","meaning":"这张海报在宣传一场音乐会。","source":"goethe-a2","page":23},
+      {"id":"light","word":"Ampel","article":"die","zh":"交通信号灯","example":"Die Ampel springt gleich auf Grün.","meaning":"信号灯马上就要变绿了。","source":"goethe-a2","page":8},
+      {"id":"tablet","word":"Tablet","article":"das","zh":"平板电脑","example":"Das Tablet zeigt die nächste Verbindung an.","meaning":"平板电脑上显示着下一班车的信息。","source":"goethe-a2","page":27},
+      {"id":"wallet","word":"Geldbörse","article":"die","zh":"钱包","example":"Die Geldbörse steckt noch in meiner Jacke.","meaning":"钱包还在我的夹克口袋里。","source":"goethe-a2","page":16},
+      {"id":"backpack","word":"Rucksack","article":"der","zh":"双肩包","example":"Der Rucksack passt unter den Sitz.","meaning":"这个双肩包能放到座位下面。","source":"goethe-a2","page":24}
+    ]
+  },
+  {
+    "id": "airport-a2",
+    "scene": "airport",
+    "name": "机场",
+    "level": "A2",
+    "title": "整理行李",
+    "words": [
+      {"id":"perfume","word":"Parfüm","article":"das","zh":"香水","example":"Das Parfüm ist ein Geschenk für meine Mutter.","meaning":"这瓶香水是送给妈妈的礼物。","source":"goethe-a2","page":22},
+      {"id":"coat","word":"Mantel","article":"der","zh":"大衣","example":"Der Mantel braucht zu viel Platz im Koffer.","meaning":"这件大衣放在行李箱里太占地方。","source":"goethe-a2","page":20},
+      {"id":"camera","word":"Kamera","article":"die","zh":"相机","example":"Die Kamera kommt ins Handgepäck.","meaning":"相机要放进随身行李里。","source":"goethe-a2","page":18},
+      {"id":"shirt","word":"Hemd","article":"das","zh":"衬衫","example":"Das Hemd ist frisch gebügelt.","meaning":"这件衬衫刚熨好。","source":"goethe-a2","page":17},
+      {"id":"towel","word":"Handtuch","article":"das","zh":"毛巾","example":"Das Handtuch ist noch etwas feucht.","meaning":"毛巾还有点湿。","source":"goethe-a2","page":17},
+      {"id":"sweater","word":"Pullover","article":"der","zh":"套头毛衣","example":"Der Pullover hält mich im Flugzeug warm.","meaning":"在飞机上，这件毛衣能让我暖和些。","source":"goethe-a2","page":23},
+      {"id":"hat","word":"Mütze","article":"die","zh":"便帽","example":"Die Mütze liegt ganz unten im Koffer.","meaning":"帽子在行李箱最底下。","source":"goethe-a2","page":21},
+      {"id":"guide","word":"Reiseführer","article":"der","zh":"旅行指南","example":"Der Reiseführer enthält einen Stadtplan.","meaning":"这本旅行指南里有一张城市地图。","source":"goethe-a2","page":24},
+      {"id":"meds","word":"Medikament","article":"das","zh":"药品","example":"Das Medikament muss kühl bleiben.","meaning":"这种药需要保持低温。","source":"goethe-a2","page":20},
+      {"id":"postcard","word":"Postkarte","article":"die","zh":"明信片","example":"Die Postkarte zeigt den Flughafen bei Nacht.","meaning":"明信片上印着机场的夜景。","source":"goethe-a2","page":23}
+    ]
+  },
+  {
+    "id": "restaurant-a2",
+    "scene": "restaurant",
+    "name": "餐馆",
+    "level": "A2",
+    "title": "点餐上菜",
+    "words": [
+      {"id":"menu","word":"Speisekarte","article":"die","zh":"菜单","example":"Die Speisekarte liegt schon auf dem Tisch.","meaning":"菜单已经在桌上了。","source":"goethe-a2","page":26},
+      {"id":"plate","word":"Teller","article":"der","zh":"盘子","example":"Der Teller ist noch ganz heiß.","meaning":"盘子还很烫。","source":"goethe-a2","page":27},
+      {"id":"dish","word":"Gericht","article":"das","zh":"菜肴","example":"Das Gericht kommt mit Reis und Gemüse.","meaning":"这道菜配米饭和蔬菜。","source":"goethe-a2","page":16},
+      {"id":"fork","word":"Gabel","article":"die","zh":"餐叉","example":"Die Gabel liegt links neben dem Teller.","meaning":"餐叉在盘子左边。","source":"goethe-a2","page":15},
+      {"id":"spoon","word":"Löffel","article":"der","zh":"勺子","example":"Der Löffel für die Suppe fehlt noch.","meaning":"还差一把喝汤用的勺子。","source":"goethe-a2","page":20},
+      {"id":"pot","word":"Topf","article":"der","zh":"锅","example":"Der Topf ist groß genug für sechs Personen.","meaning":"这口锅够做六个人的饭。","source":"goethe-a2","page":27},
+      {"id":"drink","word":"Getränk","article":"das","zh":"饮料","example":"Das Getränk ist im Preis enthalten.","meaning":"价格里已包含饮料。","source":"goethe-a2","page":16},
+      {"id":"cup","word":"Tasse","article":"die","zh":"茶杯","example":"Die Tasse hat einen kleinen Riss.","meaning":"这只茶杯有一道小裂纹。","source":"goethe-a2","page":27},
+      {"id":"icecream","word":"Eis","article":"das","zh":"冰淇淋","example":"Das Eis schmilzt in der Sonne.","meaning":"冰淇淋在太阳底下化了。","source":"goethe-a2","page":13},
+      {"id":"torte","word":"Torte","article":"die","zh":"裱花蛋糕","example":"Die Torte ist mit Erdbeeren dekoriert.","meaning":"裱花蛋糕上点缀着草莓。","source":"goethe-a2","page":27}
+    ]
+  },
+  {
+    "id": "party-b1",
+    "scene": "party",
+    "name": "聚会",
+    "level": "B1",
+    "title": "布置派对",
+    "words": [
+      {"id":"candle","word":"Kerze","article":"die","zh":"蜡烛","example":"Die Kerze geht aus, sobald jemand die Tür öffnet.","meaning":"一有人开门，蜡烛就灭了。","source":"goethe-b1","page":54},
+      {"id":"speaker","word":"Lautsprecher","article":"der","zh":"音箱","example":"Der Lautsprecher brummt, obwohl die Musik aus ist.","meaning":"音乐关了，音箱却还在嗡嗡响。","source":"goethe-b1","page":59},
+      {"id":"cable","word":"Kabel","article":"das","zh":"连接线","example":"Das Kabel ist zu kurz, um beide Geräte zu verbinden.","meaning":"这条线太短，连不上两台设备。","source":"goethe-b1","page":53},
+      {"id":"guitar","word":"Gitarre","article":"die","zh":"吉他","example":"Die Gitarre muss vor dem Auftritt noch gestimmt werden.","meaning":"演出前还得给吉他调音。","source":"goethe-b1","page":46},
+      {"id":"stage","word":"Bühne","article":"die","zh":"舞台","example":"Die Bühne ist von allen Plätzen aus gut zu sehen.","meaning":"从每个座位都能看清舞台。","source":"goethe-b1","page":29},
+      {"id":"plug","word":"Stecker","article":"der","zh":"插头","example":"Der Stecker passt nicht in die Steckdose neben der Bühne.","meaning":"这个插头和舞台旁的插座不匹配。","source":"goethe-b1","page":83},
+      {"id":"costume","word":"Kostüm","article":"das","zh":"化装服","example":"Das Kostüm sieht aus, als wäre es aus Papier.","meaning":"这套化装服看上去像纸做的。","source":"goethe-b1","page":57},
+      {"id":"fedora","word":"Hut","article":"der","zh":"礼帽","example":"Der Hut gehört zu meinem Kostüm vom letzten Jahr.","meaning":"这顶礼帽是我去年那套化装服的配饰。","source":"goethe-b1","page":51},
+      {"id":"piano","word":"Klavier","article":"das","zh":"钢琴","example":"Das Klavier wurde extra für die Feier gemietet.","meaning":"这架钢琴是专门为聚会租来的。","source":"goethe-b1","page":55},
+      {"id":"jewelry","word":"Schmuck","article":"der","zh":"首饰","example":"Der Schmuck glänzt im Licht der Kerzen.","meaning":"首饰在烛光下闪闪发亮。","source":"goethe-b1","page":77}
+    ]
+  },
+  {
+    "id": "park-b1",
+    "scene": "park",
+    "name": "公园",
+    "level": "B1",
+    "title": "周末野餐",
+    "words": [
+      {"id":"gate","word":"Tor","article":"das","zh":"大门","example":"Das Tor wird geschlossen, sobald es dunkel wird.","meaning":"天一黑，大门就会关上。","source":"goethe-b1","page":87},
+      {"id":"meadow","word":"Wiese","article":"die","zh":"草地","example":"Die Wiese ist nach dem Regen noch zu nass zum Sitzen.","meaning":"雨后的草地还很湿，没法坐。","source":"goethe-b1","page":98},
+      {"id":"playground","word":"Spielplatz","article":"der","zh":"儿童游乐场","example":"Der Spielplatz wurde erst letzte Woche eröffnet.","meaning":"儿童游乐场上周才开放。","source":"goethe-b1","page":82},
+      {"id":"stone","word":"Stein","article":"der","zh":"石头","example":"Der Stein hält die Decke bei Wind an ihrem Platz.","meaning":"刮风时，这块石头能压住毯子。","source":"goethe-b1","page":83},
+      {"id":"blanket","word":"Decke","article":"die","zh":"野餐毯","example":"Die Decke ist groß genug, damit alle darauf Platz haben.","meaning":"这条野餐毯够大，大家都能坐下。","source":"goethe-b1","page":30},
+      {"id":"monument","word":"Denkmal","article":"das","zh":"纪念碑","example":"Das Denkmal erinnert an die Gründung der Stadt.","meaning":"这座纪念碑是为了纪念这座城市的建立。","source":"goethe-b1","page":30},
+      {"id":"tree","word":"Baum","article":"der","zh":"树","example":"Der Baum spendet selbst mittags genug Schatten.","meaning":"即使在正午，这棵树也能遮出一大片阴凉。","source":"goethe-b1","page":23},
+      {"id":"leaf","word":"Blatt","article":"das","zh":"树叶","example":"Das Blatt treibt langsam über den Teich.","meaning":"这片树叶在池塘上缓缓漂过。","source":"goethe-b1","page":27},
+      {"id":"bench","word":"Bank","article":"die","zh":"长椅","example":"Die Bank ist frisch gestrichen und darf noch nicht benutzt werden.","meaning":"长椅刚刷过漆，还不能坐。","source":"goethe-b1","page":23},
+      {"id":"lawn","word":"Rasen","article":"der","zh":"草坪","example":"Der Rasen wird im Sommer zweimal pro Woche gemäht.","meaning":"夏天，草坪每周修剪两次。","source":"goethe-b1","page":72}
+    ]
+  },
+  {
+    "id": "hotel-b1",
+    "scene": "hotel",
+    "name": "酒店",
+    "level": "B1",
+    "title": "客房入住",
+    "words": [
+      {"id":"key","word":"Schlüssel","article":"der","zh":"钥匙","example":"Der Schlüssel öffnet sowohl die Zimmertür als auch den Haupteingang.","meaning":"这把钥匙既能开房门，也能开大门。","source":"goethe-b1","page":77},
+      {"id":"pillow","word":"Kissen","article":"das","zh":"枕头","example":"Das Kissen ist mir zu weich, deshalb frage ich nach einem zweiten.","meaning":"这个枕头对我来说太软了，所以我再要一个。","source":"goethe-b1","page":55},
+      {"id":"heater","word":"Heizung","article":"die","zh":"暖气","example":"Die Heizung läuft, obwohl das Fenster offen steht.","meaning":"窗户开着，暖气却还开着。","source":"goethe-b1","page":49},
+      {"id":"mirror","word":"Spiegel","article":"der","zh":"镜子","example":"Der Spiegel beschlägt jedes Mal, wenn ich dusche.","meaning":"每次我淋浴时，镜子都会起雾。","source":"goethe-b1","page":82},
+      {"id":"soap","word":"Seife","article":"die","zh":"肥皂","example":"Die Seife riecht angenehm nach Zitrone.","meaning":"这块肥皂散发着好闻的柠檬香。","source":"goethe-b1","page":79},
+      {"id":"tub","word":"Badewanne","article":"die","zh":"浴缸","example":"Die Badewanne ist größer, als sie auf dem Foto aussieht.","meaning":"浴缸比照片上看起来大。","source":"goethe-b1","page":23},
+      {"id":"bed","word":"Bett","article":"das","zh":"床","example":"Das Bett lässt sich an die Wand schieben.","meaning":"这张床可以推到墙边。","source":"goethe-b1","page":26},
+      {"id":"tel","word":"Telefon","article":"das","zh":"座机","example":"Das Telefon verbindet mich direkt mit der Rezeption.","meaning":"这部电话能让我直接联系前台。","source":"goethe-b1","page":86},
+      {"id":"alarm","word":"Wecker","article":"der","zh":"闹钟","example":"Der Wecker hat nicht geklingelt, weil die Batterie leer war.","meaning":"闹钟没响，因为电池没电了。","source":"goethe-b1","page":96},
+      {"id":"brush","word":"Bürste","article":"die","zh":"发刷","example":"Die Bürste lag noch im Bad, als wir abreisten.","meaning":"我们离开时，发刷还落在浴室里。","source":"goethe-b1","page":29}
+    ]
+  },
+  {
+    "id": "office-b1",
+    "scene": "office",
+    "name": "办公室",
+    "level": "B1",
+    "title": "文件处理",
+    "words": [
+      {"id":"keyboard","word":"Tastatur","article":"die","zh":"键盘","example":"Die Tastatur reagiert nicht mehr, seit ich Kaffee darüber verschüttet habe.","meaning":"自从我把咖啡洒在键盘上，它就没反应了。","source":"goethe-b1","page":85},
+      {"id":"printer","word":"Drucker","article":"der","zh":"打印机","example":"Der Drucker zieht ständig mehrere Blätter auf einmal ein.","meaning":"打印机总是一次卷进好几张纸。","source":"goethe-b1","page":32},
+      {"id":"form","word":"Formular","article":"das","zh":"表格","example":"Das Formular kann direkt am Bildschirm ausgefüllt werden.","meaning":"这份表格可以直接在屏幕上填写。","source":"goethe-b1","page":41},
+      {"id":"binder","word":"Ordner","article":"der","zh":"文件夹","example":"Der Ordner enthält alle Rechnungen des vergangenen Jahres.","meaning":"这个文件夹里装着去年的所有发票。","source":"goethe-b1","page":69},
+      {"id":"card","word":"Visitenkarte","article":"die","zh":"名片","example":"Die Visitenkarte enthält noch meine alte Telefonnummer.","meaning":"名片上印的还是我原来的电话号码。","source":"goethe-b1","page":94},
+      {"id":"parcel","word":"Paket","article":"das","zh":"包裹","example":"Das Paket wurde an der falschen Adresse abgegeben.","meaning":"这个包裹被送错了地址。","source":"goethe-b1","page":69},
+      {"id":"document","word":"Dokument","article":"das","zh":"文件","example":"Das Dokument muss vor dem Versand unterschrieben werden.","meaning":"这份文件在寄出前必须签字。","source":"goethe-b1","page":31},
+      {"id":"screen","word":"Bildschirm","article":"der","zh":"显示器","example":"Der Bildschirm schaltet sich nach zehn Minuten automatisch aus.","meaning":"显示器会在十分钟后自动关闭。","source":"goethe-b1","page":27},
+      {"id":"scissors","word":"Schere","article":"die","zh":"剪刀","example":"Die Schere liegt in der Schublade, in der wir das Papier aufbewahren.","meaning":"剪刀放在我们存放纸张的抽屉里。","source":"goethe-b1","page":76},
+      {"id":"stamp","word":"Stempel","article":"der","zh":"印章","example":"Der Stempel hinterlässt einen kaum lesbaren Abdruck.","meaning":"这枚印章盖出的印迹几乎看不清。","source":"goethe-b1","page":83}
+    ]
+  }
+]
