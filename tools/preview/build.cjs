@@ -8,6 +8,7 @@ const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 const asset = file => fs.readFileSync(path.join(root, 'assets', file), 'base64');
 const bundle = buildSync({
   absWorkingDir:root, entryPoints:['tools/preview/main.js'], platform:'browser',
+  banner:{js:require('../../src/license.cjs')({three:true})},
   target:['chrome99','safari15.4','firefox101'], format:'iife', charset:'utf8',
   bundle:true, write:false, minify:true, legalComments:'inline',
 }).outputFiles[0].text;

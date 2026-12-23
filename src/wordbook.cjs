@@ -39,6 +39,7 @@ module.exports=function book(){
       return '<article><div><b lang="de">'+esc(w.article+' '+w.word)+'</b><small>'+esc(w.zh)+'</small></div><div><span lang="de">'+esc(w.example)+'</span><small>'+esc(w.meaning)+'</small></div><a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(ref)+'</a></article>';
     }).join('')+'</section>').join('');
   const script=`<script>
+   ${require('./license.cjs')()}
    const query=document.querySelector('input'),grade=document.querySelector('select');
    const scene=document.getElementById('scene');
    grade.onchange=()=>{

@@ -13,6 +13,7 @@ const props=[...require('../data/study-props.json'),...require('../data/dining-p
 const {buildSync,transformSync}=require('esbuild');
 const js=buildSync({
   entryPoints:[path.join(src,'main.js')],
+  banner:{js:require('../src/license.cjs')({three:true})},
   bundle:true,platform:'browser',format:'iife',write:false,minify:true,
   target:['chrome99','safari15.4','firefox101'],legalComments:'inline',charset:'utf8',
 }).outputFiles[0].text.replace(/[ \t]+$/gm,'');

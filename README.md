@@ -1,6 +1,6 @@
 # Artikel thrower
 
-[开始游戏](https://huguanlin.github.io/artikel-thrower/) · [查阅词库与来源](https://huguanlin.github.io/artikel-thrower/vocabulary.html)
+[开始游戏](https://huguanlin.github.io/artikel-thrower/) · [查阅词库与来源](https://huguanlin.github.io/artikel-thrower/vocabulary.html) · [MIT 开源许可](LICENSE)
 
 把手中的物品投进 **der、das、die** 三个回收桶，练习德语名词的单数第一格定冠词。A1 至 C2 共 360 关、2,520 个不同名词。点击垃圾桶或拖动物品，电脑也可以按数字键 1、2、3。
 
@@ -54,7 +54,12 @@ python -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 修改源文件后执行 `npm run build` 并运行测试。核对网页后，将源文件和更新的 `docs/` 一起提交到 `main`。GitHub Pages 从 `main` 的 `/docs` 发布。请保留 `docs/.nojekyll` 和相对资源路径。开发依赖、个人素材、测试输出与本地文件不属于发行包。
 
-## 资源与许可
+## 开源许可
 
-- [Three.js](https://threejs.org/) 采用 MIT 许可。[Kenney Food Kit](https://kenney.nl/assets/food-kit) 采用 CC0 1.0。Noto Sans SC 和 Noto Sans 采用 SIL Open Font License 1.1，[字体许可和重建说明](assets/fonts/README.md)随仓库提供。
-- [German Nouns](https://github.com/gambolputty/german-nouns) 的对应名词数据摘选自德语 Wiktionary，沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。项目选取词目与词性并添加中文释义、例句和分组。详细来源见词库。难度分级供练习参考。
+本项目的原创代码、构建脚本、测试和配套开发文档采用 [MIT 许可证](LICENSE)。你可以使用、修改、分发和商用这些代码，包括将其用于闭源项目。分发副本或实质性部分时，请保留版权声明和许可声明。
+
+词库、美术、模型、字体和第三方代码有各自的授权范围。复用这些内容或发布包含它们的游戏时，请先查看[资源来源与许可](THIRD_PARTY_NOTICES.md)。
+
+## 参与改进
+
+欢迎通过 [Issues](https://github.com/HuGuanlin/artikel-thrower/issues) 反馈问题，或提交 Pull Request。纠正词条时请附上德语名词、关卡及可核对的出处。修改代码后请运行 `npm test`，涉及界面时再运行 `npm run build` 和 `npm run test:pages`。请勿提交个人照片、密钥或本机存档。
